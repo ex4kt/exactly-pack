@@ -1,4 +1,4 @@
-﻿# Exactly: Start-Fenster vor dem Spielstart (wird von Prism als "Vor dem Start"-Befehl aufgerufen).
+﻿# Exactly: Start-Fenster vor dem Spielstart (wird von OneClient als "Pre-launch command" aufgerufen).
 # Prueft die Pack-Version, laesst den packwiz-Installer mit seinem Fortschrittsbalken laufen und
 # erlaubt "Starten" nur, wenn alles auf dem neuesten Stand ist. "Beenden" bricht den Start ab (Exit-Code 1).
 param([switch]$Test, [switch]$AufraeumenTest)
@@ -103,23 +103,23 @@ function Aufraeumen([switch]$Trocken) {
     return $geloescht
 }
 
-# Java fuer den packwiz-Installer: Prism setzt INST_JAVA, andere Launcher (z. B. OneClient) nicht.
-# Reihenfolge: INST_JAVA, JAVA_HOME, Prism-Java, OneClient-Java, sonst "java" aus dem PATH.
+# Java fuer den packwiz-Installer: OneClient setzt kein INST_JAVA.
+# Reihenfolge: INST_JAVA, JAVA_HOME, OneClient-Java (JDK 21), sonst "java" aus dem PATH.
 function Finde-Java {
     if ($env:INST_JAVA -and (Test-Path $env:INST_JAVA)) { return $env:INST_JAVA }
     if ($env:JAVA_HOME) { $j = Join-Path $env:JAVA_HOME 'bin\java.exe'; if (Test-Path $j) { return $j } }
-    foreach ($wurzel in @((Join-Path $env:APPDATA 'PrismLauncher\java'), (Join-Path $env:APPDATA 'Polyfrost\OneClient'))) {
-        if (Test-Path $wurzel) {
-            $j = Get-ChildItem $wurzel -Recurse -Filter 'java.exe' -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 1
-            if ($j) { return $j.FullName }
-        }
+    $wurzel = Join-Path $env:APPDATA 'Polyfrost\OneClient\metadata\java'
+    if (Test-Path $wurzel) {
+        $j = Get-ChildItem $wurzel -Recurse -Filter 'java.exe' -ErrorAction SilentlyContinue |
+             Where-Object { $_.FullName -like '*jdk-21*' } | Sort-Object LastWriteTime -Descending | Select-Object -First 1
+        if ($j) { return $j.FullName }
     }
     return 'java'
 }
 if ($AufraeumenTest) { @(Aufraeumen -Trocken) | ConvertTo-Json; exit 0 }
 if ($Test) { Pruefen | ConvertTo-Json; exit 0 }
 
-# Ohne Fenster (fuer Tests ohne Klick, z. B. von Claude per "prismlauncher -l"): EXACTLY_AUTOSTART=1 in der Umgebung von Prism
+# Ohne Fenster (fuer Tests ohne Klick): EXACTLY_AUTOSTART=1 in der Umgebung von OneClient
 if ($env:EXACTLY_AUTOSTART -eq '1') {
     $e = Pruefen
     if ($e.Status -eq 'alt') {

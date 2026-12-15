@@ -88,7 +88,7 @@
 
 	[automation.pistons_move_tile_entities]
 		"Enable Chests Moving Together" = true
-		"Render Blacklist" = ["psi:programmer", "botania:starfield"]
+		"Render Blacklist" = ["psi:programmer"]
 		"Movement Blacklist" = ["minecraft:spawner", "minecraft:trial_spawner", "minecraft:vault", "integrateddynamics:cable", "randomthings:blockbreaker", "minecraft:ender_chest", "minecraft:enchanting_table", "#minecraft:ceiling_hanging_signs", "#c:chests/trapped", "endergetic:bolloom_bud"]
 		"Namespace Movement Blacklist" = []
 		"Delayed Update List" = ["minecraft:dispenser", "minecraft:dropper"]
@@ -290,7 +290,7 @@
 		"Check Hotbar" = false
 		"Unstackables Only" = false
 		#Any items you place in this list will be ignored by the restock feature
-		"Ignored Items" = ["quark:trowel", "botania:exchange_rod", "botania:dirt_rod", "botania:skydirt_rod", "botania:cobble_rod"]
+		"Ignored Items" = ["quark:trowel"]
 		#This feature disables itself if any of the following mods are loaded:
 		# - inventorytweaks
 		#This is done to prevent content overlap.
