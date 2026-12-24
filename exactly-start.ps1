@@ -1,9 +1,13 @@
-﻿# Exactly: Start-Fenster vor dem Spielstart (wird von OneClient als "Pre-launch command" aufgerufen).
+﻿# Exactly: Start-Fenster vor dem Spielstart (wird im Instanzordner des Exactly-Launchers von Hand aufgerufen).
 # Prueft die Pack-Version, laesst den packwiz-Installer mit seinem Fortschrittsbalken laufen und
 # erlaubt "Starten" nur, wenn alles auf dem neuesten Stand ist. "Beenden" bricht den Start ab (Exit-Code 1).
 param([switch]$Test, [switch]$AufraeumenTest)
 $ErrorActionPreference = 'Stop'
 $PackUrl = 'https://raw.githubusercontent.com/ex4kt/exactly-pack/main/pack.toml'
+
+# Im eigenen Ordner (Instanzordner) arbeiten, auch wenn das Skript per Rechtsklick von woanders gestartet wird.
+# Die Temp-Kopie exactly-start-run.ps1 erbt den Arbeitsordner und darf ihn nicht auf den Temp-Ordner umstellen.
+if ($PSScriptRoot -and ((Split-Path $PSCommandPath -Leaf) -ne 'exactly-start-run.ps1')) { Set-Location -LiteralPath $PSScriptRoot }
 
 # Auf eine Kopie im Temp-Ordner umsteigen, damit der Installer diese Datei bei einem Update ersetzen darf.
 if (-not $Test -and -not $AufraeumenTest -and $PSCommandPath -and ((Split-Path $PSCommandPath -Leaf) -ne 'exactly-start-run.ps1')) {
@@ -103,15 +107,15 @@ function Aufraeumen([switch]$Trocken) {
     return $geloescht
 }
 
-# Java fuer den packwiz-Installer: OneClient setzt kein INST_JAVA.
-# Reihenfolge: INST_JAVA, JAVA_HOME, OneClient-Java (JDK 21), sonst "java" aus dem PATH.
+# Java fuer den packwiz-Installer: Der Exactly-Launcher setzt kein INST_JAVA.
+# Reihenfolge: INST_JAVA, JAVA_HOME, Java des Exactly-Launchers (data\minecraft\runtimes), sonst "java" aus dem PATH.
 function Finde-Java {
     if ($env:INST_JAVA -and (Test-Path $env:INST_JAVA)) { return $env:INST_JAVA }
     if ($env:JAVA_HOME) { $j = Join-Path $env:JAVA_HOME 'bin\java.exe'; if (Test-Path $j) { return $j } }
-    $wurzel = Join-Path $env:APPDATA 'Polyfrost\OneClient\metadata\java'
+    $wurzel = Join-Path $env:LOCALAPPDATA 'ModLauncher\data\minecraft\runtimes'
     if (Test-Path $wurzel) {
         $j = Get-ChildItem $wurzel -Recurse -Filter 'java.exe' -ErrorAction SilentlyContinue |
-             Where-Object { $_.FullName -like '*jdk-21*' } | Sort-Object LastWriteTime -Descending | Select-Object -First 1
+             Sort-Object LastWriteTime -Descending | Select-Object -First 1
         if ($j) { return $j.FullName }
     }
     return 'java'
@@ -119,7 +123,7 @@ function Finde-Java {
 if ($AufraeumenTest) { @(Aufraeumen -Trocken) | ConvertTo-Json; exit 0 }
 if ($Test) { Pruefen | ConvertTo-Json; exit 0 }
 
-# Ohne Fenster (fuer Tests ohne Klick): EXACTLY_AUTOSTART=1 in der Umgebung von OneClient
+# Ohne Fenster (fuer Tests ohne Klick): EXACTLY_AUTOSTART=1 in der Umgebung setzen
 if ($env:EXACTLY_AUTOSTART -eq '1') {
     $e = Pruefen
     if ($e.Status -eq 'alt') {
