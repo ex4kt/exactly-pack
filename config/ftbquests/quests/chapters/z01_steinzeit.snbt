@@ -12,7 +12,7 @@
 	quests: [
 		{
 			dependencies: ["32B584A362001F6A"]
-			description: ["&6Was ist das?", "Exactly hat acht Zeitalter: Stein, Eisen, Diamant, Nether, Magie, Welten, Ende und Meister. Create, Pneumatik und Farmers Delight sind eigene Kapitel und von Anfang an frei.", "Alles, was zu einem späteren Zeitalter gehört, ist noch gesperrt.", "", "&6So gehts", "Das Rezeptbuch (JEI) zeigt bei gesperrten Rezepten ein Schloss.", "Gesperrte Werkzeuge und Blöcke funktionieren nicht, gesperrte Dimensionen (Nether, Aether, Zwielichtwald, Ende) weisen dich am Portal ab.", "Fahre im Rezeptbuch oder im Inventar über ein gesperrtes Item: Der Infotext nennt das Zeitalter, das es freischaltet.", "", "&6Wofür ist das wichtig?", "Am Ende jedes Kapitels steht eine Zeitalter-Quest. Wer sie abschließt, schaltet das nächste Zeitalter für alle frei. Sprecht euch also ab!"]
+			description: ["&6Was ist das?", "Exactly hat acht Zeitalter: Stein, Eisen, Diamant, Nether, Magie, Welten, Ende und Meister. Create, Pneumatik und Farmers Delight sind eigene Kapitel und von Anfang an frei.", "Alles, was zu einem späteren Zeitalter gehört, ist noch gesperrt.", "", "&6So gehts", "Das Rezeptbuch (JEI) zeigt bei gesperrten Rezepten ein Schloss.", "Gesperrte Werkzeuge und Blöcke funktionieren nicht, gesperrte Dimensionen (Nether, Aether, Dämmerwald, Ende) weisen dich am Portal ab.", "Fahre im Rezeptbuch oder im Inventar über ein gesperrtes Item: Der Infotext nennt das Zeitalter, das es freischaltet.", "", "&6Wofür ist das wichtig?", "Am Ende jedes Kapitels steht eine Zeitalter-Quest. Wer sie abschließt, schaltet das nächste Zeitalter für alle frei. Sprecht euch also ab!"]
 			icon: { id: "minecraft:clock" }
 			id: "093D637910111249"
 			title: "Zeitalter verstehen"
@@ -23,7 +23,7 @@
 		}
 		{
 			dependencies: ["093D637910111249"]
-			description: ["&6Was ist das?", "", "&6So gehts", "Halte den Mauszeiger im Inventar über ein Item.", "Drücke R, um zu sehen, wie man es herstellt.", "Drücke U, um zu sehen, wofür man es braucht.", "Fahre mit der Maus über ein Item und drücke R: So stellst du es her.", "Oben in der Suchleiste suchst du nach Namen. Mit @modname suchst du nach Mod, z.B. @create.", "", "&6Wofür ist das wichtig?", "Bei über 400 Mods kennt niemand alle Rezepte. Das Rezeptbuch (JEI) ist dein wichtigstes Werkzeug. Bei Create zeigt dir die Taste W außerdem eine Animation (Ponder)."]
+			description: ["&6Was ist das?", "", "&6So gehts", "Halte den Mauszeiger im Inventar über ein Item.", "Drücke R, um zu sehen, wie man es herstellt.", "Drücke U, um zu sehen, wofür man es braucht.", "Fahre mit der Maus über ein Item und drücke R: So stellst du es her.", "Oben in der Suchleiste suchst du nach Namen. Mit @modname suchst du nach Mod, z.B. @create.", "", "&6Wofür ist das wichtig?", "Bei über 400 Mods kennt niemand alle Rezepte. Das Rezeptbuch (JEI) ist dein wichtigstes Werkzeug. Bei Create zeigt dir die Taste W außerdem eine Animation („Nachgrübeln“)."]
 			icon: { id: "minecraft:knowledge_book" }
 			id: "76B62C313C1E5D43"
 			hide_dependency_lines: true
@@ -110,7 +110,7 @@
 		}
 		{
 			dependencies: ["0E282EEACBC50CE7"]
-			description: ["&6Was ist das?", "Stöcke sind Griffe für Werkzeuge, Fackeln und vieles mehr.", "", "&6So gehts", "Zwei Bretter übereinander in der Werkbank ergeben vier Stöcke.", "", "&6Wofür ist das wichtig?"]
+			description: ["&6Was ist das?", "Stöcke sind Griffe für Werkzeuge, Fackeln und vieles mehr.", "", "&6So gehts", "Zwei Bretter übereinander in der Werkbank ergeben vier Stöcke.", "", "&6Wofür ist das wichtig?", "Aus Stöcken baust du Werkzeuge, Fackeln, Zäune und viele andere Dinge."]
 			id: "3DE40AEC331BBC59"
 			title: "Stöcke"
 			rewards: [{ id: "6F12A1481B3EF6AF", type: "xp_levels", xp_levels: 1 }, { id: "1AF5DF8DB6FE40ED", type: "random", table_id: 8879059206285709552L }]
@@ -120,7 +120,7 @@
 		}
 		{
 			dependencies: ["0E282EEACBC50CE7"]
-			description: ["&6Was ist das?", "Die Werkbank hat ein 3x3-Feld. Die meisten Rezepte brauchen sie.", "", "&6So gehts", "Lege vier Bretter im Quadrat in das Crafting-Feld deines Inventars.", "Stelle die Werkbank auf und klicke sie mit Rechtsklick an.", "Mit dem Rezeptbuch (Taste R auf einem Item) siehst du jedes Rezept.", "", "&6Wofür ist das wichtig?", "Mit Werkzeug geht alles schneller. Die Belohnung ist eine Steinspitzhacke, damit kannst du gleich Stein und Kohle abbauen.", "Später: Mit Nearby Crafting nimmt die Werkbank Material direkt aus Kisten in der Nähe.", "", "&6Gut zu wissen", "Stelle in jede Basis eine Werkbank. Das grüne Rezeptbuch neben dem Raster legt die Zutaten für bekannte Rezepte automatisch aus."]
+			description: ["&6Was ist das?", "Die Werkbank hat ein 3x3-Feld. Die meisten Rezepte brauchen sie.", "", "&6So gehts", "Lege vier Bretter im Quadrat in das Herstellungsfeld deines Inventars.", "Stelle die Werkbank auf und klicke sie mit Rechtsklick an.", "Mit dem Rezeptbuch (Taste R auf einem Item) siehst du jedes Rezept.", "", "&6Wofür ist das wichtig?", "Mit Werkzeug geht alles schneller. Die Belohnung ist eine Steinspitzhacke, damit kannst du gleich Stein und Kohle abbauen.", "Später: Mit Nearby Crafting nimmt die Werkbank Material direkt aus Kisten in der Nähe.", "", "&6Gut zu wissen", "Stelle in jede Basis eine Werkbank. Das grüne Rezeptbuch neben dem Raster legt die Zutaten für bekannte Rezepte automatisch aus."]
 			id: "0394F82571C6DE85"
 			title: "Werkbank bauen"
 			rewards: [{ id: "6EED97054AD334F5", type: "item", item: { id: "minecraft:stone_pickaxe", count: 1 } }]
@@ -130,7 +130,7 @@
 		}
 		{
 			dependencies: ["0394F82571C6DE85"]
-			description: ["&6Was ist das?", "Die Holzspitzhacke ist das allererste Werkzeug.", "", "&6So gehts", "Drei Bretter oben, zwei Stöcke darunter.", "", "&6Wofür ist das wichtig?", "Mit ihr baust du Stein ab. Behalte sie: Die Steinspitzhacke braucht sie im Rezept.", "", "&6Gut zu wissen", "Werkzeuge haben eine begrenzte Haltbarkeit. Holz hält nur kurz, deshalb steigst du so schnell wie möglich auf Stein um."]
+			description: ["&6Was ist das?", "Die Holzspitzhacke ist das allererste Werkzeug.", "", "&6So gehts", "Drei Bretter oben, zwei Stöcke darunter.", "", "&6Wofür ist das wichtig?", "Mit ihr baust du Stein und Kohle ab. Die Steinspitzhacke braucht drei Bruchstein und zwei Stöcke.", "", "&6Gut zu wissen", "Werkzeuge haben eine begrenzte Haltbarkeit. Holz hält nur kurz, deshalb steigst du so schnell wie möglich auf Stein um."]
 			id: "149718EF5100546D"
 			title: "Holzwerkzeug"
 			rewards: [{ id: "7F2046C5154ED497", type: "item", item: { id: "minecraft:apple", count: 4 } }]
@@ -151,7 +151,7 @@
 		}
 		{
 			dependencies: ["0394F82571C6DE85"]
-			description: ["&6Was ist das?", "Du kannst mit Items aus Kisten in der Nähe herstellen.", "", "&6So gehts", "Stelle eine Werkbank neben deine Kisten (bis etwa 8 Blöcke).", "Öffne sie. Items aus den Kisten stehen zum Craften bereit.", "Stelle Kisten neben deine Werkbank und öffne sie.", "Rezept aus dem Rezeptbuche mit dem Plus-Knopf füllen sich dann aus den Kisten.", "", "&6Wofür ist das wichtig?", "Du musst nicht mehr alles ins Inventar holen. Perfekt für eine Werkstatt."]
+			description: ["&6Was ist das?", "Du kannst mit Items aus Kisten in der Nähe herstellen.", "", "&6So gehts", "Stelle eine Werkbank neben deine Kisten (bis etwa 8 Blöcke).", "Öffne sie. Items aus den Kisten stehen zum Herstellen bereit.", "Stelle Kisten neben deine Werkbank und öffne sie.", "Rezept aus dem Rezeptbuche mit dem Plus-Knopf füllen sich dann aus den Kisten.", "", "&6Wofür ist das wichtig?", "Du musst nicht mehr alles ins Inventar holen. Perfekt für eine Werkstatt."]
 			id: "000FE9D86692D537"
 			hide_dependency_lines: true
 			title: "Nearby Crafting"
@@ -312,7 +312,7 @@
 		}
 		{
 			dependencies: ["149718EF5100546D"]
-			description: ["&6Was ist das?", "Bruchstein ist das Material der Steinzeit.", "", "&6So gehts", "Auch Tiefen- und bemooster Bruchstein zählen.", "Baue Stein mit der Holzspitzhacke ab.", "", "&6Wofür ist das wichtig?", "Steinwerkzeug, Ofen und erste Mauern. Sammle viel, du brauchst es ständig.", "", "&6Gut zu wissen", "Wenn du Stein abbaust, erhältst du Bruchstein. Mit einer Spitzhacke mit Seidenberührung bekommst du später den glatten Stein selbst."]
+			description: ["&6Was ist das?", "Bruchstein ist das erste Baumaterial aus Stein.", "", "&6So gehts", "Auch Bruchtiefenschiefer und bemooster Bruchstein zählen.", "Baue Stein mit einer Holzspitzhacke ab. Erst Eisen-, Kupfer- und Lapislazulierz brauchen eine Steinspitzhacke.", "", "&6Wofür ist das wichtig?", "Aus Bruchstein baust du Steinspitzhacke, Steinschwert, Steinaxt und Steinhacke, außerdem Ofen und erste Mauern.", "Sammle viel, du brauchst es ständig.", "", "&6Gut zu wissen", "Wenn du Stein abbaust, erhältst du Bruchstein. Mit einer Spitzhacke mit Behutsamkeit bekommst du Stein selbst statt Bruchstein. Glatten Stein machst du im Ofen aus Stein."]
 			icon: { id: "minecraft:cobblestone" }
 			id: "3D7458B224785A88"
 			title: "Bruchstein"
@@ -334,7 +334,7 @@
 		}
 		{
 			dependencies: ["3D7458B224785A88"]
-			description: ["&6Was ist das?", "Die Steinaxt fällt Bäume schneller und macht viel Schaden.", "", "&6So gehts", "Drei Bruchstein, zwei Stöcke, wie die Holzaxt. Die Holzaxt kommt dabei ins Rezept.", "", "&6Wofür ist das wichtig?", "Holz fällt man oft. Eine gute Axt spart viel Zeit."]
+			description: ["&6Was ist das?", "Die Steinaxt fällt Bäume schneller und macht viel Schaden.", "", "&6So gehts", "Drei Bruchstein, zwei Stöcke, wie die Holzaxt.", "", "&6Wofür ist das wichtig?", "Holz fällt man oft. Eine gute Axt spart viel Zeit."]
 			id: "5BD806E521C646C0"
 			title: "Steinaxt"
 			rewards: [{ id: "6362260526B29C9E", type: "item", item: { id: "minecraft:apple", count: 4 } }]
@@ -344,7 +344,7 @@
 		}
 		{
 			dependencies: ["5BD806E521C646C0"]
-			description: ["&6Was ist das?", "Ein Schwert aus Stein, deine erste richtige Waffe.", "", "&6So gehts", "Zwei Bruchstein übereinander, darunter das Holzschwert statt des Stocks.", "", "&6Wofür ist das wichtig?", "Mit Better Combat hat jede Waffenart eigene Kombos (Schlagfolgen). Teste sie an der Trainingspuppe."]
+			description: ["&6Was ist das?", "Ein Schwert aus Stein, deine erste richtige Waffe.", "", "&6So gehts", "Zwei Bruchstein übereinander, darunter ein Stock.", "", "&6Wofür ist das wichtig?", "Mit Better Combat hat jede Waffenart eigene Kombos (Schlagfolgen). Teste sie an der Trainingspuppe."]
 			id: "3717959A07B50B2B"
 			title: "Steinschwert"
 			rewards: [{ id: "0680E45709B74850", type: "item", item: { id: "minecraft:arrow", count: 16 } }]
@@ -592,7 +592,7 @@
 		}
 		{
 			dependencies: ["69D520822E2F3373"]
-			description: ["&6Was ist das?", "Ein Fass fasst genauso viel wie eine Kiste, lässt sich aber unter Blöcken öffnen.", "", "&6So gehts", "Sechs Bretter und zwei Holzstufen.", "Du kannst Fässer direkt stapeln und in Wände einbauen.", "", "&6Wofür ist das wichtig?", "Platzsparend für kleine Basen. Hopper und Trichter funktionieren wie bei Kisten."]
+			description: ["&6Was ist das?", "Ein Fass fasst genauso viel wie eine Kiste, lässt sich aber unter Blöcken öffnen.", "", "&6So gehts", "Sechs Bretter und zwei Holzstufen.", "Du kannst Fässer direkt stapeln und in Wände einbauen.", "", "&6Wofür ist das wichtig?", "Platzsparend für kleine Basen. Trichter funktionieren wie bei Kisten."]
 			id: "06ABC2FF817AB74D"
 			title: "Fass"
 			rewards: [{ id: "4EEBAA08D1E81414", type: "item", item: { id: "minecraft:iron_nugget", count: 8 } }]
@@ -718,7 +718,7 @@
 		}
 		{
 			dependencies: ["330A13BA55DAE4DE"]
-			description: ["&6Was ist das?", "Der Handelsposten (Trading Post) zeigt die Angebote aller Dorfbewohner in der Nähe. Die Bartering Station tauscht automatisch mit Piglins.", "", "&6So gehts", "Stelle den Handelsposten in ein Dorf und öffne ihn.", "Für Piglin-Tausch: Gold in die Bartering Station legen.", "", "&6Wofür ist das wichtig?", "Mit Dorfbewohnern bekommst du Verzauberungsbücher, Diamantausrüstung und Nahrung. Smaragde sind die Währung."]
+			description: ["&6Was ist das?", "Der Handelsposten zeigt die Angebote aller Dorfbewohner in der Nähe. Die Tauschstation tauscht automatisch mit Piglins.", "", "&6So gehts", "Stelle den Handelsposten in ein Dorf und öffne ihn.", "Für Piglin-Tausch: Gold in die Tauschstation legen.", "", "&6Wofür ist das wichtig?", "Mit Dorfbewohnern bekommst du Verzauberungsbücher, Diamantausrüstung und Nahrung. Smaragde sind die Währung."]
 			icon: { id: "minecraft:emerald" }
 			id: "5611A0BC4F6094DF"
 			title: "Handeln"
@@ -786,7 +786,7 @@
 		}
 		{
 			dependencies: ["24B25DD1BE315360"]
-			description: ["&6Was ist das?", "Creeper explodieren. Halte Abstand und schlage zu.", "", "&6So gehts", "Schlag zu und weiche sofort zurück, bevor er zischt. Ein Schild blockt die Explosion.", "Mit Bogen oder Muskete aus der Ferne ist es am sichersten.", "", "&6Wofür ist das wichtig?", "Schwarzpulver brauchst du für TNT, Feuerwerk (Elytra-Flug) und Munition."]
+			description: ["&6Was ist das?", "Creeper explodieren. Halte Abstand und schlage zu.", "", "&6So gehts", "Schlag zu und weiche sofort zurück, bevor er zischt. Ein Schild blockt die Explosion.", "Mit Bogen oder Muskete aus der Ferne ist es am sichersten.", "", "&6Wofür ist das wichtig?", "Schwarzpulver brauchst du für TNT, Feuerwerk (Elytrenflug) und Munition."]
 			id: "0ABE13F2F0EF54DA"
 			title: "Der Creeper-Jäger"
 			rewards: [{ id: "7318882164C57F16", type: "item", item: { id: "minecraft:golden_apple", count: 1 } }, { id: "28306FE2BFBEAF0E", type: "random", table_id: 8879059206285709552L }]
@@ -808,7 +808,7 @@
 		}
 		{
 			dependencies: ["76B62C313C1E5D43"]
-			description: ["&6Was ist das?", "Eine Gruppe (Party) teilt Schutz und Rechte.", "", "&6So gehts", "Gib im Chat /openpac-parties ein. Dort siehst du die Befehle.", "Lade Freunde ein.", "Lade deine Freunde ein, sie nehmen mit dem Befehl im Chat an.", "", "&6Wofür ist das wichtig?", "Mit Gruppe könnt ihr gemeinsam in euren Claims bauen und eure Basis zusammen schützen."]
+			description: ["&6Was ist das?", "Eine Gruppe (Party) teilt Schutz und Rechte.", "", "&6So gehts", "Gib im Chat /openpac-parties ein. Dort siehst du die Befehle.", "Lade Freunde ein.", "Lade deine Freunde ein, sie nehmen mit dem Befehl im Chat an.", "", "&6Wofür ist das wichtig?", "Mit Gruppe könnt ihr gemeinsam in eurem geschützten Gebiet bauen und eure Basis zusammen schützen."]
 			icon: { id: "minecraft:player_head" }
 			id: "05A8F87077230637"
 			title: "Gruppe gründen"
@@ -819,7 +819,7 @@
 		}
 		{
 			dependencies: ["05A8F87077230637"]
-			description: ["&6Was ist das?", "Mit Open Parties and Claims schützt du dein Gebiet.", "Nur du und deine Gruppe dürft dort bauen.", "", "&6So gehts", "Öffne die Weltkarte (M).", "Chunks sind Weltabschnitte von 16 mal 16 Blöcken.", "Rechtsklick auf die Karte, dann Claim wählen. Oder ziehe einen Bereich auf.", "Mit F8 öffnest du das Menü von Open Parties and Claims.", "", "&6Wofür ist das wichtig?", "Schützt deine Basis vor Explosionen, Griefing und Monstern, die Blöcke klauen."]
+			description: ["&6Was ist das?", "Mit Open Parties and Claims schützt du dein Gebiet.", "Nur du und deine Gruppe dürft dort bauen.", "", "&6So gehts", "Öffne die Weltkarte (M).", "Chunks sind Weltabschnitte von 16 mal 16 Blöcken.", "Rechtsklick auf die Karte, dann das Gebiet beanspruchen. Oder ziehe einen Bereich auf.", "Mit F8 öffnest du das Menü von Open Parties and Claims.", "", "&6Wofür ist das wichtig?", "Schützt deine Basis vor Explosionen, Zerstörung durch andere und Monstern, die Blöcke klauen."]
 			icon: { id: "minecraft:shield" }
 			id: "7D950ED7E0CB9950"
 			title: "Chunks sichern"
@@ -863,7 +863,7 @@
 		}
 		{
 			dependencies: ["4CC791F37478A527"]
-			description: ["&6Was ist das?", "Kohle findest du in Höhlen und an Berghängen. Du brauchst sie für Fackeln und Öfen.", "", "&6So gehts", "Mit einer Holz- oder Steinspitzhacke abbauen. Sie ist in fast jeder Felswand zu finden.", "", "&6Wofür ist das wichtig?", "Fackeln, Öfen, Schmelzöfen. Später auch Brennstoff für Blazebrenner und Dampfmaschinen.", "", "&6Gut zu wissen", "Holzkohle bekommst du auch, wenn du Stämme im Ofen brennst. Sie ist für Fackeln genauso gut wie Kohle."]
+			description: ["&6Was ist das?", "Kohle findest du in Höhlen und an Berghängen. Du brauchst sie für Fackeln und Öfen.", "", "&6So gehts", "Mit einer Holz- oder Steinspitzhacke abbauen. Sie ist in fast jeder Felswand zu finden.", "", "&6Wofür ist das wichtig?", "Fackeln, Öfen, Schmelzöfen. Später auch Brennstoff für Lohenbrenner und Dampfmaschinen.", "", "&6Gut zu wissen", "Holzkohle bekommst du auch, wenn du Stämme im Ofen brennst. Sie ist für Fackeln genauso gut wie Kohle."]
 			id: "60B557A4BAD57D69"
 			title: "Kohle"
 			rewards: [{ id: "27AAD63E22BA19E1", type: "item", item: { id: "minecraft:torch", count: 16 } }]

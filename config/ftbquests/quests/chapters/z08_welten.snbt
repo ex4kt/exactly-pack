@@ -8,13 +8,13 @@
 	order_index: 5
 	quest_links: [ ]
 	title: "&aVI. Zeitalter der Welten"
-	subtitle: ["Aether und Zwielichtwald, zwei neue Dimensionen"]
+	subtitle: ["Aether und Dämmerwald, zwei neue Dimensionen"]
 	quests: [
 		{
 			dependencies: ["760DF08E063B1E50"]
-			description: ["&6Was ist das?", "Twilight Forest ist eine eigene Dimension. Wirf einen Diamanten in einen Teich mit Blumen drumherum.", "Dort beginnt ein langes Abenteuer mit vielen Bossen.", "", "&6So gehts", "Baue einen 2x2-Teich und stelle Blumen oder Gras ringsum. Wirf einen Diamanten hinein.", "Im Wald hilft die Magische Karte, Bosse zu finden.", "", "&6Wofür ist das wichtig?", "Bosse müssen in der richtigen Reihenfolge besiegt werden, sonst blockieren Fluch-Effekte den Weg. Die Reihenfolge zeigen die nächsten Quests.", "", "&6Gut zu wissen", "Das Portal entsteht, wenn du einen Diamanten in einen kleinen Wasserteich wirfst, der von Pflanzen und Blumen umgeben ist."]
+			description: ["&6Was ist das?", "Der Dämmerwald ist eine eigene Dimension. Wirf einen Diamanten in einen Teich mit Blumen drumherum.", "Dort beginnt ein langes Abenteuer mit vielen Bossen.", "", "&6So gehts", "Baue einen 2x2-Teich und stelle Blumen oder Gras ringsum. Wirf einen Diamanten hinein.", "Im Wald hilft die Magische Karte, Bosse zu finden.", "", "&6Wofür ist das wichtig?", "Bosse müssen in der richtigen Reihenfolge besiegt werden, sonst blockieren Fluch-Effekte den Weg. Die Reihenfolge zeigen die nächsten Quests.", "", "&6Gut zu wissen", "Das Portal entsteht, wenn du einen Diamanten in einen kleinen Wasserteich wirfst, der von Pflanzen und Blumen umgeben ist."]
 			id: "615E21CD98E6C777"
-			title: "Der Zwielichtwald"
+			title: "Der Dämmerwald"
 			rewards: [{ id: "0E4DCF75ED52D30E", type: "item", item: { id: "minecraft:diamond", count: 1 } }]
 			tasks: [{ id: "0D0DCCC83D45C02A", type: "dimension", dimension: "twilightforest:twilight_forest", icon: { id: "twilightforest:naga_scale" } }]
 			x: 1.50d
@@ -22,7 +22,7 @@
 		}
 		{
 			dependencies: ["615E21CD98E6C777"]
-			description: ["&6Was ist das?", "Die Magische Karte zeigt Biome, Bosse und Strukturen im Zwielichtwald.", "", "&6So gehts", "Werkbank: 8 Papier um 1 Magischen Karten-Fokus in der Mitte (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "Rechtsklick, um sie zu aktivieren.", "", "&6Wofür ist das wichtig?", "Ohne Karte findest du die Boss-Türme schwer."]
+			description: ["&6Was ist das?", "Die Magische Karte zeigt Biome, Bosse und Strukturen im Dämmerwald.", "", "&6So gehts", "Werkbank: 8 Papier um 1 Magischen Karten-Fokus in der Mitte (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "Rechtsklick, um sie zu aktivieren.", "", "&6Wofür ist das wichtig?", "Ohne Karte findest du die Boss-Türme schwer."]
 			id: "1EFE3DB449F102E0"
 			title: "Magische Karte"
 			rewards: [{ id: "35387593BB9D62AB", type: "xp_levels", xp_levels: 2 }]
@@ -43,7 +43,7 @@
 		}
 		{
 			dependencies: ["696A20D593371128"]
-			description: ["&6Was ist das?", "Der Lich ist ein mächtiger Zauberer und der erste echte Magie-Boss im Zwielichtwald.", "", "&6So gehts", "Wo: im Lich-Turm. Die Magische Karte zeigt dir den Weg.", "Vorbereitung: gute Rüstung, Heiltränke, ein Schwert. Er hat Schild-Klone, die du zuerst zerstörst.", "Seine Feuerbälle schlägst du mit Schwert oder Hand zurück. Triffst du ihn damit, wird er schwächer.", "Ist der Schild weg, schlage ihn direkt an.", "", "&6Wofür ist das wichtig?", "Danach öffnet sich das Labyrinth mit dem Minoshroom.", "", "&6Gut zu wissen", "Beute: Zepter (Zombie, Lebensentzug, Verstärkung, Zwielicht), Trophäe, Goldrüstung, Perlen und Knochen."]
+			description: ["&6Was ist das?", "Der Lich ist ein mächtiger Zauberer und der erste echte Magie-Boss im Dämmerwald.", "", "&6So gehts", "Wo: im Lich-Turm. Die Magische Karte zeigt dir den Weg.", "Vorbereitung: gute Rüstung, Heiltränke, ein Schwert. Er hat Schild-Klone, die du zuerst zerstörst.", "Seine Feuerbälle schlägst du mit Schwert oder Hand zurück. Triffst du ihn damit, wird er schwächer.", "Ist der Schild weg, schlage ihn direkt an.", "", "&6Wofür ist das wichtig?", "Danach öffnet sich das Labyrinth mit dem Minoschwammerl.", "", "&6Gut zu wissen", "Beute: Zepter (Zombie, Lebensentzug, Verstärkung, Zwielicht), Trophäe, Goldrüstung, Perlen und Knochen."]
 			id: "5B16792C8C1E8D9B"
 			title: "Lich"
 			rewards: [{ id: "3C52BD66AC8039EC", type: "xp_levels", xp_levels: 10 }, { id: "617A2AB93492D400", type: "random", table_id: 3139944703258239615L }]
@@ -54,9 +54,9 @@
 		}
 		{
 			dependencies: ["5B16792C8C1E8D9B"]
-			description: ["&6Was ist das?", "Der Minoshroom bewacht das Labyrinth im Sumpf.", "", "&6So gehts", "Wo: in einem Labyrinth im Zwielichtwald. Nimm eine Magische Karte mit, sonst verläufst du dich.", "Vorbereitung: Feuerresistenz-Trank, gute Rüstung, Essen.", "Er rennt auf dich zu. Weiche seitlich aus und schlage nach dem Angriff zu.", "", "&6Wofür ist das wichtig?", "Er öffnet den Weg zur Hydra.", "", "&6Gut zu wissen", "Beute: Meef-Stroganoff, Diamant-Minotaurenaxt, Trophäe."]
+			description: ["&6Was ist das?", "Der Minoschwammerl bewacht das Labyrinth im Sumpf.", "", "&6So gehts", "Wo: in einem Labyrinth im Dämmerwald. Nimm eine Magische Karte mit, sonst verläufst du dich.", "Vorbereitung: Feuerresistenz-Trank, gute Rüstung, Essen.", "Er rennt auf dich zu. Weiche seitlich aus und schlage nach dem Angriff zu.", "", "&6Wofür ist das wichtig?", "Er öffnet den Weg zur Hydra.", "", "&6Gut zu wissen", "Beute: Meef-Stroganoff, Diamant-Minotaurenaxt, Trophäe."]
 			id: "342712AE7D324792"
-			title: "Minoshroom"
+			title: "Minoschwammerl"
 			rewards: [{ id: "4E2ADF01B2881B05", type: "xp_levels", xp_levels: 10 }, { id: "03293E3FE9E0DDC8", type: "random", table_id: 3139944703258239615L }]
 			shape: "gear"
 			tasks: [{ id: "454BA732E348B8C7", type: "kill", entity: "twilightforest:minoshroom", value: 1L, icon: { id: "twilightforest:meef_stroganoff" } }]
@@ -65,7 +65,7 @@
 		}
 		{
 			dependencies: ["342712AE7D324792"]
-			description: ["&6Was ist das?", "Die Hydra hat viele Köpfe. Sie lebt in einer Höhle im Feuersumpf.", "", "&6So gehts", "Wo: Feuersumpf im Zwielichtwald, in der Hydra-Höhle.", "Vorbereitung: Feuerresistenz-Trank, Wasser, gute Rüstung. Sie speit Feuer.", "Schlage die Köpfe, wenn sie den Mund öffnen. Ein Kopf wächst nach, wenn du ihn nicht ausschaltest.", "Bleib nicht direkt vor ihr stehen. Weiche aus, wenn sie beißt.", "", "&6Wofür ist das wichtig?", "Danach folgen Ritter und Ur-Ghast.", "", "&6Gut zu wissen", "Beute: Hydra-Fleisch, Feuriges Blut, Trophäe."]
+			description: ["&6Was ist das?", "Die Hydra hat viele Köpfe. Sie lebt in einer Höhle im Feuersumpf.", "", "&6So gehts", "Wo: Feuersumpf im Dämmerwald, in der Hydra-Höhle.", "Vorbereitung: Feuerresistenz-Trank, Wasser, gute Rüstung. Sie speit Feuer.", "Schlage die Köpfe, wenn sie den Mund öffnen. Ein Kopf wächst nach, wenn du ihn nicht ausschaltest.", "Bleib nicht direkt vor ihr stehen. Weiche aus, wenn sie beißt.", "", "&6Wofür ist das wichtig?", "Danach folgen Ritter und Ur-Ghast.", "", "&6Gut zu wissen", "Beute: Hydra-Fleisch, Feuriges Blut, Trophäe."]
 			id: "76237B0ECD40643E"
 			title: "Hydra"
 			rewards: [{ id: "00C563F45208EB03", type: "xp_levels", xp_levels: 12 }, { id: "5B2A2BE88AB34F14", type: "random", table_id: 3139944703258239615L }]
@@ -76,7 +76,7 @@
 		}
 		{
 			dependencies: ["76237B0ECD40643E"]
-			description: ["&6Was ist das?", "Die Ritterphantome wohnen in der Ritterfestung.", "", "&6So gehts", "Wo: in der Festung der Ritter im Zwielichtwald. Nimm Rüstung und Heiltränke mit.", "Es sind mehrere Phantome. Kämpfe in der Mitte, damit sie nacheinander kommen.", "Weiche aus und schlage zu, sobald sie dich verfehlen.", "", "&6Wofür ist das wichtig?", "Rittermetall für starke Rüstung und Werkzeuge.", "", "&6Gut zu wissen", "Beute: Ritter-Axt, -Spitzhacke, -Schwert, Phantomhelm und -brustplatte."]
+			description: ["&6Was ist das?", "Die Ritterphantome wohnen in der Ritterfestung.", "", "&6So gehts", "Wo: in der Festung der Ritter im Dämmerwald. Nimm Rüstung und Heiltränke mit.", "Es sind mehrere Phantome. Kämpfe in der Mitte, damit sie nacheinander kommen.", "Weiche aus und schlage zu, sobald sie dich verfehlen.", "", "&6Wofür ist das wichtig?", "Rittermetall für starke Rüstung und Werkzeuge.", "", "&6Gut zu wissen", "Beute: Ritter-Axt, -Spitzhacke, -Schwert, Phantomhelm und -brustplatte."]
 			id: "5CD31E7179253C01"
 			title: "Ritterphantome"
 			rewards: [{ id: "67F8DE226209DE74", type: "xp_levels", xp_levels: 10 }, { id: "7A9CCF89CA287CEC", type: "random", table_id: 3139944703258239615L }]
@@ -109,7 +109,7 @@
 		}
 		{
 			dependencies: ["55AC6F18F0BE8BBF"]
-			description: ["&6Was ist das?", "Die Schneekönigin wartet im Eispalast.", "", "&6So gehts", "Wo: im Eispalast im Gletscher des Zwielichtwalds.", "Vorbereitung: Rüstung, Heilung, Bogen.", "Zerstöre ihre Eisblöcke und greife an. Sie schickt Schneebälle.", "", "&6Wofür ist das wichtig?", "Danach öffnet sich der Weg weiter.", "", "&6Gut zu wissen", "Beute: Sucherbogen, Dreifachbogen, Packeis, Trophäe."]
+			description: ["&6Was ist das?", "Die Schneekönigin wartet im Eispalast.", "", "&6So gehts", "Wo: im Eispalast im Gletscher des Dämmerwalds.", "Vorbereitung: Rüstung, Heilung, Bogen.", "Zerstöre ihre Eisblöcke und greife an. Sie schickt Schneebälle.", "", "&6Wofür ist das wichtig?", "Danach öffnet sich der Weg weiter.", "", "&6Gut zu wissen", "Beute: Sucherbogen, Dreifachbogen, Packeis, Trophäe."]
 			id: "60C2E7BB2A1D95A3"
 			title: "Schneekönigin"
 			rewards: [{ id: "751F098D5A41D0A6", type: "xp_levels", xp_levels: 14 }, { id: "51A87E4D769573FA", type: "random", table_id: 3139944703258239615L }]
@@ -132,7 +132,7 @@
 		}
 		{
 			dependencies: ["615E21CD98E6C777"]
-			description: ["&6Was ist das?", "Twilight Forest: Steeleaf wächst in der Wildnis. Daraus entsteht grüne Ausrüstung.", "", "&6So gehts", "Pflanzen in Höhlen und Blöcke abbauen.", "", "&6Wofür ist das wichtig?", "Grüne Ausrüstung, besser als Eisen."]
+			description: ["&6Was ist das?", "Dämmerwald: Stahlblatt wächst in der Wildnis. Daraus entsteht grüne Ausrüstung.", "", "&6So gehts", "Pflanzen in Höhlen und Blöcke abbauen.", "", "&6Wofür ist das wichtig?", "Grüne Ausrüstung, besser als Eisen."]
 			id: "67762AADFE07910B"
 			title: "Stahlblatt"
 			rewards: [{ id: "7680FBED1D2CB8DC", type: "xp_levels", xp_levels: 3 }]
@@ -142,7 +142,7 @@
 		}
 		{
 			dependencies: ["67762AADFE07910B"]
-			description: ["&6Was ist das?", "Eisenholz ist ein gutes Werkzeugmaterial aus dem Zwielichtwald.", "", "&6So gehts", "Schmelze Rohes Eisenholz im Ofen oder Schmelzofen zu einem Eisenholz-Barren.", "", "&6Wofür ist das wichtig?", "Für Eisenholz-Werkzeuge und -Rüstung."]
+			description: ["&6Was ist das?", "Eisenholz ist ein gutes Werkzeugmaterial aus dem Dämmerwald.", "", "&6So gehts", "Schmelze Rohes Eisenholz im Ofen oder Schmelzofen zu einem Eisenholz-Barren.", "", "&6Wofür ist das wichtig?", "Für Eisenholz-Werkzeuge und -Rüstung."]
 			id: "78F1BDE881A7BDDB"
 			title: "Eisenholz"
 			rewards: [{ id: "42C163CDBC7C5B5A", type: "xp_levels", xp_levels: 3 }]
@@ -172,7 +172,7 @@
 		}
 		{
 			dependencies: ["524084D4A60223BB"]
-			description: ["&6Was ist das?", "Der Uncrafting Table zerlegt Items wieder in ihre Teile.", "", "&6So gehts", "Item einlegen und das Ergebnis nehmen.", "", "&6Wofür ist das wichtig?", "Gut, um Verzauberungen zu entfernen oder Fehlcrafts zu retten."]
+			description: ["&6Was ist das?", "Die Zerlegebank zerlegt Items wieder in ihre Teile.", "", "&6So gehts", "Item einlegen und das Ergebnis nehmen.", "", "&6Wofür ist das wichtig?", "Gut, um Verzauberungen zu entfernen oder Fehlcrafts zu retten."]
 			id: "15E58FF47A58FB55"
 			title: "Entschöpfungstisch"
 			rewards: [{ id: "37EE293AA97945E4", type: "item", item: { id: "minecraft:diamond", count: 1 } }]
@@ -193,7 +193,7 @@
 		}
 		{
 			dependencies: ["1EFE3DB449F102E0"]
-			description: ["&6Was ist das?", "Rüstung aus Naga-Schuppen.", "", "&6So gehts", "Naga-Schuppen in der Werkbank.", "", "&6Wofür ist das wichtig?", "Sehr guter Schutz zu Beginn des Zwielichtwalds."]
+			description: ["&6Was ist das?", "Rüstung aus Naga-Schuppen.", "", "&6So gehts", "Naga-Schuppen in der Werkbank.", "", "&6Wofür ist das wichtig?", "Sehr guter Schutz zu Beginn des Dämmerwalds."]
 			icon: { id: "twilightforest:naga_chestplate" }
 			id: "0C1D40BA1DE7EE9D"
 			title: "Naga-Rüstung"
@@ -215,7 +215,7 @@
 		}
 		{
 			dependencies: ["71BE0AF6EB9F8A0C"]
-			description: ["&6Was ist das?", "Eine Axt vom Minoshroom.", "", "&6So gehts", "Den Minoshroom besiegen.", "", "&6Wofür ist das wichtig?", "Hoher Schaden beim Sprint-Angriff."]
+			description: ["&6Was ist das?", "Eine Axt vom Minoschwammerl.", "", "&6So gehts", "Den Minoschwammerl besiegen.", "", "&6Wofür ist das wichtig?", "Hoher Schaden beim Sprint-Angriff."]
 			icon: { id: "twilightforest:diamond_minotaur_axe" }
 			id: "4B73970BB48E917E"
 			title: "Minotaurus-Axt"
@@ -281,7 +281,7 @@
 		}
 		{
 			dependencies: ["57E41ABAF269D36E"]
-			description: ["&6Was ist das?", "Baue ein Portal aus Glowstone und entzünde es mit Wasser.", "Der Aether ist ein Reich in den Wolken. Pass auf, wo du hinfällst!", "", "&6So gehts", "Baue ein Portal aus Glowstone (wie ein Nether-Portal) und gieße Wasser hinein.", "Vorsicht am Rand: Wer herunterfällt, landet in der Oberwelt.", "", "&6Wofür ist das wichtig?", "Der Aether hat drei Dungeons: Bronze (Slider), Silber (Valkyrie-Königin), Gold (Sonnengeist). Jeder bringt starke Ausrüstung.", "", "&6Gut zu wissen", "Das Aether-Portal ist ein Rahmen aus Leuchtstein, den du mit einem Eimer Wasser aktivierst."]
+			description: ["&6Was ist das?", "Baue ein Portal aus Glowstone und entzünde es mit Wasser.", "Der Aether ist ein Reich in den Wolken. Pass auf, wo du hinfällst!", "", "&6So gehts", "Baue ein Portal aus Glowstone (wie ein Nether-Portal) und gieße Wasser hinein.", "Vorsicht am Rand: Wer herunterfällt, landet in der Oberwelt.", "", "&6Wofür ist das wichtig?", "Der Aether hat drei Dungeons: Bronze (Slider), Silber (Walkürenkönigin), Gold (Sonnengeist). Jeder bringt starke Ausrüstung.", "", "&6Gut zu wissen", "Das Aether-Portal ist ein Rahmen aus Leuchtstein, den du mit einem Eimer Wasser aktivierst."]
 			id: "66E57CCD2D7C1EA0"
 			title: "Ins Aether"
 			rewards: [{ id: "7DAB3E278D50F75F", type: "item", item: { id: "minecraft:golden_apple", count: 2 } }]
@@ -291,9 +291,9 @@
 		}
 		{
 			dependencies: ["66E57CCD2D7C1EA0"]
-			description: ["&6Was ist das?", "Skyroot-Holz ist das erste Material des Aethers.", "", "&6So gehts", "Schlage Skyroot-Bäume mit der Hand oder einer Axt. Danach kannst du Bretter und Werkzeuge bauen.", "", "&6Wofür ist das wichtig?", "Daraus werden Werkzeuge und der Gefrierer."]
+			description: ["&6Was ist das?", "Himmelswurzelholz ist das erste Material des Aethers.", "", "&6So gehts", "Schlage Himmelswurzelbäume mit der Hand oder einer Axt. Danach kannst du Bretter und Werkzeuge bauen.", "", "&6Wofür ist das wichtig?", "Daraus werden Werkzeuge und der Gefrierer."]
 			id: "1FAE873C77C46E93"
-			title: "Skyroot"
+			title: "Himmelswurzel"
 			rewards: [{ id: "6E7AE60364E24710", type: "item", item: { id: "aether:skyroot_stick", count: 16 } }]
 			tasks: [{ id: "70EEBD6DF25C5D5C", type: "item", item: { id: "aether:skyroot_log", count: 1 }, count: 8L }]
 			x: 19.50d
@@ -301,9 +301,9 @@
 		}
 		{
 			dependencies: ["1FAE873C77C46E93"]
-			description: ["&6Was ist das?", "Holystone ist der Stein des Aethers.", "", "&6So gehts", "Baue ihn mit einer Spitzhacke ab.", "", "&6Wofür ist das wichtig?", "Für Werkzeuge, Altar, Brütkasten und Gefrierer."]
+			description: ["&6Was ist das?", "Heiligstein ist der Stein des Aethers.", "", "&6So gehts", "Baue ihn mit einer Spitzhacke ab.", "", "&6Wofür ist das wichtig?", "Für Werkzeuge, Altar, Brütkasten und Gefrierer."]
 			id: "5C97666AADA6E478"
-			title: "Holystone"
+			title: "Heiligstein"
 			rewards: [{ id: "3C3BA04D5E93C157", type: "xp_levels", xp_levels: 2 }]
 			tasks: [{ id: "1BAC93C76709F009", type: "item", item: { id: "aether:holystone", count: 1 }, count: 16L }]
 			x: 21.00d
@@ -352,9 +352,9 @@
 		}
 		{
 			dependencies: ["673AD22C2CF89227"]
-			description: ["&6Was ist das?", "Valkyrien bewachen den Silbernen Dungeon.", "", "&6So gehts", "Wo: im Silbernen Dungeon im Aether.", "Nimm ein gutes Schwert und Heilung mit. Die Valkyrien teleportieren sich und greifen mit der Lanze an.", "", "&6Wofür ist das wichtig?", "Der Weg zur Valkyrie-Königin."]
+			description: ["&6Was ist das?", "Walküren bewachen den Silbernen Dungeon.", "", "&6So gehts", "Wo: im Silbernen Dungeon im Aether.", "Nimm ein gutes Schwert und Heilung mit. Die Walküren teleportieren sich und greifen mit der Lanze an.", "", "&6Wofür ist das wichtig?", "Der Weg zur Walkürenkönigin."]
 			id: "3B0D1DB27F5BE513"
-			title: "Valkyrie"
+			title: "Walküre"
 			rewards: [{ id: "6FE3580692C83D94", type: "xp_levels", xp_levels: 8 }, { id: "285221CAADD384B7", type: "random", table_id: 3139944703258239615L }]
 			shape: "gear"
 			tasks: [{ id: "4F9126BC2BF2D5BF", type: "kill", entity: "aether:valkyrie", value: 1L, icon: { id: "aether:valkyrie_lance" } }]
@@ -363,9 +363,9 @@
 		}
 		{
 			dependencies: ["3B0D1DB27F5BE513"]
-			description: ["&6Was ist das?", "Die Valkyrie-Königin ist der Boss des Silbernen Dungeons.", "", "&6So gehts", "Besiege zuerst die Valkyrien, dann kämpfst du gegen die Königin.", "Gutes Schwert, Rüstung und Heiltränke mitnehmen. Sie verlässt öfter das Feld, bleibe in Bewegung.", "", "&6Wofür ist das wichtig?", "Sie lässt den Silbernen Dungeon-Schlüssel fallen.", "", "&6Gut zu wissen", "Beute: Silberner Dungeon-Schlüssel und ein Goldschwert."]
+			description: ["&6Was ist das?", "Die Walkürenkönigin ist der Boss des Silbernen Dungeons.", "", "&6So gehts", "Besiege zuerst die Walküren, dann kämpfst du gegen die Königin.", "Gutes Schwert, Rüstung und Heiltränke mitnehmen. Sie verlässt öfter das Feld, bleibe in Bewegung.", "", "&6Wofür ist das wichtig?", "Sie lässt den Silbernen Dungeon-Schlüssel fallen.", "", "&6Gut zu wissen", "Beute: Silberner Dungeon-Schlüssel und ein Goldschwert."]
 			id: "6045835D096A13DD"
-			title: "Valkyrie-Königin"
+			title: "Walkürenkönigin"
 			rewards: [{ id: "295A2AA3C694BA1B", type: "xp_levels", xp_levels: 12 }, { id: "2EB25D904CD136F9", type: "random", table_id: 3139944703258239615L }]
 			shape: "gear"
 			tasks: [{ id: "7871FB91E4A64A66", type: "kill", entity: "aether:valkyrie_queen", value: 1L, icon: { id: "aether:silver_dungeon_key" } }]
@@ -396,9 +396,9 @@
 		}
 		{
 			dependencies: ["1FAE873C77C46E93"]
-			description: ["&6Was ist das?", "Skyroot-Werkzeug bringt mehr Beute von Aether-Blöcken.", "", "&6So gehts", "Werkbank: 3 Skyroot-Bretter in der oberen Reihe, 2 Skyroot-Stöcke darunter (Spitzhacke, andere Werkzeuge gleiche Muster wie Vanilla).", "", "&6Wofür ist das wichtig?", "Mehr Beute im Aether."]
+			description: ["&6Was ist das?", "Himmelswurzel-Werkzeug bringt mehr Beute von Aether-Blöcken.", "", "&6So gehts", "Werkbank: 3 Himmelswurzelbretter in der oberen Reihe, 2 Himmelswurzelstöcke darunter (Spitzhacke, andere Werkzeuge gleiche Muster wie Vanilla).", "", "&6Wofür ist das wichtig?", "Mehr Beute im Aether."]
 			id: "273054D9EB980709"
-			title: "Skyroot-Werkzeug"
+			title: "Himmelswurzel-Werkzeug"
 			rewards: [{ id: "74F590745EA2A033", type: "xp_levels", xp_levels: 1 }]
 			tasks: [{ id: "329786E6B67CB790", type: "item", item: { id: "aether:skyroot_pickaxe", count: 1 }, count: 1L }]
 			x: 21.00d
@@ -406,9 +406,9 @@
 		}
 		{
 			dependencies: ["273054D9EB980709"]
-			description: ["&6Was ist das?", "Holystone-Werkzeug lässt manchmal Ambrosium fallen.", "", "&6So gehts", "Werkbank: 3 Holystone in der oberen Reihe, 2 Skyroot-Stöcke darunter (Spitzhacke).", "", "&6Wofür ist das wichtig?", "Ambrosium beim Abbauen."]
+			description: ["&6Was ist das?", "Heiligstein-Werkzeug lässt manchmal Ambrosium fallen.", "", "&6So gehts", "Werkbank: 3 Heiligstein in der oberen Reihe, 2 Himmelswurzelstöcke darunter (Spitzhacke).", "", "&6Wofür ist das wichtig?", "Ambrosium beim Abbauen."]
 			id: "6E26A58C85DB675E"
-			title: "Holystone-Werkzeug"
+			title: "Heiligstein-Werkzeug"
 			rewards: [{ id: "35106893A529CBCB", type: "xp_levels", xp_levels: 2 }]
 			tasks: [{ id: "7F424582D5A57D95", type: "item", item: { id: "aether:holystone_pickaxe", count: 1 }, count: 1L }]
 			x: 22.50d
@@ -416,7 +416,7 @@
 		}
 		{
 			dependencies: ["6E26A58C85DB675E"]
-			description: ["&6Was ist das?", "Zanit-Werkzeug wird schneller, je mehr es abgenutzt ist.", "", "&6So gehts", "Werkbank: 3 Zanit in der oberen Reihe, 2 Skyroot-Stöcke darunter (Spitzhacke).", "", "&6Wofür ist das wichtig?", "Schnelles Abbauen, wenn es abgenutzt ist."]
+			description: ["&6Was ist das?", "Zanit-Werkzeug wird schneller, je mehr es abgenutzt ist.", "", "&6So gehts", "Werkbank: 3 Zanit in der oberen Reihe, 2 Himmelswurzelstöcke darunter (Spitzhacke).", "", "&6Wofür ist das wichtig?", "Schnelles Abbauen, wenn es abgenutzt ist."]
 			id: "07F13B009A065054"
 			title: "Zanit-Werkzeug"
 			rewards: [{ id: "55E4E3CF617E3F62", type: "xp_levels", xp_levels: 3 }]
@@ -426,7 +426,7 @@
 		}
 		{
 			dependencies: ["07F13B009A065054"]
-			description: ["&6Was ist das?", "Mit dem Altar verzauberst du Aether-Items mit Ambrosium.", "", "&6So gehts", "Werkbank: 8 Holystone um 1 Zanit in der Mitte (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "", "&6Wofür ist das wichtig?", "Verzaubertes Gravitit und starke Ausrüstung."]
+			description: ["&6Was ist das?", "Mit dem Altar verzauberst du Aether-Items mit Ambrosium.", "", "&6So gehts", "Werkbank: 8 Heiligstein um 1 Zanit in der Mitte (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "", "&6Wofür ist das wichtig?", "Verzaubertes Gravitit und starke Ausrüstung."]
 			id: "12DC1C3E8913D995"
 			title: "Altar"
 			rewards: [{ id: "7B809FD4BD6DDBAE", type: "xp_levels", xp_levels: 2 }]
@@ -436,7 +436,7 @@
 		}
 		{
 			dependencies: ["12DC1C3E8913D995"]
-			description: ["&6Was ist das?", "Der Gefrierer macht Eis-Items und Eis-Anhänger.", "", "&6So gehts", "Werkbank: 3 Holystone oben, Holystone, Eisstein, Holystone in der Mitte, 3 Skyroot-Bretter unten.", "", "&6Wofür ist das wichtig?", "Eis-Anhänger und Eis-Ausrüstung."]
+			description: ["&6Was ist das?", "Der Gefrierer macht Eis-Items und Eis-Anhänger.", "", "&6So gehts", "Werkbank: 3 Heiligstein oben, Heiligstein, Eisstein, Heiligstein in der Mitte, 3 Himmelswurzelbretter unten.", "", "&6Wofür ist das wichtig?", "Eis-Anhänger und Eis-Ausrüstung."]
 			id: "356856BDB85DFFEF"
 			title: "Gefrierer"
 			rewards: [{ id: "4F59BF4103C37FCA", type: "xp_levels", xp_levels: 2 }]
@@ -446,7 +446,7 @@
 		}
 		{
 			dependencies: ["356856BDB85DFFEF"]
-			description: ["&6Was ist das?", "Im Brütkasten brütest du Moa-Eier aus.", "", "&6So gehts", "Werkbank: 8 Holystone um 1 Ambrosium-Fackel in der Mitte.", "", "&6Wofür ist das wichtig?", "So bekommst du ein Moa-Reittier."]
+			description: ["&6Was ist das?", "Im Brütkasten brütest du Moa-Eier aus.", "", "&6So gehts", "Werkbank: 8 Heiligstein um 1 Ambrosium-Fackel in der Mitte.", "", "&6Wofür ist das wichtig?", "So bekommst du ein Moa-Reittier."]
 			id: "181DB572BCCAB385"
 			title: "Brütkasten"
 			rewards: [{ id: "74D083170A7BCB14", type: "xp_levels", xp_levels: 2 }]
@@ -466,7 +466,7 @@
 		}
 		{
 			dependencies: ["11137872100623CD"]
-			description: ["&6Was ist das?", "Mit der Gravitit-Spitzhacke lässt du Blöcke schweben.", "", "&6So gehts", "Werkbank: 3 Verzaubertes Gravitit in der oberen Reihe, 2 Skyroot-Stöcke darunter.", "Rechtsklick auf einen Block, er schwebt.", "", "&6Wofür ist das wichtig?", "Baue im Aether mit schwebenden Blöcken."]
+			description: ["&6Was ist das?", "Mit der Gravitit-Spitzhacke lässt du Blöcke schweben.", "", "&6So gehts", "Werkbank: 3 Verzaubertes Gravitit in der oberen Reihe, 2 Himmelswurzelstöcke darunter.", "Rechtsklick auf einen Block, er schwebt.", "", "&6Wofür ist das wichtig?", "Baue im Aether mit schwebenden Blöcken."]
 			id: "27257B938760EA1E"
 			title: "Gravitit-Spitzhacke"
 			rewards: [{ id: "5783FE28EAE68947", type: "xp_levels", xp_levels: 4 }, { id: "22EE85736F3C7960", type: "random", table_id: 3139944703258239615L }]
@@ -496,9 +496,9 @@
 		}
 		{
 			dependencies: ["7F8313E3B6B36172"]
-			description: ["&6Was ist das?", "Valkyrie-Werkzeug und -Rüstung bekommst du im Silbernen Dungeon.", "", "&6So gehts", "Öffne die Truhen im Silbernen Dungeon, nachdem du die Valkyrien besiegt hast.", "", "&6Wofür ist das wichtig?", "Starke Ausrüstung."]
+			description: ["&6Was ist das?", "Walküren-Werkzeug und -Rüstung bekommst du im Silbernen Dungeon.", "", "&6So gehts", "Öffne die Truhen im Silbernen Dungeon, nachdem du die Walküren besiegt hast.", "", "&6Wofür ist das wichtig?", "Starke Ausrüstung."]
 			id: "3CDF75A549A4527D"
-			title: "Valkyrie-Ausrüstung"
+			title: "Walküren-Ausrüstung"
 			rewards: [{ id: "1B06E12CC507D1D9", type: "xp_levels", xp_levels: 6 }, { id: "530406F15165BEC1", type: "random", table_id: 3139944703258239615L }]
 			tasks: [{ id: "470330C50F011304", type: "item", item: { id: "aether:valkyrie_pickaxe", count: 1 }, count: 1L }]
 			x: 30.00d
@@ -528,7 +528,7 @@
 		}
 		{
 			dependencies: ["66574B53D962C7E3"]
-			description: ["&6Was ist das?", "Ein Stein, der dich heilt.", "", "&6So gehts", "Holystone im Altar verzaubern.", "", "&6Wofür ist das wichtig?", "Heilung ohne Essen."]
+			description: ["&6Was ist das?", "Ein Stein, der dich heilt.", "", "&6So gehts", "Heiligstein im Altar verzaubern.", "", "&6Wofür ist das wichtig?", "Heilung ohne Essen."]
 			icon: { id: "aether:healing_stone" }
 			id: "0AAC6B32022C69CA"
 			title: "Heilstein"
@@ -593,9 +593,9 @@
 		}
 		{
 			dependencies: ["3DBD09A6D848B618"]
-			description: ["&6Was ist das?", "Cockatrices sind giftige Vögel in der Nacht.", "", "&6So gehts", "Vorsichtig kämpfen.", "", "&6Wofür ist das wichtig?", "Giftpfeile."]
+			description: ["&6Was ist das?", "Kokatrixe sind giftige Vögel in der Nacht.", "", "&6So gehts", "Vorsichtig kämpfen.", "", "&6Wofür ist das wichtig?", "Giftpfeile."]
 			id: "5BFDF8C4C58F2381"
-			title: "Cockatrice"
+			title: "Kokatrix"
 			rewards: [{ id: "37559E0A147D7BF0", type: "xp_levels", xp_levels: 3 }, { id: "502ADDD9E29EAFE3", type: "random", table_id: 3139944703258239615L }]
 			shape: "gear"
 			tasks: [{ id: "0BA1CCC2971C818E", type: "kill", entity: "aether:cockatrice", value: 1L, icon: { id: "aether:poison_dart" } }]
@@ -604,7 +604,7 @@
 		}
 		{
 			dependencies: ["388349920682B0BC"]
-			description: ["&6Was ist das?", "Das Zeitalter der Welten hat begonnen. Jede Linie, die von hier abgeht, ist ein eigener Zweig.", "Zweige: Zwielichtwald, Zwielicht-Schmiede, Zwielicht-Beute, Aether, Aether-Werkstatt, Aether-Ausrüstung, Aether-Schätze, Aether-Leben.", "", "&6So gehts", "Wähle einen Zweig und arbeite ihn von links nach rechts ab. Manche Zweige teilen sich weiter auf.", "Die Abschluss-Quest ganz rechts braucht nur die wichtigen Zweige. Alle anderen sind freiwillig, lohnen sich aber.", "", "&6Wofür ist das wichtig?", "Mit dem Abschluss dieses Zeitalters geht es ins nächste. Nebenzweige kannst du jederzeit später machen."]
+			description: ["&6Was ist das?", "Das Zeitalter der Welten hat begonnen. Jede Linie, die von hier abgeht, ist ein eigener Zweig.", "Zweige: Dämmerwald, Zwielicht-Schmiede, Zwielicht-Beute, Aether, Aether-Werkstatt, Aether-Ausrüstung, Aether-Schätze, Aether-Leben.", "", "&6So gehts", "Wähle einen Zweig und arbeite ihn von links nach rechts ab. Manche Zweige teilen sich weiter auf.", "Die Abschluss-Quest ganz rechts braucht nur die wichtigen Zweige. Alle anderen sind freiwillig, lohnen sich aber.", "", "&6Wofür ist das wichtig?", "Mit dem Abschluss dieses Zeitalters geht es ins nächste. Nebenzweige kannst du jederzeit später machen."]
 			icon: { id: "twilightforest:magic_map" }
 			id: "760DF08E063B1E50"
 			title: "Beginn: Zeitalter der Welten"
@@ -634,7 +634,7 @@
 			icon: { id: "aether:skyroot_pickaxe" }
 			id: "2B468677D68A25FA"
 			hide_dependency_lines: true
-			title: "Aether Skyroot-Set"
+			title: "Aether-Himmelswurzel-Set"
 			rewards: [{ id: "7CD446B2327150C6", type: "random", table_id: 3139944703258239615L }]
 			tasks: [{ id: "684B6E81E948E533", type: "checkmark" }]
 			x: 22.50d
@@ -646,7 +646,7 @@
 			icon: { id: "aether:holystone_pickaxe" }
 			id: "581E2999BCC83209"
 			hide_dependency_lines: true
-			title: "Aether Holystone-Set"
+			title: "Aether-Heiligstein-Set"
 			rewards: [{ id: "1E1CBF17BC7D0747", type: "random", table_id: 3139944703258239615L }]
 			tasks: [{ id: "6EC978D467B968DF", type: "checkmark" }]
 			x: 24.00d
@@ -658,7 +658,7 @@
 			icon: { id: "aether:zanite_pickaxe" }
 			id: "246B4B184049D1FD"
 			hide_dependency_lines: true
-			title: "Aether Zanite-Set"
+			title: "Aether-Zanit-Set"
 			rewards: [{ id: "448513A69C26A17E", type: "random", table_id: 3139944703258239615L }]
 			tasks: [{ id: "4B56906E70B01968", type: "checkmark" }]
 			x: 25.50d
@@ -670,7 +670,7 @@
 			icon: { id: "aether:gravitite_pickaxe" }
 			id: "52D377E0D3B472B9"
 			hide_dependency_lines: true
-			title: "Aether Gravitite-Set"
+			title: "Aether-Gravitit-Set"
 			rewards: [{ id: "7BB8ED92103C1B8B", type: "random", table_id: 3139944703258239615L }]
 			tasks: [{ id: "248B35E5B6CC45A6", type: "checkmark" }]
 			x: 27.00d
@@ -682,7 +682,7 @@
 			icon: { id: "aether:valkyrie_pickaxe" }
 			id: "78F60C90E6B45DD1"
 			hide_dependency_lines: true
-			title: "Aether Valkyrie-Set"
+			title: "Aether-Walküren-Set"
 			rewards: [{ id: "7D394780E309576F", type: "random", table_id: 3139944703258239615L }]
 			tasks: [{ id: "751230F7A978790D", type: "checkmark" }]
 			x: 28.50d
@@ -690,7 +690,7 @@
 		}
 		{
 			dependencies: ["615E21CD98E6C777"]
-			description: ["&6Was ist das?", "Leuchtende Beeren aus dem Zwielichtwald.", "", "&6So gehts", "Suche in den Wäldern nach den hellen Beerensträuchern.", "", "&6Wofür ist das wichtig?", "Eine natürliche Lichtquelle für deinen Weg."]
+			description: ["&6Was ist das?", "Leuchtende Beeren aus dem Dämmerwald.", "", "&6So gehts", "Suche in den Wäldern nach den hellen Beerensträuchern.", "", "&6Wofür ist das wichtig?", "Eine natürliche Lichtquelle für deinen Weg."]
 			id: "60E79D907C1E0EC8"
 			title: "Fackelbeeren"
 			rewards: [{ id: "6ECA97D9EC417778", type: "xp_levels", xp_levels: 2 }, { id: "07061096F2387DC2", type: "random", table_id: 3139944703258239615L }]
@@ -710,7 +710,7 @@
 		}
 		{
 			dependencies: ["696A20D593371128"]
-			description: ["&6Was ist das?", "Schuppen der Naga aus dem Zwielichtwald.", "", "&6So gehts", "Besiege die Naga, sie lässt Schuppen fallen.", "", "&6Wofür ist das wichtig?", "Material für starke Naga-Rüstung."]
+			description: ["&6Was ist das?", "Schuppen der Naga aus dem Dämmerwald.", "", "&6So gehts", "Besiege die Naga, sie lässt Schuppen fallen.", "", "&6Wofür ist das wichtig?", "Material für starke Naga-Rüstung."]
 			hide_until_deps_complete: true
 			id: "094EBC04AF376F17"
 			title: "Nagaschuppe"
@@ -721,7 +721,7 @@
 		}
 		{
 			dependencies: ["342712AE7D324792"]
-			description: ["&6Was ist das?", "Ein deftiges Gericht aus dem Zwielichtwald.", "", "&6So gehts", "Besiege den Minoshroom und koche dann das Gericht. Das Rezept zeigt dir das Rezeptbuch: Maus aufs Item und R drücken.", "", "&6Wofür ist das wichtig?", "Sättigt stark und heilt dich."]
+			description: ["&6Was ist das?", "Ein deftiges Gericht aus dem Dämmerwald.", "", "&6So gehts", "Besiege den Minoschwammerl und koche dann das Gericht. Das Rezept zeigt dir das Rezeptbuch: Maus aufs Item und R drücken.", "", "&6Wofür ist das wichtig?", "Sättigt stark und heilt dich."]
 			hide_until_deps_complete: true
 			id: "6BA3B8C7C224B6A9"
 			title: "Meef-Stroganoff"
@@ -732,7 +732,7 @@
 		}
 		{
 			dependencies: ["76237B0ECD40643E"]
-			description: ["&6Was ist das?", "Ein riesiges Stück Fleisch von der Hydra.", "", "&6So gehts", "Besiege die Hydra und sammle die Keule.", "", "&6Wofür ist das wichtig?", "Eine der besten Nahrungsquellen im Zwielichtwald."]
+			description: ["&6Was ist das?", "Ein riesiges Stück Fleisch von der Hydra.", "", "&6So gehts", "Besiege die Hydra und sammle die Keule.", "", "&6Wofür ist das wichtig?", "Eine der besten Nahrungsquellen im Dämmerwald."]
 			hide_until_deps_complete: true
 			id: "492FEFA7AB006DAB"
 			title: "Hydra-Keule"
@@ -743,7 +743,7 @@
 		}
 		{
 			dependencies: ["66280F7D142AA7D1"]
-			description: ["&6Was ist das?", "Tränen des Ur-Ghast.", "", "&6So gehts", "Besiege den Ur-Ghast im Turm.", "", "&6Wofür ist das wichtig?", "Zutat für mächtige Gegenstände im Zwielichtwald."]
+			description: ["&6Was ist das?", "Tränen des Ur-Ghast.", "", "&6So gehts", "Besiege den Ur-Ghast im Turm.", "", "&6Wofür ist das wichtig?", "Zutat für mächtige Gegenstände im Dämmerwald."]
 			hide_until_deps_complete: true
 			id: "6D0B7C82577F7F4A"
 			title: "Feurige Tränen"
@@ -795,9 +795,9 @@
 		}
 		{
 			dependencies: ["5C97666AADA6E478"]
-			description: ["&6Was ist das?", "Rutschiger Boden, auf dem man schnell gleitet.", "", "&6So gehts", "Baue ihn in den Inseln des Aethers ab.", "", "&6Wofür ist das wichtig?", "Mit Quicksoil entstehen schnelle Wege und Glas."]
+			description: ["&6Was ist das?", "Rutschiger Boden, auf dem man schnell gleitet.", "", "&6So gehts", "Baue ihn in den Inseln des Aethers ab.", "", "&6Wofür ist das wichtig?", "Mit Flinkerde entstehen schnelle Wege und Glas."]
 			id: "1D470F3374317AA8"
-			title: "Quicksoil"
+			title: "Flinkerde"
 			rewards: [{ id: "1DF73006258A429E", type: "xp_levels", xp_levels: 2 }, { id: "161C556A46B7BC77", type: "random", table_id: 3139944703258239615L }]
 			tasks: [{ id: "3B62019E20CCC069", type: "item", item: { id: "aether:quicksoil", count: 1 }, count: 8L }]
 			x: 22.50d
@@ -815,7 +815,7 @@
 		}
 		{
 			dependencies: ["696A20D593371128"]
-			description: ["&6Was ist das?", "Schritt-für-Schritt-Anleitung für diesen Boss.", "", "&6So gehts", "Die Naga wartet im Naga-Hof, einem ummauerten Platz mit Steinkreis im Zwielichtwald (die Magische Karte zeigt ihn).", "Sie greift im Sturm an: Weiche seitlich aus, wenn sie auf dich zurast, und schlage dann auf den Kopf. Ein Schild hilft.", "Bleibe nicht in Ecken stehen, sonst wirst du eingekesselt.", "", "&6Wofür ist das wichtig?", "Erst nach der Naga lassen sich die nächsten Gebiete sicher betreten."]
+			description: ["&6Was ist das?", "Schritt-für-Schritt-Anleitung für diesen Boss.", "", "&6So gehts", "Die Naga wartet im Naga-Hof, einem ummauerten Platz mit Steinkreis im Dämmerwald (die Magische Karte zeigt ihn).", "Sie greift im Sturm an: Weiche seitlich aus, wenn sie auf dich zurast, und schlage dann auf den Kopf. Ein Schild hilft.", "Bleibe nicht in Ecken stehen, sonst wirst du eingekesselt.", "", "&6Wofür ist das wichtig?", "Erst nach der Naga lassen sich die nächsten Gebiete sicher betreten."]
 			icon: { id: "twilightforest:naga_scale" }
 			id: "358FFAE3D3E9AA34"
 			title: "Anleitung: Naga"
@@ -870,7 +870,7 @@
 		}
 		{
 			dependencies: ["60C2E7BB2A1D95A3"]
-			description: ["&6Was ist das?", "Schritt-für-Schritt-Anleitung für diesen Boss.", "", "&6So gehts", "Sie wartet oben im Gletscherpalast. Sie schießt Eis und lässt Eiskugeln um sich kreisen.", "Zerstöre zuerst die kreisenden Eisblöcke, dann ist sie verwundbar. Feuerschutz und Heilung helfen.", "", "&6Wofür ist das wichtig?", "Sie ist eine der letzten Herausforderungen im Zwielichtwald."]
+			description: ["&6Was ist das?", "Schritt-für-Schritt-Anleitung für diesen Boss.", "", "&6So gehts", "Sie wartet oben im Gletscherpalast. Sie schießt Eis und lässt Eiskugeln um sich kreisen.", "Zerstöre zuerst die kreisenden Eisblöcke, dann ist sie verwundbar. Feuerschutz und Heilung helfen.", "", "&6Wofür ist das wichtig?", "Sie ist eine der letzten Herausforderungen im Dämmerwald."]
 			icon: { id: "twilightforest:snow_queen_trophy" }
 			id: "0C4C7A4CB4DF686D"
 			title: "Anleitung: Schneekönigin"
@@ -895,7 +895,7 @@
 			description: ["&6Was ist das?", "Schritt-für-Schritt-Anleitung für diesen Boss.", "", "&6So gehts", "Sie lebt im Silber-Dungeon. Besiege erst die Valkyren, um Medaillen zu sammeln, dann darf die Königin kämpfen.", "Sie wirft Blitze: Bleibe in Bewegung und greife sie an, wenn sie landet. Eine Feder (Goldene Feder) hilft gegen Fallschaden.", "", "&6Wofür ist das wichtig?", "Sie gibt den Silber-Schlüssel und starke Ausrüstung."]
 			icon: { id: "aether:silver_dungeon_key" }
 			id: "4E2490D52895813D"
-			title: "Anleitung: Valkyrie-Königin"
+			title: "Anleitung: Walkürenkönigin"
 			rewards: [{ id: "097F8BEC726BAAEE", type: "xp_levels", xp_levels: 3 }, { id: "375F8273F7C56EE7", type: "random", table_id: 3139944703258239615L }]
 			tasks: [{ id: "6ED99F2B544FB391", type: "checkmark" }]
 			x: 31.50d

@@ -22,7 +22,7 @@
 		}
 		{
 			dependencies: ["269F5FBF41678363"]
-			description: ["&6Was ist das?", "Das Hauptschwert der Eisenzeit.", "", "&6So gehts", "Zwei Eisenbarren, darunter das Steinschwert statt des Stocks.", "", "&6Wofür ist das wichtig?", "Pflicht für den Aufstieg. Aus dem Eisenschwert baust du auch alle Eisen-Spezialwaffen."]
+			description: ["&6Was ist das?", "Das Hauptschwert der Eisenzeit.", "", "&6So gehts", "Zwei Eisenbarren, darunter ein Stock.", "", "&6Wofür ist das wichtig?", "Pflicht für den Aufstieg."]
 			icon: { id: "minecraft:iron_sword" }
 			id: "59E93DB37E085659"
 			hide_dependent_lines: true
@@ -308,7 +308,7 @@
 		}
 		{
 			dependencies: ["2EE4F5E60159E64F"]
-			description: ["&6Was ist das?", "Trading Post: Handel mit allen Dorfbewohnern in der Nähe auf einmal.", "", "&6So gehts", "Aufstellen und öffnen.", "", "&6Wofür ist das wichtig?", "Kein Laufen von Haus zu Haus."]
+			description: ["&6Was ist das?", "Handelsposten: Handel mit allen Dorfbewohnern in der Nähe auf einmal.", "", "&6So gehts", "Aufstellen und öffnen.", "", "&6Wofür ist das wichtig?", "Kein Laufen von Haus zu Haus."]
 			icon: { id: "tradingpost:trading_post" }
 			id: "119323FAF05B0781"
 			title: "Handelsposten"
@@ -341,7 +341,7 @@
 		}
 		{
 			dependencies: ["6077C06A96337BE4"]
-			description: ["&6Was ist das?", "Ein Terminal zeigt den Inhalt vieler Kisten an einem Ort.", "", "&6So gehts", "Baue ein Storage Terminal.", "Verbinde Kisten mit Inventory Connector und Inventory Cable mit dem Terminal.", "Öffne das Terminal und suche oben nach Items.", "Stelle das Terminal (Storage Terminal) neben eine Kiste oder verbinde es mit Kabeln.", "Öffne es, suche oben nach Namen und nimm heraus, was du brauchst.", "", "&6Wofür ist das wichtig?", "Statt zwanzig Kisten zu durchsuchen, hast du ein Suchfenster für alles. Das Herz deiner Basis."]
+			description: ["&6Was ist das?", "Ein Terminal zeigt den Inhalt vieler Kisten an einem Ort.", "", "&6So gehts", "Baue ein Lagerterminal.", "Verbinde Kisten mit Inventarverbinder und Inventarkabel mit dem Terminal.", "Öffne das Terminal und suche oben nach Items.", "Stelle das Terminal (Lagerterminal) neben eine Kiste oder verbinde es mit Kabeln.", "Öffne es, suche oben nach Namen und nimm heraus, was du brauchst.", "", "&6Wofür ist das wichtig?", "Statt zwanzig Kisten zu durchsuchen, hast du ein Suchfenster für alles. Das Herz deiner Basis."]
 			id: "68F179F7BC6AF54D"
 			hide_dependency_lines: true
 			title: "Tom Storage: Terminal"
@@ -352,7 +352,7 @@
 		}
 		{
 			dependencies: ["68F179F7BC6AF54D"]
-			description: ["&6Was ist das?", "Der Inventory Connector verbindet eine Kiste mit dem Netz.", "Das Inventory Cable zieht die Verbindung weiter.", "", "&6So gehts", "Lege Kabel von Kiste zu Kiste und zum Terminal.", "Alle Kisten am Kabel erscheinen im Terminal.", "", "&6Wofür ist das wichtig?", "So wächst dein Lager mit: Einfach neue Kisten ans Kabel hängen."]
+			description: ["&6Was ist das?", "Der Inventarverbinder verbindet eine Kiste mit dem Netz.", "Das Inventarkabel zieht die Verbindung weiter.", "", "&6So gehts", "Lege Kabel von Kiste zu Kiste und zum Terminal.", "Alle Kisten am Kabel erscheinen im Terminal.", "", "&6Wofür ist das wichtig?", "So wächst dein Lager mit: Einfach neue Kisten ans Kabel hängen."]
 			id: "313A5694ECE0F1F4"
 			title: "Verbindungen"
 			rewards: [{ id: "1B89C38DB0934870", type: "xp_levels", xp_levels: 2 }]
@@ -362,9 +362,9 @@
 		}
 		{
 			dependencies: ["313A5694ECE0F1F4"]
-			description: ["&6Was ist das?", "Das Crafting Terminal ist ein Terminal mit eingebauter Werkbank.", "Es nimmt Material direkt aus den verbundenen Kisten.", "", "&6So gehts", "Rezept: Werkbank: 4x Werkbank, 4x Diamant, Lagerterminal (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "Wie das normale Terminal anschließen.", "Craftest du etwas, holt es die Zutaten direkt aus dem Lager. Mit dem Rezeptbuch klickst du ein Rezept einfach hinein.", "", "&6Wofür ist das wichtig?", "Der bequemste Ort zum Craften im ganzen Pack."]
+			description: ["&6Was ist das?", "Das Werkbank-Terminal ist ein Terminal mit eingebauter Werkbank.", "Es nimmt Material direkt aus den verbundenen Kisten.", "", "&6So gehts", "Rezept: Werkbank: 4x Werkbank, 4x Diamant, Lagerterminal (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "Wie das normale Terminal anschließen.", "Craftest du etwas, holt es die Zutaten direkt aus dem Lager. Mit dem Rezeptbuch klickst du ein Rezept einfach hinein.", "", "&6Wofür ist das wichtig?", "Der bequemste Ort zum Craften im ganzen Pack."]
 			id: "3869E07C7FB2C538"
-			title: "Crafting Terminal"
+			title: "Werkbank-Terminal"
 			rewards: [{ id: "68B47E685B92F437", type: "item", item: { id: "minecraft:diamond", count: 1 } }, { id: "576073E2DA8A5C25", type: "random", table_id: 9122779297218428223L }]
 			tasks: [{ id: "043EE370215D9104", type: "item", item: { id: "toms_storage:crafting_terminal", count: 1 }, count: 1L }]
 			x: 12.00d
@@ -422,7 +422,7 @@
 		}
 		{
 			dependencies: ["77FBA141180AC46F"]
-			description: ["&6Was ist das?", "Mit dem Crafting-Upgrade hast du immer eine Werkbank dabei.", "", "&6So gehts", "Upgrade einsetzen, dann erscheint ein Werkbank-Tab im Rucksack.", "", "&6Wofür ist das wichtig?", "Unterwegs herstellen, ohne eine Werkbank aufzustellen."]
+			description: ["&6Was ist das?", "Mit dem Werkbank-Upgrade hast du immer eine Werkbank dabei.", "", "&6So gehts", "Upgrade einsetzen, dann erscheint ein Werkbank-Tab im Rucksack.", "", "&6Wofür ist das wichtig?", "Unterwegs herstellen, ohne eine Werkbank aufzustellen."]
 			id: "31297889BD1F219C"
 			title: "Werkbank im Rucksack"
 			rewards: [{ id: "5D6444EB93324E21", type: "xp_levels", xp_levels: 2 }]
@@ -442,7 +442,7 @@
 		}
 		{
 			dependencies: ["49BB01500F3B46A5"]
-			description: ["&6Was ist das?", "Das Refill-Upgrade füllt deine Schnellleiste automatisch nach, z.B. Fackeln oder Blöcke.", "", "&6So gehts", "Upgrade einsetzen und die Items im Filter wählen, z.B. Fackeln oder Essen.", "", "&6Wofür ist das wichtig?", "Du hast nie wieder leere Fackeln mitten in der Höhle."]
+			description: ["&6Was ist das?", "Das Nachfüll-Upgrade füllt deine Schnellleiste automatisch nach, z.B. Fackeln oder Blöcke.", "", "&6So gehts", "Upgrade einsetzen und die Items im Filter wählen, z.B. Fackeln oder Essen.", "", "&6Wofür ist das wichtig?", "Du hast nie wieder leere Fackeln mitten in der Höhle."]
 			id: "32D2DD893BEB596B"
 			title: "Nachfüllen"
 			rewards: [{ id: "2B1E9E3915E36D21", type: "xp_levels", xp_levels: 2 }]
@@ -562,7 +562,7 @@
 		}
 		{
 			dependencies: ["756BA580078912C2"]
-			description: ["&6Was ist das?", "Mit der Warp-Schriftrolle reist du zu einem Waystone, auch ohne einen in der Nähe.", "Du findest sie in Truhen oder kannst sie herstellen.", "", "&6So gehts", "Halte sie in der Hand und benutze sie (Rechtsklick).", "Wähle den Ziel-Wegstein aus der Liste.", "", "&6Wofür ist das wichtig?", "Perfekt für Notfälle in Dungeons oder wenn du dich verlaufen hast. Später gibt es auch den Warpstein, der wiederverwendbar ist."]
+			description: ["&6Was ist das?", "Mit der Warp-Schriftrolle reist du zu einem Wegstein, auch ohne einen in der Nähe.", "Du findest sie in Truhen oder kannst sie herstellen.", "", "&6So gehts", "Halte sie in der Hand und benutze sie (Rechtsklick).", "Wähle den Ziel-Wegstein aus der Liste.", "", "&6Wofür ist das wichtig?", "Perfekt für Notfälle in Dungeons oder wenn du dich verlaufen hast. Später gibt es auch den Warpstein, der wiederverwendbar ist."]
 			id: "3E45566A9BA84A3F"
 			hide_dependency_lines: true
 			title: "Warp-Schriftrolle"
@@ -593,10 +593,10 @@
 		}
 		{
 			dependencies: ["239D2FCBF658A66E"]
-			description: ["&6Was ist das?", "Ein Sharestone verbindet alle Sharestones gleicher Farbe. Perfekt für die Gruppe.", "", "&6So gehts", "Zwei Teilsteine derselben Farbe aufstellen.", "", "&6Wofür ist das wichtig?", "Eigene Reisenetze, z.B. nur zwischen deinen Farmen."]
+			description: ["&6Was ist das?", "Ein Teilstein verbindet alle Teilsteine gleicher Farbe. Perfekt für die Gruppe.", "", "&6So gehts", "Zwei Teilsteine derselben Farbe aufstellen.", "", "&6Wofür ist das wichtig?", "Eigene Reisenetze, z.B. nur zwischen deinen Farmen."]
 			icon: { id: "waystones:purple_sharestone" }
 			id: "602DE7918845B4BC"
-			title: "Teilstein (Sharestone)"
+			title: "Teilstein"
 			rewards: [{ id: "245C5DA1130BF7B3", type: "item", item: { id: "minecraft:ender_pearl", count: 2 } }]
 			tasks: [{ id: "233FF3621332ACF3", type: "checkmark" }]
 			x: 15.00d
@@ -614,10 +614,10 @@
 		}
 		{
 			dependencies: ["112A630642C644E1"]
-			description: ["&6Was ist das?", "Ein Portstone teleportiert dich zu einem bekannten Wegstein, ohne selbst einer zu sein.", "", "&6So gehts", "Aufstellen und Ziel wählen.", "", "&6Wofür ist das wichtig?", "Bequem für feste Reisepunkte."]
+			description: ["&6Was ist das?", "Ein Portstein teleportiert dich zu einem bekannten Wegstein, ohne selbst einer zu sein.", "", "&6So gehts", "Aufstellen und Ziel wählen.", "", "&6Wofür ist das wichtig?", "Bequem für feste Reisepunkte."]
 			icon: { id: "waystones:purple_portstone" }
 			id: "2D5A3E8FCEFE5BBC"
-			title: "Portstone"
+			title: "Portstein"
 			rewards: [{ id: "692982D2B0F63E67", type: "xp_levels", xp_levels: 3 }, { id: "7906B273834B8BE4", type: "random", table_id: 9122779297218428223L }]
 			tasks: [{ id: "4FB6AD78F02DAD46", type: "checkmark" }]
 			x: 18.00d
@@ -636,7 +636,7 @@
 		}
 		{
 			dependencies: ["624FC3A780C75C5B"]
-			description: ["&6Was ist das?", "Artifacts sind besondere Gegenstände. Man kann sie nicht herstellen.", "Du findest sie in Truhen, unterirdischen Lagern und bei Mimics (Truhen-Monster).", "", "&6So gehts", "In Truhen in Höhlen und Dungeons. Auch Mimics (lebende Truhen) haben welche.", "", "&6Wofür ist das wichtig?", "Jedes Artefakt macht dich stärker oder schneller."]
+			description: ["&6Was ist das?", "Artifacts sind besondere Gegenstände. Man kann sie nicht herstellen.", "Du findest sie in Truhen, unterirdischen Lagern und bei Imitatoren (Truhen-Monster).", "", "&6So gehts", "In Truhen in Höhlen und Dungeons. Auch Imitatoren (lebende Truhen) haben welche.", "", "&6Wofür ist das wichtig?", "Jedes Artefakt macht dich stärker oder schneller."]
 			icon: { id: "artifacts:umbrella" }
 			id: "0EC1EAFA54BE498F"
 			title: "Artifacts finden"
@@ -680,7 +680,7 @@
 		}
 		{
 			dependencies: ["1375D3BF673B89FD"]
-			description: ["&6Was ist das?", "Yungs Mods verbessern Minen, Dungeons, Festungen und Tempel. Erkunde eine Better Stronghold oder Better Mineshaft.", "", "&6So gehts", "Better Mineshafts findest du in Höhlen, Better Strongholds mit Enderaugen.", "Achte auf Fallen in Wüstentempeln und Dschungeltempeln.", "", "&6Wofür ist das wichtig?", "Die Festung (Stronghold) brauchst du für das Endportal. Minen haben Schienen, Kohle und Beute für den Anfang."]
+			description: ["&6Was ist das?", "Yungs Mods verbessern Minen, Dungeons, Festungen und Tempel. Erkunde eine Better Stronghold oder Better Mineshaft.", "", "&6So gehts", "Better Mineshafts findest du in Höhlen, Better Strongholds mit Enderaugen.", "Achte auf Fallen in Wüstentempeln und Dschungeltempeln.", "", "&6Wofür ist das wichtig?", "Die Festung brauchst du für das Endportal. Minen haben Schienen, Kohle und Beute für den Anfang."]
 			icon: { id: "minecraft:stone_bricks" }
 			id: "31E60C11D54094B5"
 			title: "Yungs Bauten"
@@ -691,7 +691,7 @@
 		}
 		{
 			dependencies: ["31E60C11D54094B5"]
-			description: ["&6Was ist das?", "Plünderer-Außenposten sind gefährlich. Besiege einen Plünderer.", "", "&6So gehts", "Außenposten erkennst du am grauen Turm. Töte den Anführer mit Banner, dann bekommst du ein schlechtes Omen.", "", "&6Wofür ist das wichtig?", "Ein Dorf-Überfall mit schlechtem Omen bringt Beute und Smaragde. Den Totem der Unsterblichkeit lässt der Magier (Evoker) in Raids und Waldanwesen fallen."]
+			description: ["&6Was ist das?", "Plünderer-Außenposten sind gefährlich. Besiege einen Plünderer.", "", "&6So gehts", "Außenposten erkennst du am grauen Turm. Töte den Anführer mit Banner, dann bekommst du ein schlechtes Omen.", "", "&6Wofür ist das wichtig?", "Ein Dorf-Überfall mit schlechtem Omen bringt Beute und Smaragde. Den Totem der Unsterblichkeit lässt der Magier in Raids und Waldanwesen fallen."]
 			id: "54A182519ADC46EC"
 			title: "Der Plünderer"
 			rewards: [{ id: "34FFE03044864763", type: "item", item: { id: "minecraft:emerald", count: 4 } }, { id: "557F53B5273046F3", type: "random", table_id: 9122779297218428223L }]
@@ -812,7 +812,7 @@
 		}
 		{
 			dependencies: ["52166E69EAACE45E"]
-			description: ["&6Was ist das?", "Variants and Ventures: neue Zombie- und Skelett-Varianten wie Thicket, Gelid und Murk.", "", "&6So gehts", "Besiege einen Thicket im Dschungel oder Wald.", "", "&6Wofür ist das wichtig?", "Jede Variante hat eigene Tricks."]
+			description: ["&6Was ist das?", "Variants and Ventures: neue Zombie- und Skelett-Varianten wie Urwaldzombie, Frostzombie und Ozeanskelett.", "", "&6So gehts", "Besiege einen Urwaldzombie im Dschungel oder Wald.", "", "&6Wofür ist das wichtig?", "Jede Variante hat eigene Tricks."]
 			icon: { id: "variantsandventures:thicket_spawn_egg" }
 			id: "191B01FC4D9F7B7C"
 			title: "Varianten der Welt"
@@ -1050,7 +1050,7 @@
 		}
 		{
 			dependencies: ["56184FBD96403098"]
-			description: ["&6Was ist das?", "Illager der Invasion tauchen in Villen und bei Raids auf. Der Prellbock (Basher) ist stark gepanzert.", "", "&6So gehts", "Eisenrüstung, Schild, Heiltränke. Kämpfe nicht allein.", "", "&6Wofür ist das wichtig?", "Erster Test mit Eisenausrüstung gegen die neuen Illager."]
+			description: ["&6Was ist das?", "Illager der Invasion tauchen in Villen und bei Raids auf. Der Schläger ist stark gepanzert.", "", "&6So gehts", "Eisenrüstung, Schild, Heiltränke. Kämpfe nicht allein.", "", "&6Wofür ist das wichtig?", "Erster Test mit Eisenausrüstung gegen die neuen Illager."]
 			hide_dependency_lines: true
 			id: "4F50EC07951BCC41"
 			title: "Illager-Bote"

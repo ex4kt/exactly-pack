@@ -12,7 +12,7 @@
 	quests: [
 		{
 			dependencies: ["01FA39B55E675D70"]
-			description: ["&6Was ist das?", "Create baut Maschinen mit Drehkraft statt Strom. Alles besteht aus drei Dingen: einer Kraftquelle, Wellen und Zahnrädern, die die Kraft weitergeben, und einer Maschine, die sie benutzt.", "", "&6So gehts", "Halte im Inventar oder im Rezeptbuch die Taste W über einem Create-Item: Dann spielt Ponder eine kurze Animation ab, die genau zeigt, wie es gebaut wird.", "Arbeite die Quests von links nach rechts ab. Bau jedes Teil sofort in deiner Welt auf, dann verstehst du es.", "Alles dreht sich nur, wenn eine Kraftquelle läuft. Wenn nichts läuft: zuerst die Quelle prüfen, dann die Welle.", "", "&6Wofür ist das wichtig?", "Mit Create automatisierst du Erzverarbeitung, Farmen und Essen und baust sogar Züge.", "", "&6Gut zu wissen", "Mit dem Schlüssel (Quest „Schlüssel“) kannst du Blöcke drehen und abbauen, ohne sie zu zerstören.", "Mit der Brille (Quest „Brille“) siehst du, wie viel Kraft die Anlage erzeugt und verbraucht."]
+			description: ["&6Was ist das?", "Create baut Maschinen mit Drehkraft statt Strom. Alles besteht aus drei Dingen: einer Kraftquelle, Wellen und Zahnrädern, die die Kraft weitergeben, und einer Maschine, die sie benutzt.", "", "&6So gehts", "Halte im Inventar oder im Rezeptbuch die Taste W über einem Create-Item: Dann spielt „Nachgrübeln“ eine kurze Animation ab, die genau zeigt, wie es gebaut wird.", "Arbeite die Quests von links nach rechts ab. Bau jedes Teil sofort in deiner Welt auf, dann verstehst du es.", "Alles dreht sich nur, wenn eine Kraftquelle läuft. Wenn nichts läuft: zuerst die Quelle prüfen, dann die Welle.", "", "&6Wofür ist das wichtig?", "Mit Create automatisierst du Erzverarbeitung, Farmen und Essen und baust sogar Züge.", "", "&6Gut zu wissen", "Mit dem Schlüssel (Quest „Schlüssel“) kannst du Blöcke drehen und abbauen, ohne sie zu zerstören.", "Mit der Brille (Quest „Brille“) siehst du, wie viel Kraft die Anlage erzeugt und verbraucht."]
 			icon: { id: "create:cogwheel" }
 			id: "674AB1A536761250"
 			title: "Was ist Create?"
@@ -125,7 +125,7 @@
 			dependencies: ["18BE1CC2A35E0604"]
 			description: ["&6Was ist das?", "Der Schlüssel dreht, versetzt und baut Create-Blöcke ab, ohne sie zu zerstören.", "", "&6So gehts", "Rezept: 2 Goldbleche oben, links Goldblech und rechts Zahnrad in der Mitte, 1 Stock unten rechts (Werkbank).", "Rechtsklick dreht einen Block.", "Schleichen und Rechtsklick baut ihn ab und gibt dir das Item sofort zurück.", "", "&6Wofür ist das wichtig?", "Umbauen ohne Spitzhacke und ohne Verluste."]
 			id: "628F1B0AF1E9D261"
-			title: "Schlüssel (Wrench)"
+			title: "Schraubenschlüssel"
 			rewards: [{ id: "79031085A495C97C", type: "xp_levels", xp_levels: 2 }]
 			tasks: [{ id: "4698D920D3194453", type: "item", item: { id: "create:wrench", count: 1 }, count: 1L }]
 			x: 9.00d
@@ -179,7 +179,7 @@
 			dependencies: ["489ADC0B60AB13A5"]
 			description: ["&6Was ist das?", "Die Mühle zermahlt Items, zum Beispiel Getreide zu Mehl.", "", "&6So gehts", "Rezept: Zahnrad oben, Andesit-Gehäuse in der Mitte, Stein unten (Werkbank).", "Setze sie so, dass sie von einer Welle oder Kurbel Kraft bekommt.", "Wirf die Items oben hinein. Das Ergebnis wirft sie seitlich aus oder legt es unten ab.", "", "&6Wofür ist das wichtig?", "Mehl für Brot, Farben aus Blumen und Brocken aus Erz."]
 			id: "3E86AA6370B6B05D"
-			title: "Mühle (Millstone)"
+			title: "Mahlstein"
 			rewards: [{ id: "2917D9E3CEC5D626", type: "item", item: { id: "minecraft:wheat", count: 8 } }]
 			tasks: [{ id: "0DD4D70EC6DCC5D8", type: "item", item: { id: "create:millstone", count: 1 }, count: 1L }]
 			x: 7.50d
@@ -197,7 +197,7 @@
 		}
 		{
 			dependencies: ["38AF595D86D9B7CE"]
-			description: ["&6Was ist das?", "Das Depot ist eine kleine Ablage für Items und der einfachste Arbeitsplatz für Maschinen.", "", "&6So gehts", "Rezept: 1 Andesit-Legierung und 1 Andesit-Gehäuse (Werkbank, formlos).", "Stelle es unter die Presse oder einen Deployer.", "Lege ein Item mit Rechtsklick hinein, es bleibt liegen, bis die Maschine fertig ist.", "", "&6Wofür ist das wichtig?", "Ohne Depot arbeitet keine Presse."]
+			description: ["&6Was ist das?", "Das Depot ist eine kleine Ablage für Items und der einfachste Arbeitsplatz für Maschinen.", "", "&6So gehts", "Rezept: 1 Andesit-Legierung und 1 Andesit-Gehäuse (Werkbank, formlos).", "Stelle es unter die Presse oder ein Einsatzgerät.", "Lege ein Item mit Rechtsklick hinein, es bleibt liegen, bis die Maschine fertig ist.", "", "&6Wofür ist das wichtig?", "Ohne Depot arbeitet keine Presse."]
 			id: "511AB40D87A4293D"
 			title: "Depot"
 			rewards: [{ id: "47A89CE68BEB6A34", type: "xp_levels", xp_levels: 2 }]
@@ -207,7 +207,7 @@
 		}
 		{
 			dependencies: ["511AB40D87A4293D"]
-			description: ["&6Was ist das?", "Zwei Brechräder zerkleinern Erz zu Brocken und holen mehr aus Erz heraus als ein Ofen.", "", "&6So gehts", "Du stellst sie im Mechanischen Crafter her (Rezept im Rezeptbuch). Baue zuerst Messing und den Crafter, siehe Zweig „Messing und Technik“. Die Quest zählt erst dann.", "Setze zwei Räder nebeneinander, mit einem Block Lücke dazwischen.", "Gib beiden Kraft, sie müssen gegeneinander drehen: Das Rad links dreht sich anders herum als das Rad rechts (Schlüssel benutzen).", "Wirf Erz von oben in die Lücke.", "", "&6Wofür ist das wichtig?", "Mehr Barren pro Erz und Extra-Beute, zum Beispiel Zink.", "", "&6Gut zu wissen", "Das Brechrad steht hinter dem Mechanischen Crafter. Du kannst bis dahin Erz im Ofen schmelzen."]
+			description: ["&6Was ist das?", "Zwei Brechräder zerkleinern Erz zu Brocken und holen mehr aus Erz heraus als ein Ofen.", "", "&6So gehts", "Du stellst sie in der Mechanischen Handwerkseinheit her (Rezept im Rezeptbuch). Baue zuerst Messing und die Handwerkseinheit, siehe Zweig „Messing und Technik“. Die Quest zählt erst dann.", "Setze zwei Räder nebeneinander, mit einem Block Lücke dazwischen.", "Gib beiden Kraft, sie müssen gegeneinander drehen: Das Rad links dreht sich anders herum als das Rad rechts (Schlüssel benutzen).", "Wirf Erz von oben in die Lücke.", "", "&6Wofür ist das wichtig?", "Mehr Barren pro Erz und Extra-Beute, zum Beispiel Zink.", "", "&6Gut zu wissen", "Das Brechrad steht hinter der Mechanischen Handwerkseinheit. Du kannst bis dahin Erz im Ofen schmelzen."]
 			id: "1B38A51428195D36"
 			title: "Brechrad"
 			rewards: [{ id: "5E8DCA7C1E1BFE8A", type: "xp_levels", xp_levels: 3 }]
@@ -302,7 +302,7 @@
 		}
 		{
 			dependencies: ["15F02219B2102A2C"]
-			description: ["&6Was ist das?", "Der Copycat-Block übernimmt das Aussehen jedes Blocks. Ideal für Verkleidungen.", "", "&6So gehts", "Halte W über dem Item, dann zeigt dir Ponder eine Animation.", "", "&6Wofür ist das wichtig?", "Spart Klickarbeit."]
+			description: ["&6Was ist das?", "Der Copycat-Block übernimmt das Aussehen jedes Blocks. Ideal für Verkleidungen.", "", "&6So gehts", "Halte W über dem Item, dann zeigt dir „Nachgrübeln“ eine Animation.", "", "&6Wofür ist das wichtig?", "Spart Klickarbeit."]
 			id: "78DB0123994E32EC"
 			title: "Kopierblock"
 			rewards: [{ id: "4934D7781887606D", type: "item", item: { id: "minecraft:iron_nugget", count: 8 } }]
@@ -382,7 +382,7 @@
 		}
 		{
 			dependencies: ["10EB9F69CD73B4EE"]
-			description: ["&6Was ist das?", "Der Kontrollchip ist ein Bauteil für Steuerungen.", "", "&6So gehts", "Er entsteht im Montageverfahren auf einem Goldblech: Deployer mit Elektronenröhre, Deployer mit Redstone, dann pressen. Dreimal wiederholen.", "Benutze dasselbe Band mit 3 Maschinen wie beim Präzisionsmechanismus.", "", "&6Wofür ist das wichtig?", "Für den Impulsgeber."]
+			description: ["&6Was ist das?", "Der Kontrollchip ist ein Bauteil für Steuerungen.", "", "&6So gehts", "Er entsteht im Montageverfahren auf einem Goldblech: Einsatzgerät mit Elektronenröhre, Einsatzgerät mit Redstone, dann pressen. Dreimal wiederholen.", "Benutze dasselbe Band mit 3 Maschinen wie beim Präzisionsmechanismus.", "", "&6Wofür ist das wichtig?", "Für den Impulsgeber."]
 			id: "40A10B716E55574A"
 			title: "Kontrollchip"
 			rewards: [{ id: "0148B62FAA161F94", type: "xp_levels", xp_levels: 4 }]
@@ -495,7 +495,7 @@
 			dependencies: ["215D7966642C7DC1"]
 			description: ["&6Was ist das?", "Metallträger für Brücken und Hallen.", "", "&6So gehts", "Rezept: Werkbank: 3x Eisen-Platte, 3x Andesitlegierung (ergibt 8) (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "Aufstellen.", "", "&6Wofür ist das wichtig?", "Brücken und Hallen."]
 			id: "421C52CC2592DE90"
-			title: "Träger (Girder)"
+			title: "Metallträger"
 			rewards: [{ id: "72F837A7C8485392", type: "xp_levels", xp_levels: 2 }]
 			tasks: [{ id: "6EFCE14581D81E1C", type: "item", item: { id: "create:metal_girder", count: 1 }, count: 4L }]
 			x: 24.00d
@@ -503,7 +503,7 @@
 		}
 		{
 			dependencies: ["421C52CC2592DE90"]
-			description: ["&6Was ist das?", "Create Kupfer-Fliesen (Shingles und Tiles) sehen toll aus an Dächern.", "", "&6So gehts", "Rezept: Fahre mit der Maus über das Item und drücke R. Mit U siehst du, wofür man es braucht.", "", "&6Wofür ist das wichtig?", "Schöne Böden."]
+			description: ["&6Was ist das?", "Kupferschindeln und -fliesen von Create sehen toll aus an Dächern.", "", "&6So gehts", "Rezept: Fahre mit der Maus über das Item und drücke R. Mit U siehst du, wofür man es braucht.", "", "&6Wofür ist das wichtig?", "Schöne Böden."]
 			id: "2DEBEBA57A527CB8"
 			title: "Kupfer-Fliesen"
 			rewards: [{ id: "62B0BF4BD2525B88", type: "xp_levels", xp_levels: 1 }]
@@ -557,7 +557,7 @@
 		}
 		{
 			dependencies: ["4C8B5C2BC37A1784"]
-			description: ["&6Was ist das?", "Der Slicer schneidet Items mit Messern automatisch, wie am Schneidebrett.", "Der Sprinkler gießt Felder mit Dünger.", "", "&6So gehts", "Der Slicer schneidet Zutaten automatisch, der Sprinkler gießt Felder.", "", "&6Wofür ist das wichtig?", "Automatische Küche: Schneiden, Kochen, Verpacken."]
+			description: ["&6Was ist das?", "Der Thermomix schneidet Items mit Messern automatisch, wie am Schneidebrett.", "Der Sprinkler gießt Felder mit Dünger.", "", "&6So gehts", "Der Thermomix schneidet Zutaten automatisch, der Sprinkler gießt Felder.", "", "&6Wofür ist das wichtig?", "Automatische Küche: Schneiden, Kochen, Verpacken."]
 			id: "201CCA92972E779A"
 			title: "Slice and Dice"
 			rewards: [{ id: "7E31FAADD0325EF5", type: "xp_levels", xp_levels: 3 }]
@@ -652,9 +652,9 @@
 		}
 		{
 			dependencies: ["79C5111ED6A1E634"]
-			description: ["&6Was ist das?", "Der Blazebrenner heizt Becken und macht damit Messing möglich.", "", "&6So gehts", "Der leere Brenner: 4 Eisenbleche plus 1 Netherrack in der Mitte, kreuzförmig (Werkbank).", "Fange im Nether eine Blaze: Rechtsklick mit dem leeren Brenner auf die Blaze.", "Stelle den Brenner unter ein Becken und füttere ihn mit Kohle oder Holz. Mit Blaze-Kuchen wird er überheiß.", "", "&6Wofür ist das wichtig?", "Ohne Hitze kein Messing.", "", "&6Gut zu wissen", "Bring Feuerresistenz mit, wenn du im Nether auf Blazes gehst."]
+			description: ["&6Was ist das?", "Der Lohenbrenner heizt Becken und macht damit Messing möglich.", "", "&6So gehts", "Der leere Brenner: 4 Eisenbleche plus 1 Netherrack in der Mitte, kreuzförmig (Werkbank).", "Fange im Nether eine Lohe: Rechtsklick mit dem leeren Brenner auf die Lohe.", "Stelle den Brenner unter ein Becken und füttere ihn mit Kohle oder Holz. Mit Lohenkuchen wird er überheiß.", "", "&6Wofür ist das wichtig?", "Ohne Hitze kein Messing.", "", "&6Gut zu wissen", "Bring Feuerresistenz mit, wenn du im Nether auf Lohen gehst."]
 			id: "130F33E0BDF1373A"
-			title: "Blazebrenner"
+			title: "Lohenbrenner"
 			rewards: [{ id: "02E4922F1217C502", type: "item", item: { id: "minecraft:blaze_powder", count: 4 } }]
 			tasks: [{ id: "5C374AFDF0EB2024", type: "item", item: { id: "create:blaze_burner", count: 1 }, count: 1L }]
 			x: 21.00d
@@ -662,7 +662,7 @@
 		}
 		{
 			dependencies: ["130F33E0BDF1373A"]
-			description: ["&6Was ist das?", "Das Becken hält Zutaten. Der Mixer darüber vermengt sie.", "", "&6So gehts", "Becken: 2 Legierungen oben, 3 unten (Werkbank, wie ein Trog).", "Mixer: Zahnrad, Andesit-Gehäuse, Schneebesen untereinander (Werkbank). Schneebesen: 5 Eisenbleche um 2 Legierungen.", "Mixer genau über das Becken stellen, Kraft anschließen. Unter das Becken kommt der Blazebrenner.", "Wirf die Zutaten ins Becken und lass den Mixer laufen.", "", "&6Wofür ist das wichtig?", "Messing, Teig, Schokolade und viele Flüssigkeiten.", "", "&6Gut zu wissen", "Ohne Brenner mischt der Mixer nur Dinge, die keine Hitze brauchen."]
+			description: ["&6Was ist das?", "Das Becken hält Zutaten. Der Mixer darüber vermengt sie.", "", "&6So gehts", "Becken: 2 Legierungen oben, 3 unten (Werkbank, wie ein Trog).", "Mixer: Zahnrad, Andesit-Gehäuse, Schneebesen untereinander (Werkbank). Schneebesen: 5 Eisenbleche um 2 Legierungen.", "Mixer genau über das Becken stellen, Kraft anschließen. Unter das Becken kommt der Lohenbrenner.", "Wirf die Zutaten ins Becken und lass den Mixer laufen.", "", "&6Wofür ist das wichtig?", "Messing, Teig, Schokolade und viele Flüssigkeiten.", "", "&6Gut zu wissen", "Ohne Brenner mischt der Mixer nur Dinge, die keine Hitze brauchen."]
 			id: "5EAAFA8DBD065E8F"
 			title: "Becken und Mixer"
 			rewards: [{ id: "73CE919C75D997E4", type: "item", item: { id: "minecraft:iron_ingot", count: 4 } }]
@@ -672,7 +672,7 @@
 		}
 		{
 			dependencies: ["5EAAFA8DBD065E8F"]
-			description: ["&6Was ist das?", "Messing ist der Werkstoff für fortgeschrittene Maschinen.", "", "&6So gehts", "Wirf 1 Kupferbarren und 1 Zinkbarren ins Becken, das auf einem Blazebrenner steht.", "Mixer darüber laufen lassen. Es ergibt 2 Messing.", "Hole den Barren mit einem Trichter oder von Hand heraus.", "", "&6Wofür ist das wichtig?", "Für Mechanischen Arm, Crafter, Gehäuse und Züge.", "", "&6Gut zu wissen", "Wenn das Becken nicht arbeitet: Brenner muss „erhitzt“ sein, Blaze-Kuchen wird „überhitzt“."]
+			description: ["&6Was ist das?", "Messing ist der Werkstoff für fortgeschrittene Maschinen.", "", "&6So gehts", "Wirf 1 Kupferbarren und 1 Zinkbarren ins Becken, das auf einem Lohenbrenner steht.", "Mixer darüber laufen lassen. Es ergibt 2 Messing.", "Hole den Barren mit einem Trichter oder von Hand heraus.", "", "&6Wofür ist das wichtig?", "Für Mechanischen Arm, Handwerkseinheit, Gehäuse und Züge.", "", "&6Gut zu wissen", "Wenn das Becken nicht arbeitet: Brenner muss „erhitzt“ sein, Lohenkuchen wird „überhitzt“."]
 			id: "6A62DADBFA2996A0"
 			title: "Messing"
 			rewards: [{ id: "2A1AE6E861B683F4", type: "item", item: { id: "minecraft:gold_nugget", count: 8 } }]
@@ -747,7 +747,7 @@
 		}
 		{
 			dependencies: ["5E2258F10ED9FDE4"]
-			description: ["&6Was ist das?", "Ein Aufzug mit Stockwerken.", "", "&6So gehts", "Halte W über dem Item, dann zeigt dir Ponder eine Animation.", "", "&6Wofür ist das wichtig?", "Bequem zwischen Etagen fahren."]
+			description: ["&6Was ist das?", "Ein Aufzug mit Stockwerken.", "", "&6So gehts", "Halte W über dem Item, dann zeigt dir „Nachgrübeln“ eine Animation.", "", "&6Wofür ist das wichtig?", "Bequem zwischen Etagen fahren."]
 			icon: { id: "create:elevator_pulley" }
 			id: "0BEF58AB710DEE38"
 			title: "Aufzug (Create)"
@@ -758,7 +758,7 @@
 		}
 		{
 			dependencies: ["0BEF58AB710DEE38"]
-			description: ["&6Was ist das?", "Ein Lager, das sich wie ein Uhrzeiger dreht.", "", "&6So gehts", "Halte W über dem Item, dann zeigt dir Ponder eine Animation.", "", "&6Wofür ist das wichtig?", "Echte Uhren aus Blöcken."]
+			description: ["&6Was ist das?", "Ein Lager, das sich wie ein Uhrzeiger dreht.", "", "&6So gehts", "Halte W über dem Item, dann zeigt dir „Nachgrübeln“ eine Animation.", "", "&6Wofür ist das wichtig?", "Echte Uhren aus Blöcken."]
 			icon: { id: "create:clockwork_bearing" }
 			id: "4308F30E818770CF"
 			title: "Uhrwerk-Lager"
@@ -780,9 +780,9 @@
 		}
 		{
 			dependencies: ["3FCFC846B34538AC"]
-			description: ["&6Was ist das?", "Der Deployer benutzt Items wie ein Spieler: setzen, anwenden, einbauen.", "", "&6So gehts", "Rezept: Elektronenröhre, Andesit-Gehäuse, Messinghand (Werkbank, senkrecht). Messinghand: 3 Messingbleche und 1 Legierung.", "Elektronenröhre: poliertes Rosenquarz oben und 1 Eisenblech unten (Werkbank).", "Setze ihn über ein Depot, gib ihm Kraft und Rechtsklick mit dem Item, das er halten soll.", "", "&6Wofür ist das wichtig?", "Pflicht für Montage-Rezepte, zum Beispiel den Präzisionsmechanismus.", "", "&6Gut zu wissen", "Polierter Rosenquarz: 1 Quarz und 8 Redstonestaub in der Werkbank ergeben Rosenquarz. Dann halte Schleifpapier (Rezept im Rezeptbuch) und mache Rechtsklick gedrückt mit dem Rosenquarz in der Hand."]
+			description: ["&6Was ist das?", "Das Einsatzgerät benutzt Items wie ein Spieler: setzen, anwenden, einbauen.", "", "&6So gehts", "Rezept: Elektronenröhre, Andesit-Gehäuse, Messinghand (Werkbank, senkrecht). Messinghand: 3 Messingbleche und 1 Legierung.", "Elektronenröhre: poliertes Rosenquarz oben und 1 Eisenblech unten (Werkbank).", "Setze ihn über ein Depot, gib ihm Kraft und Rechtsklick mit dem Item, das er halten soll.", "", "&6Wofür ist das wichtig?", "Pflicht für Montage-Rezepte, zum Beispiel den Präzisionsmechanismus.", "", "&6Gut zu wissen", "Polierter Rosenquarz: 1 Quarz und 8 Redstonestaub in der Werkbank ergeben Rosenquarz. Dann halte Schleifpapier (Rezept im Rezeptbuch) und mache Rechtsklick gedrückt mit dem Rosenquarz in der Hand."]
 			id: "1E28AAEED1B4799C"
-			title: "Deployer"
+			title: "Einsatzgerät"
 			rewards: [{ id: "7BD6B0FF3AF6C6F0", type: "item", item: { id: "minecraft:gold_ingot", count: 4 } }]
 			tasks: [{ id: "6328B7FD33CD5A02", type: "item", item: { id: "create:deployer", count: 1 }, count: 1L }]
 			x: 27.00d
@@ -790,7 +790,7 @@
 		}
 		{
 			dependencies: ["1E28AAEED1B4799C"]
-			description: ["&6Was ist das?", "Der Präzisionsmechanismus ist das wichtigste Bauteil der Spätphase.", "", "&6So gehts", "Du brauchst 3 Deployer, ein Förderband und Goldblech. Gib dem ersten Deployer ein Zahnrad, dem zweiten ein großes Zahnrad, dem dritten Eisennuggets.", "Setze die drei Deployer in einer Reihe über das Band, Goldblech aufs Band legen.", "Das Teil muss 5 mal durch alle drei Deployer laufen. Mache das Band zu einer Schleife oder lege es nach jedem Durchgang wieder an den Anfang.", "Am Ende hast du einen fertigen Präzisionsmechanismus.", "", "&6Wofür ist das wichtig?", "Für Züge, Crafter, Arm, Drehzahlregler und mehr.", "", "&6Gut zu wissen", "Das Rezept zeigt das Rezeptbuch als „Montage“ mit allen Schritten."]
+			description: ["&6Was ist das?", "Der Präzisionsmechanismus ist das wichtigste Bauteil der Spätphase.", "", "&6So gehts", "Du brauchst 3 Einsatzgeräte, ein Förderband und Goldblech. Gib dem ersten Einsatzgerät ein Zahnrad, dem zweiten ein großes Zahnrad, dem dritten Eisennuggets.", "Setze die drei Einsatzgeräte in einer Reihe über das Band, Goldblech aufs Band legen.", "Das Teil muss 5 mal durch alle drei Einsatzgeräte laufen. Mache das Band zu einer Schleife oder lege es nach jedem Durchgang wieder an den Anfang.", "Am Ende hast du einen fertigen Präzisionsmechanismus.", "", "&6Wofür ist das wichtig?", "Für Züge, Handwerkseinheit, Arm, Drehzahlregler und mehr.", "", "&6Gut zu wissen", "Das Rezept zeigt das Rezeptbuch als „Montage“ mit allen Schritten."]
 			id: "57ECEE26D1794CC7"
 			title: "Präzisionsmechanismus"
 			rewards: [{ id: "45931AE54350891C", type: "item", item: { id: "minecraft:diamond", count: 2 } }]
@@ -810,9 +810,9 @@
 		}
 		{
 			dependencies: ["22114057A1106DB9"]
-			description: ["&6Was ist das?", "Mehrere Mechanische Crafter zusammengeschaltet stellen jedes Rezept automatisch her.", "", "&6So gehts", "Rezept: Elektronenröhre, Messinggehäuse, Werkbank (Werkbank, senkrecht, ergibt 3).", "Stelle die Crafter als Rechteck auf. Mit Schlüssel die Pfeile so drehen, dass sie zum Ausgang zeigen.", "Gib allen Kraft und lege Items in jeden Crafter, wie beim Craften.", "", "&6Wofür ist das wichtig?", "Auch für die Brechräder und die Wand der Symmetrie."]
+			description: ["&6Was ist das?", "Mehrere Mechanische Handwerkseinheiten zusammengeschaltet stellen jedes Rezept automatisch her.", "", "&6So gehts", "Rezept: Elektronenröhre, Messinggehäuse, Werkbank (Werkbank, senkrecht, ergibt 3).", "Stelle die Handwerkseinheiten als Rechteck auf. Mit dem Schraubenschlüssel die Pfeile so drehen, dass sie zum Ausgang zeigen.", "Gib allen Kraft und lege Items in jede Handwerkseinheit, wie beim Herstellen.", "", "&6Wofür ist das wichtig?", "Auch für die Brechräder und die Wand der Symmetrie."]
 			id: "0BEB27DE8EEBEB86"
-			title: "Mechanischer Crafter"
+			title: "Mechanische Handwerkseinheit"
 			rewards: [{ id: "045D1EEAE9686104", type: "xp_levels", xp_levels: 4 }]
 			tasks: [{ id: "6AC48B581F89BE35", type: "item", item: { id: "create:mechanical_crafter", count: 1 }, count: 3L }]
 			x: 30.00d
@@ -930,7 +930,7 @@
 		}
 		{
 			dependencies: ["6B40BAAF41A4B5E7"]
-			description: ["&6Was ist das?", "Die Dampfmaschine macht aus Dampf viel Kraft.", "", "&6So gehts", "Rezept: Goldblech, Legierung, Kupferblock untereinander (Werkbank).", "Stelle einen Tank mit Wasser über einen Blazebrenner, setze die Maschine seitlich an den Tank und verbinde sie mit einer Welle.", "", "&6Wofür ist das wichtig?", "Viel Kraft auf wenig Platz.", "", "&6Gut zu wissen", "Der Brenner braucht Brennstoff, sonst steht sie."]
+			description: ["&6Was ist das?", "Die Dampfmaschine macht aus Dampf viel Kraft.", "", "&6So gehts", "Rezept: Goldblech, Legierung, Kupferblock untereinander (Werkbank).", "Stelle einen Tank mit Wasser über einen Lohenbrenner, setze die Maschine seitlich an den Tank und verbinde sie mit einer Welle.", "", "&6Wofür ist das wichtig?", "Viel Kraft auf wenig Platz.", "", "&6Gut zu wissen", "Der Brenner braucht Brennstoff, sonst steht sie."]
 			id: "0CD8F0566857B855"
 			title: "Dampfmaschine"
 			rewards: [{ id: "2B3D10BE29347BD4", type: "item", item: { id: "minecraft:diamond", count: 2 } }]
@@ -940,7 +940,7 @@
 		}
 		{
 			dependencies: ["57ECEE26D1794CC7"]
-			description: ["&6Was ist das?", "Schienen sind die Basis des Zugsystems.", "", "&6So gehts", "Schienen entstehen im Montageverfahren (Rezept im Rezeptbuch): zwei Nuggets per Deployer, dann pressen.", "Platziere Schienen mit Rechtsklick auf den Boden, Kurven und Rampen nach Hinweis im Spiel.", "", "&6Wofür ist das wichtig?", "Ohne Schienen kein Zug."]
+			description: ["&6Was ist das?", "Schienen sind die Basis des Zugsystems.", "", "&6So gehts", "Schienen entstehen im Montageverfahren (Rezept im Rezeptbuch): zwei Nuggets per Einsatzgerät, dann pressen.", "Platziere Schienen mit Rechtsklick auf den Boden, Kurven und Rampen nach Hinweis im Spiel.", "", "&6Wofür ist das wichtig?", "Ohne Schienen kein Zug."]
 			id: "14C3FFBBFEC1223F"
 			title: "Schienen"
 			rewards: [{ id: "4AAA0DBD726A3CB6", type: "item", item: { id: "minecraft:iron_nugget", count: 16 } }]
@@ -1000,7 +1000,7 @@
 		}
 		{
 			dependencies: ["3FCFC846B34538AC"]
-			description: ["&6Was ist das?", "Die Montage-Kanone baut ganze Gebäude nach Bauplan.", "", "&6So gehts", "Rezept: Eisenblock, Stämme, Glatter Stein und Werfer (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "Bauplan: leeren Bauplan (Papier und hellblauer Farbstoff) mit Schematics erzeugen.", "Lade ihn in die Kanone, lege die Materialien in eine Kiste daneben.", "", "&6Wofür ist das wichtig?", "Große Projekte automatisch bauen."]
+			description: ["&6Was ist das?", "Die Montage-Kanone baut ganze Gebäude nach Bauplan.", "", "&6So gehts", "Rezept: Eisenblock, Stämme, Glatter Stein und Werfer (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "Bauplan: Stelle einen leeren Bauplan her (Papier und hellblauer Farbstoff) und speichere darauf dein Gebäude.", "Lade ihn in die Kanone, lege die Materialien in eine Kiste daneben.", "", "&6Wofür ist das wichtig?", "Große Projekte automatisch bauen."]
 			id: "7C844C1C206CBA84"
 			title: "Montage-Kanone"
 			rewards: [{ id: "29018FFB954DA8AB", type: "xp_levels", xp_levels: 6 }]
@@ -1125,7 +1125,7 @@
 		}
 		{
 			dependencies: ["549BFDFEBF019D58"]
-			description: ["&6Was ist das?", "Elektrum ist der Werkstoff für Strom-Teile.", "", "&6So gehts", "Weg 1: 1 Goldbarren und 1 Silberbarren im beheizten Becken mischen (Mixer und Blazebrenner), ergibt 2 Elektrum. Silber findest du in der Welt.", "Weg 2: Einen Goldbarren mit einem Blitz laden: Lege ihn auf ein Depot unter eine Teslaspule mit Strom.", "Aus Elektrum presst die Presse Elektrumbleche.", "", "&6Wofür ist das wichtig?", "Für Akku und Elektronik."]
+			description: ["&6Was ist das?", "Elektrum ist der Werkstoff für Strom-Teile.", "", "&6So gehts", "Weg 1: 1 Goldbarren und 1 Silberbarren im beheizten Becken mischen (Mixer und Lohenbrenner), ergibt 2 Elektrum. Silber findest du in der Welt.", "Weg 2: Einen Goldbarren mit einem Blitz laden: Lege ihn auf ein Depot unter eine Teslaspule mit Strom.", "Aus Elektrum presst die Presse Elektrumbleche.", "", "&6Wofür ist das wichtig?", "Für Akku und Elektronik."]
 			id: "6875E8F30DFC6C4B"
 			title: "Elektrum"
 			rewards: [{ id: "0E24DC44EA1720D2", type: "xp_levels", xp_levels: 3 }]
@@ -1145,7 +1145,7 @@
 		}
 		{
 			dependencies: ["089197E1061FB1C5"]
-			description: ["&6Was ist das?", "Der Elektromotor wandelt Strom in Drehkraft.", "", "&6So gehts", "Du stellst ihn im Mechanischen Crafter her (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R): Andesit-Legierung, Messingbleche, Kupferspulen, Eisenstab und Kondensator.", "Setze ihn neben eine Welle und schließe Strom mit einem Kabel an.", "Die Drehzahl stellst du am Motor mit Rechtsklick auf die Fläche ein.", "", "&6Wofür ist das wichtig?", "Kraft ohne Wasser oder Wind, überall in deiner Basis."]
+			description: ["&6Was ist das?", "Der Elektromotor wandelt Strom in Drehkraft.", "", "&6So gehts", "Du stellst ihn in der Mechanischen Handwerkseinheit her (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R): Andesit-Legierung, Messingbleche, Kupferspulen, Eisenstab und Kondensator.", "Setze ihn neben eine Welle und schließe Strom mit einem Kabel an.", "Die Drehzahl stellst du am Motor mit Rechtsklick auf die Fläche ein.", "", "&6Wofür ist das wichtig?", "Kraft ohne Wasser oder Wind, überall in deiner Basis."]
 			id: "30C712FDB84B48D0"
 			title: "Elektromotor"
 			rewards: [{ id: "1F23A39C7A132B60", type: "xp_levels", xp_levels: 4 }]
@@ -1155,7 +1155,7 @@
 		}
 		{
 			dependencies: ["30C712FDB84B48D0"]
-			description: ["&6Was ist das?", "Der Alternator wandelt Drehkraft in Strom.", "", "&6So gehts", "Mechanischer Crafter (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R): Legierung, Eisenbleche, Eisenstab, Kupferspulen.", "Setze ihn an eine Welle, die sich dreht. Ziehe ein Kabel zum Verbraucher.", "", "&6Wofür ist das wichtig?", "Strom aus deinen Wasserrädern."]
+			description: ["&6Was ist das?", "Der Alternator wandelt Drehkraft in Strom.", "", "&6So gehts", "Mechanische Handwerkseinheit (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R): Legierung, Eisenbleche, Eisenstab, Kupferspulen.", "Setze ihn an eine Welle, die sich dreht. Ziehe ein Kabel zum Verbraucher.", "", "&6Wofür ist das wichtig?", "Strom aus deinen Wasserrädern."]
 			id: "010033F83D76F587"
 			title: "Alternator"
 			rewards: [{ id: "37C3985CE78727A8", type: "item", item: { id: "minecraft:redstone", count: 16 } }]
@@ -1205,7 +1205,7 @@
 		}
 		{
 			dependencies: ["2F586E6CF7425BCB"]
-			description: ["&6Was ist das?", "Die Teslaspule schießt Blitze, lädt Items und Entitäten.", "", "&6So gehts", "Mechanischer Crafter (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R), braucht Kupferspulen, Kondensatoren, Messinggehäuse und Elektronenröhre.", "Stelle sie über ein Depot. Mit Strom lädt sie Gegenstände oder Goldbarren.", "", "&6Wofür ist das wichtig?", "Elektrum und geladene Werkzeuge."]
+			description: ["&6Was ist das?", "Die Teslaspule schießt Blitze, lädt Items und Entitäten.", "", "&6So gehts", "Mechanische Handwerkseinheit (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R), braucht Kupferspulen, Kondensatoren, Messinggehäuse und Elektronenröhre.", "Stelle sie über ein Depot. Mit Strom lädt sie Gegenstände oder Goldbarren.", "", "&6Wofür ist das wichtig?", "Elektrum und geladene Werkzeuge."]
 			id: "0A6A15B1F7ECA356"
 			title: "Teslaspule"
 			rewards: [{ id: "46C847178E9E341D", type: "xp_levels", xp_levels: 5 }]
@@ -1225,7 +1225,7 @@
 		}
 		{
 			dependencies: ["4B17F8A206B3E575"]
-			description: ["&6Was ist das?", "Biomasse ist Brennstoff für Blazebrenner.", "", "&6So gehts", "Biomasse stellst du nach Rezept im Rezeptbuch (Taste R) her.", "Presse sie im Becken mit der Presse zu Biomasse-Pellets und gib sie dem Brenner.", "", "&6Wofür ist das wichtig?", "Erneuerbarer Brennstoff."]
+			description: ["&6Was ist das?", "Biomasse ist Brennstoff für Lohenbrenner.", "", "&6So gehts", "Biomasse stellst du nach Rezept im Rezeptbuch (Taste R) her.", "Presse sie im Becken mit der Presse zu Biomasse-Pellets und gib sie dem Brenner.", "", "&6Wofür ist das wichtig?", "Erneuerbarer Brennstoff."]
 			id: "4224F2929FD382C0"
 			title: "Biomasse"
 			rewards: [{ id: "049A67F0F2EC0D0A", type: "xp_levels", xp_levels: 3 }]
@@ -1245,7 +1245,7 @@
 		}
 		{
 			dependencies: ["1D323DE4886BF66B"]
-			description: ["&6Was ist das?", "Der Create-Jetpack lässt dich fliegen.", "", "&6So gehts", "Mechanischer Crafter: Elytra, Kupfer-Rückentank, 2 Präzisionsmechanismen, Wellen, Schütten und Messing-Platten (Muster im Rezeptbuch, Typ „Mechanical Crafting\").", "", "&6Wofür ist das wichtig?", "Fliegen mit Create."]
+			description: ["&6Was ist das?", "Der Create-Jetpack lässt dich fliegen.", "", "&6So gehts", "Mechanische Handwerkseinheit: Elytren, Kupfer-Rückentank, 2 Präzisionsmechanismen, Wellen, Schütten und Messing-Platten (Muster im Rezeptbuch, Typ „Mechanisches Bauen\").", "", "&6Wofür ist das wichtig?", "Fliegen mit Create."]
 			id: "5E3550244BA833DA"
 			title: "Create Jetpack"
 			rewards: [{ id: "3AC03185D1E7AB32", type: "item", item: { id: "minecraft:firework_rocket", count: 8 } }]
@@ -1365,7 +1365,7 @@
 		}
 		{
 			dependencies: ["27D4A9B29351113E"]
-			description: ["&6Was ist das?", "Die Pumpenkurbel treibt den Förderkopf an.", "", "&6So gehts", "Mechanischer Crafter (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R): Legierungen, Eisenbleche, Zinkbarren, Welle.", "Verbinde sie mit Drehkraft.", "", "&6Wofür ist das wichtig?", "Bewegt die Pumpe auf und ab."]
+			description: ["&6Was ist das?", "Die Pumpenkurbel treibt den Förderkopf an.", "", "&6So gehts", "Mechanische Handwerkseinheit (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R): Legierungen, Eisenbleche, Zinkbarren, Welle.", "Verbinde sie mit Drehkraft.", "", "&6Wofür ist das wichtig?", "Bewegt die Pumpe auf und ab."]
 			icon: { id: "createdieselgenerators:pumpjack_crank" }
 			id: "478CE75DA77CE27C"
 			title: "Pumpenkurbel"
@@ -1398,7 +1398,7 @@
 		}
 		{
 			dependencies: ["4C61D09A99C24FE9"]
-			description: ["&6Was ist das?", "Der Dieselmotor verbrennt Diesel und liefert viel Kraft.", "", "&6So gehts", "Rezept: Feuerzeug, 2 Motorkolben, Messingblock, 2 Blackstone-Platten, Flüssigkeitstank (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "Versorge ihn mit Diesel aus Rohren und stelle den Auspuff frei.", "", "&6Wofür ist das wichtig?", "Mehr Kraft auf kleinem Raum."]
+			description: ["&6Was ist das?", "Der Dieselmotor verbrennt Diesel und liefert viel Kraft.", "", "&6So gehts", "Rezept: Feuerzeug, 2 Motorkolben, Messingblock, 2 Schwarzstein-Platten, Flüssigkeitstank (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "Versorge ihn mit Diesel aus Rohren und stelle den Auspuff frei.", "", "&6Wofür ist das wichtig?", "Mehr Kraft auf kleinem Raum."]
 			icon: { id: "createdieselgenerators:diesel_engine" }
 			id: "500A0A344BD6F113"
 			title: "Dieselmotor"

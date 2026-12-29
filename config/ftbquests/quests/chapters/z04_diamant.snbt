@@ -11,7 +11,7 @@
 	subtitle: ["Diamantausrüstung, Verzauberungen und tiefe Höhlen"]
 	quests: [
 		{
-			description: ["&6Was ist das?", "Diamant ist lange das Ziel. Stelle eine Spitzhacke aus Diamant her.", "", "&6So gehts", "Diamanten tief unten finden, am besten um Ebene minus 58.", "Für Diamantwerkzeug brauchst du das passende Eisenwerkzeug: Es kommt im Rezept an die Stelle des oberen Stocks.", "", "&6Wofür ist das wichtig?", "Diamantwerkzeug baut Obsidian ab. Damit kommst du in den Nether."]
+			description: ["&6Was ist das?", "Diamant ist lange das Ziel. Stelle eine Spitzhacke aus Diamant her.", "", "&6So gehts", "Diamanten tief unten finden, am besten um Ebene minus 58.", "Für Diamantwerkzeug brauchst du Diamanten und Stöcke, wie im Rezeptbuch.", "", "&6Wofür ist das wichtig?", "Diamantwerkzeug baut Obsidian ab. Damit kommst du in den Nether."]
 			dependencies: ["35D9C17C3DF9768D"]
 			id: "63064054BBFD8FB1"
 			hide_dependent_lines: true
@@ -22,7 +22,7 @@
 			y: 0.000d
 		}
 		{
-			description: ["&6Was ist das?", "Das Hauptschwert der Diamantzeit.", "", "&6So gehts", "Zwei Diamanten, darunter das Eisenschwert statt des Stocks.", "", "&6Wofür ist das wichtig?", "Pflicht für den Aufstieg. Grundlage aller Diamant-Spezialwaffen."]
+			description: ["&6Was ist das?", "Das Hauptschwert der Diamantzeit.", "", "&6So gehts", "Zwei Diamanten, darunter ein Stock.", "", "&6Wofür ist das wichtig?", "Pflicht für den Aufstieg."]
 			icon: { id: "minecraft:diamond_sword" }
 			dependencies: ["63064054BBFD8FB1"]
 			id: "31E652570EB0BD57"
@@ -130,7 +130,7 @@
 			y: -4.500d
 		}
 		{
-			description: ["&6Was ist das?", "Der XP Tome speichert Erfahrung in einem Buch.", "Rechtsklick füllt oder leert es.", "", "&6So gehts", "Rechtsklick füllt, Shift-Rechtsklick holt sie zurück.", "", "&6Wofür ist das wichtig?", "Beim Tod verlierst du gespeicherte Erfahrung nicht. Spare für große Verzauberungen."]
+			description: ["&6Was ist das?", "Der XP Wälzer speichert Erfahrung in einem Buch.", "Rechtsklick füllt oder leert es.", "", "&6So gehts", "Rechtsklick füllt, Shift-Rechtsklick holt sie zurück.", "", "&6Wofür ist das wichtig?", "Beim Tod verlierst du gespeicherte Erfahrung nicht. Spare für große Verzauberungen."]
 			dependencies: ["79245A87CC32FE72"]
 			icon: { id: "minecraft:experience_bottle" }
 			id: "0FD6302A9ABCCF31"
@@ -156,25 +156,25 @@
 			dependencies: ["37407FF743621E7E"]
 			icon: { id: "minecraft:diamond" }
 			id: "08E13C4778BBECAD"
-			title: "Glück (Fortune)"
+			title: "Glück"
 			rewards: [{ id: "4DD145F7248AA806", type: "item", item: { id: "minecraft:lapis_lazuli", count: 8 } }]
 			tasks: [{ id: "0EDE54BC06F9109D", type: "checkmark" }]
 			x: 15.00d
 			y: -4.500d
 		}
 		{
-			description: ["&6Was ist das?", "Mit Seidenberührung bekommst du Blöcke selbst statt ihrer Beute, z.B. Erz oder Glas.", "", "&6So gehts", "Auf eine Spitzhacke verzaubern.", "", "&6Wofür ist das wichtig?", "Für Glas, Eis, Bienennester und Erzblöcke zum späteren Glück-Abbau."]
+			description: ["&6Was ist das?", "Mit Behutsamkeit bekommst du Blöcke selbst statt ihrer Beute, z.B. Erz oder Glas.", "", "&6So gehts", "Auf eine Spitzhacke verzaubern.", "", "&6Wofür ist das wichtig?", "Für Glas, Eis, Bienennester und Erzblöcke zum späteren Glück-Abbau."]
 			dependencies: ["08E13C4778BBECAD"]
 			icon: { id: "minecraft:grass_block" }
 			id: "188BE6C057D774EB"
-			title: "Seidenberührung"
+			title: "Behutsamkeit"
 			rewards: [{ id: "7503D49029A10950", type: "xp_levels", xp_levels: 3 }]
 			tasks: [{ id: "2AC6DFDF11A53533", type: "checkmark" }]
 			x: 16.50d
 			y: -4.500d
 		}
 		{
-			description: ["&6Was ist das?", "Mit der Verzauberung Reparatur (Mending) reparieren sich Werkzeuge durch Erfahrung. Du bekommst sie von Bibliothekaren oder aus Truhen.", "", "&6So gehts", "Mit Reparatur (Mending) verzaubern, dann repariert Erfahrung das Item.", "Oder im Amboss mit Material reparieren.", "", "&6Wofür ist das wichtig?", "Gute Werkzeuge musst du dann nie mehr neu machen."]
+			description: ["&6Was ist das?", "Mit der Verzauberung Reparatur reparieren sich Werkzeuge durch Erfahrung. Du bekommst sie von Bibliothekaren oder aus Truhen.", "", "&6So gehts", "Mit Reparatur verzaubern, dann repariert Erfahrung das Item.", "Oder im Amboss mit Material reparieren.", "", "&6Wofür ist das wichtig?", "Gute Werkzeuge musst du dann nie mehr neu machen."]
 			dependencies: ["188BE6C057D774EB"]
 			icon: { id: "minecraft:anvil" }
 			id: "2CB401D63D9F4388"
@@ -239,10 +239,10 @@
 			y: 0.000d
 		}
 		{
-			description: ["&6Was ist das?", "Der Wächter (Warden) ist blind, hört aber jedes Geräusch. Er ist stärker als fast jeder Boss.", "", "&6So gehts", "Er lebt im Tiefen Dunkel (Antike Städte). Schleiche und wirf Schneebälle, um ihn abzulenken.", "Kampf nur mit sehr guter Ausrüstung und Heiltränken.", "Wenn du ihn besiegst, lässt er das Herz der Tiefe fallen. Damit zündest du das Portal in die Otherside (Kapitel Tiefes Dunkel).", "", "&6Wofür ist das wichtig?", "Antike Städte haben die besten Truhen der Oberwelt: Huschen (leises Schleichen), Echosplitter, Rüstungsdesigns."]
+			description: ["&6Was ist das?", "Der Wärter ist blind, hört aber jedes Geräusch. Er ist stärker als fast jeder Boss.", "", "&6So gehts", "Er lebt im Tiefen Dunkel (Antike Städte). Schleiche und wirf Schneebälle, um ihn abzulenken.", "Kampf nur mit sehr guter Ausrüstung und Heiltränken.", "Wenn du ihn besiegst, lässt er das Herz der Tiefen fallen. Damit zündest du das Portal in die Otherside (Kapitel Tiefes Dunkel).", "", "&6Wofür ist das wichtig?", "Antike Städte haben die besten Truhen der Oberwelt: Huschen (leises Schleichen), Echosplitter, Rüstungsdesigns."]
 			dependencies: ["1512FC1565ADD973"]
 			id: "150D1F4AD2F8211C"
-			title: "Der Wächter der Tiefe"
+			title: "Der Wärter der Tiefe"
 			rewards: [{ id: "6126F822FCD62ACF", type: "item", item: { id: "minecraft:netherite_scrap", count: 2 } }, { id: "13D2DC3F0C0B7BE5", type: "random", table_id: 9115878856182918284L }]
 			shape: "gear"
 			tasks: [{ id: "1317427E80675D00", type: "kill", entity: "minecraft:warden", value: 1L, icon: { id: "minecraft:sculk_shrieker" } }]
@@ -250,7 +250,7 @@
 			y: 0.000d
 		}
 		{
-			description: ["&6Was ist das?", "Im Woodland Mansion lauern Illager und Beute. Du brauchst Totem und Ausrüstung.", "", "&6So gehts", "Mit dem Natures Compass oder einer Forscherkarte vom Kartografen finden.", "Magier (Evoker) lassen den Totem der Unsterblichkeit fallen.", "", "&6Wofür ist das wichtig?", "Der Totem rettet dich einmal vor dem Tod. Halte ihn in der zweiten Hand bei jedem Bosskampf."]
+			description: ["&6Was ist das?", "Im Waldanwesen lauern Illager und Beute. Du brauchst Totem und Ausrüstung.", "", "&6So gehts", "Mit dem Natures Compass oder einer Forscherkarte vom Kartografen finden.", "Magier lassen den Totem der Unsterblichkeit fallen.", "", "&6Wofür ist das wichtig?", "Der Totem rettet dich einmal vor dem Tod. Halte ihn in der zweiten Hand bei jedem Bosskampf."]
 			dependencies: ["150D1F4AD2F8211C"]
 			hide_until_deps_complete: true
 			id: "671BE8F3FAC5BA64"
@@ -261,7 +261,7 @@
 			y: 1.500d
 		}
 		{
-			description: ["&6Was ist das?", "Illager Invasion bringt den Invoker, einen sehr starken Illager-Magier.", "", "&6So gehts", "Er erscheint in Überfällen und eigenen Bauten. Halte Abstand von seinen Zaubern und greife zwischen den Zaubern an.", "", "&6Wofür ist das wichtig?", "Gute Beute und Training für die großen Bosse."]
+			description: ["&6Was ist das?", "Illager Invasion bringt den Beschwörer, einen sehr starken Illager-Magier.", "", "&6So gehts", "Er erscheint in Überfällen und eigenen Bauten. Halte Abstand von seinen Zaubern und greife zwischen den Zaubern an.", "", "&6Wofür ist das wichtig?", "Gute Beute und Training für die großen Bosse."]
 			dependencies: ["671BE8F3FAC5BA64"]
 			id: "5678565198FD7665"
 			title: "Der Illager-Magier"
@@ -272,7 +272,7 @@
 			y: 1.500d
 		}
 		{
-			description: ["&6Was ist das?", "Raided: neue Raid-Gegner wie Necromancer, Incinerator und Inquisitor.", "", "&6So gehts", "Bei einem Raid oder Außenposten besiegen.", "", "&6Wofür ist das wichtig?", "Starke Gegner mit guter Beute."]
+			description: ["&6Was ist das?", "Raided: neue Raid-Gegner wie Nekromant, Verbrenner und Inquisitor.", "", "&6So gehts", "Bei einem Raid oder Außenposten besiegen.", "", "&6Wofür ist das wichtig?", "Starke Gegner mit guter Beute."]
 			icon: { id: "raided:necromancer_spawn_egg" }
 			dependencies: ["5678565198FD7665"]
 			id: "57EA3BA48156F517"
@@ -318,18 +318,18 @@
 			y: 6.000d
 		}
 		{
-			description: ["&6Was ist das?", "Der Breeze ist ein Windwesen aus den Prüfungskammern.", "", "&6So gehts", "Besiege Breezes. Weiche ihren Windstößen aus.", "", "&6Wofür ist das wichtig?", "Für Windladungen und den Streitkolben."]
+			description: ["&6Was ist das?", "Die Böe ist ein Windwesen aus den Prüfungskammern.", "", "&6So gehts", "Besiege Böen. Weiche ihren Windstößen aus.", "", "&6Wofür ist das wichtig?", "Für Windladungen und den Streitkolben."]
 			icon: { id: "minecraft:breeze_rod" }
 			dependencies: ["56EB4F04FE6703CA"]
 			id: "42F98F559D0D3AAB"
-			title: "Breeze-Rute"
+			title: "Böenrute"
 			rewards: [{ id: "07EBC892038A3F7E", type: "xp_levels", xp_levels: 2 }]
 			tasks: [{ id: "336356CF852352F5", type: "item", item: { id: "minecraft:breeze_rod", count: 1 }, count: 4L }]
 			x: 9.00d
 			y: 6.000d
 		}
 		{
-			description: ["&6Was ist das?", "Der Streitkolben macht mehr Schaden, je tiefer du fällst.", "", "&6So gehts", "Schwerer Kern aus einem Tresor und eine Breeze-Rute.", "", "&6Wofür ist das wichtig?", "Mit Windladung hochspringen und zuschlagen."]
+			description: ["&6Was ist das?", "Der Streitkolben macht mehr Schaden, je tiefer du fällst.", "", "&6So gehts", "Schwerer Kern aus einem Tresor und eine Böenrute.", "", "&6Wofür ist das wichtig?", "Mit Windladung hochspringen und zuschlagen."]
 			icon: { id: "minecraft:mace" }
 			dependencies: ["42F98F559D0D3AAB"]
 			id: "4D07825894473270"
@@ -362,7 +362,7 @@
 			y: 0.000d
 		}
 		{
-			description: ["&6Was ist das?", "Der Bildhauer ist ein Boss aus Mowzies Mobs. Er wohnt im Kloster.", "", "&6So gehts", "Suche das Kloster (Monastery) in der Welt. Dort wartet der Bildhauer.", "Nimm Diamantrüstung, Heiltränke und einen Schild mit. Er ist stark und mächtig.", "Weiche seinen Angriffen aus und greife zwischen den Angriffen an.", "", "&6Wofür ist das wichtig?", "Er lässt Bildhauer-Stab und Geomanten-Robe fallen.", "", "&6Gut zu wissen", "Beide Beutestücke liegen auch in den Truhen des Klosters."]
+			description: ["&6Was ist das?", "Der Bildhauer ist ein Boss aus Mowzies Mobs. Er wohnt im Kloster.", "", "&6So gehts", "Suche das Kloster in der Welt. Dort wartet der Bildhauer.", "Nimm Diamantrüstung, Heiltränke und einen Schild mit. Er ist stark und mächtig.", "Weiche ihren Angriffen aus und greife zwischen den Angriffen an.", "", "&6Wofür ist das wichtig?", "Er lässt Bildhauer-Stab und Geomanten-Robe fallen.", "", "&6Gut zu wissen", "Beide Beutestücke liegen auch in den Truhen des Klosters."]
 			dependencies: ["3749C4A14CCFBD1A"]
 			id: "2F0C741B8BE7C505"
 			title: "Der Bildhauer"
@@ -373,7 +373,7 @@
 			y: -1.500d
 		}
 		{
-			description: ["&6Was ist das?", "Die Sol Visage ist die Sonnen-Maske des Umvuthi.", "", "&6So gehts", "Suche den Umvuthana-Hain, dort lebt der Umvuthi.", "Besiege ihn mit guter Rüstung und Heiltränken. Er schießt Sonnenstrahlen.", "", "&6Wofür ist das wichtig?", "Die Maske bleibt beim Tod liegen. Sie gibt dir Sonnenkraft."]
+			description: ["&6Was ist das?", "Die Sonnen Visage ist die Sonnen-Maske des Umvuthi.", "", "&6So gehts", "Suche den Umvuthana-Hain, dort lebt der Umvuthi.", "Besiege ihn mit guter Rüstung und Heiltränken. Er schießt Sonnenstrahlen.", "", "&6Wofür ist das wichtig?", "Die Maske bleibt beim Tod liegen. Sie gibt dir Sonnenkraft."]
 			dependencies: ["3749C4A14CCFBD1A"]
 			id: "682527776DB20343"
 			title: "Sonnen-Maske"
@@ -406,7 +406,7 @@
 			y: -9.000d
 		}
 		{
-			description: ["&6Was ist das?", "Das Langschwert aus Diamant.", "", "&6So gehts", "Rezept: Maus aufs Item, Taste R. Das Eisen-Langschwert gehört ins Rezept.", "", "&6Wofür ist das wichtig?", "Mehr Schaden für die Bosse der Diamantzeit."]
+			description: ["&6Was ist das?", "Das Langschwert aus Diamant.", "", "&6So gehts", "Rezept: Maus aufs Item, Taste R. Jede Waffe braucht nur ihr Material und Stöcke.", "", "&6Wofür ist das wichtig?", "Mehr Schaden für die Bosse der Diamantzeit."]
 			icon: { id: "simplyswords:diamond_longsword" }
 			dependencies: ["660CDF873CC0CCED"]
 			id: "044532E4F2FBF3DB"
@@ -510,7 +510,7 @@
 			y: 12.000d
 		}
 		{
-			description: ["&6Was ist das?", "Der Ferrous Wroughtnaut: ein riesiger Ritter in Eisenrüstung mit einer gewaltigen Axt.", "", "&6Wo findest du ihn?", "In der Wrought-Kammer, einer verschlossenen Steinkammer unter der Oberfläche der Oberwelt.", "", "&6Was brauchst du?", "Diamantrüstung, Diamantschwert oder -axt, Schild, Goldäpfel.", "", "&6So gehts", "Von vorn ist er nahezu unverwundbar. Weiche seinem Axthieb aus: danach steckt er kurz fest und dreht dir den Rücken zu. Dann von hinten zuschlagen.", "", "&6Beute", "Axt der Tausend Metalle und Wrought Helm (beide gehen nie kaputt)."]
+			description: ["&6Was ist das?", "Der Boss „Eisener Wroughtnaut“: ein riesiger Ritter in Eisenrüstung mit einer gewaltigen Axt.", "", "&6Wo findest du ihn?", "In der Wrought-Kammer, einer verschlossenen Steinkammer unter der Oberfläche der Oberwelt.", "", "&6Was brauchst du?", "Diamantrüstung, Diamantschwert oder -axt, Schild, Goldäpfel.", "", "&6So gehts", "Von vorn ist er nahezu unverwundbar. Weiche seinem Axthieb aus: danach steckt er kurz fest und dreht dir den Rücken zu. Dann von hinten zuschlagen.", "", "&6Beute", "Axt der Tausend Metalle und Wrought Helm (beide gehen nie kaputt)."]
 			hide_dependency_lines: true
 			dependencies: ["35D9C17C3DF9768D"]
 			id: "42859D02779932CC"
@@ -660,44 +660,44 @@
 			y: -6.000d
 		}
 		{
-			description: ["&6Was ist das?", "Der Wächter (Warden) lebt in der Alten Stadt tief unter der Erde. Er hat 500 Leben, ist blind und hört jede Erschütterung.", "", "&6So gehts", "Diese Anleitung zeigt, wie du ihn meidest oder besiegst.", "", "&6Wofür ist das wichtig?", "Wer ihn weckt, stirbt oft in wenigen Schlägen. Gute Vorbereitung rettet dein Leben."]
+			description: ["&6Was ist das?", "Der Wärter lebt in der Alten Stadt tief unter der Erde. Er hat 500 Leben, ist blind und hört jede Erschütterung.", "", "&6So gehts", "Diese Anleitung zeigt, wie du ihn meidest oder besiegst.", "", "&6Wofür ist das wichtig?", "Wer ihn weckt, stirbt oft in wenigen Schlägen. Gute Vorbereitung rettet dein Leben."]
 			icon: { id: "minecraft:sculk_shrieker" }
 			dependencies: ["1512FC1565ADD973"]
 			id: "79F99044DC32904A"
-			title: "Wächter: Überblick"
+			title: "Wärter: Überblick"
 			rewards: [{ id: "4437E80A6FECED2F", type: "xp_levels", xp_levels: 2 }]
 			tasks: [{ id: "65A4E20030A680B2", type: "checkmark" }]
 			x: 12.00d
 			y: -3.000d
 		}
 		{
-			description: ["&6Was ist das?", "Die Alte Stadt liegt im Biom Tiefes Dunkel, tief unter der Erde.", "", "&6So gehts", "Schnellster Weg: Kompass des Entdeckers, Antike Stadt suchen.", "Oder: Naturkompass auf das Biom Tiefes Dunkel, dann auf etwa Höhe -51 nach unten graben, bis du Tiefenschiefer-Fliesen siehst.", "Die Quest ist erledigt, wenn du den Rahmen aus Verstärktem Tiefenschiefer in der Mitte der Stadt anschaust.", "", "&6Wofür ist das wichtig?", "Dort sind seltene Kisten mit Verzauberungen, der Wächter und das Portal in die Otherside."]
+			description: ["&6Was ist das?", "Die Alte Stadt liegt im Biom Tiefes Dunkel, tief unter der Erde.", "", "&6So gehts", "Schnellster Weg: Kompass des Entdeckers, Antike Stadt suchen.", "Oder: Naturkompass auf das Biom Tiefes Dunkel, dann auf etwa Höhe -51 nach unten graben, bis du Tiefenschiefer-Fliesen siehst.", "Die Quest ist erledigt, wenn du den Rahmen aus Verstärktem Tiefenschiefer in der Mitte der Stadt anschaust.", "", "&6Wofür ist das wichtig?", "Dort sind seltene Kisten mit Verzauberungen, der Wärter und das Portal in die Otherside."]
 			icon: { id: "minecraft:deepslate_tiles" }
 			dependencies: ["79F99044DC32904A"]
 			id: "08E5540FAC14EE5E"
-			title: "Wächter: Alte Stadt finden"
+			title: "Wärter: Alte Stadt finden"
 			rewards: [{ id: "6CD7F218F867DE41", type: "xp_levels", xp_levels: 3 }]
 			tasks: [{ id: "3F220935D80EB6B1", type: "observation", observation_type: "block", observe_type: 0, timer: 0L, to_observe: "minecraft:reinforced_deepslate", icon: { id: "minecraft:reinforced_deepslate" } }]
 			x: 13.50d
 			y: -3.000d
 		}
 		{
-			description: ["&6Was ist das?", "Der Wächter hört Geräusche und Erschütterungen.", "", "&6So gehts", "Halte Shift (schleichen), dann machst du keine Geräusche. Wolle dämpft Schwingungen: Lege sie auf den Boden, über den du läufst.", "Sculk-Schreier rufen den Wächter. Löse sie nicht aus.", "", "&6Wofür ist das wichtig?", "Wer leise bleibt, kann die Truhen in der Stadt leeren, ohne ihn zu wecken."]
+			description: ["&6Was ist das?", "Der Wärter hört Geräusche und Erschütterungen.", "", "&6So gehts", "Halte Shift (schleichen), dann machst du keine Geräusche. Wolle dämpft Schwingungen: Lege sie auf den Boden, über den du läufst.", "Sculk-Schreier rufen den Wärter. Löse sie nicht aus.", "", "&6Wofür ist das wichtig?", "Wer leise bleibt, kann die Truhen in der Stadt leeren, ohne ihn zu wecken."]
 			icon: { id: "minecraft:white_wool" }
 			dependencies: ["08E5540FAC14EE5E"]
 			id: "5319CD220527AB74"
-			title: "Wächter: Schleichen und Wolle"
+			title: "Wärter: Schleichen und Wolle"
 			rewards: [{ id: "2F5AC9A258869773", type: "xp_levels", xp_levels: 3 }]
 			tasks: [{ id: "057DBA93E236E4D3", type: "item", item: { id: "minecraft:white_wool", count: 1 }, count: 32L }]
 			x: 15.00d
 			y: -3.000d
 		}
 		{
-			description: ["&6Was ist das?", "Ein Treffer des Wächters ist sehr hart.", "", "&6So gehts", "Nimm die beste Rüstung, viele Goldene Äpfel und gutes Essen mit. Wenn er dich anschaut, gehe in Deckung.", "", "&6Wofür ist das wichtig?", "Er macht auch durch Rüstung großen Schaden. Gute Ausrüstung ist der Unterschied zwischen Leben und Tod."]
+			description: ["&6Was ist das?", "Ein Treffer des Wärters ist sehr hart.", "", "&6So gehts", "Nimm die beste Rüstung, viele Goldene Äpfel und gutes Essen mit. Wenn er dich anschaut, gehe in Deckung.", "", "&6Wofür ist das wichtig?", "Er macht auch durch Rüstung großen Schaden. Gute Ausrüstung ist der Unterschied zwischen Leben und Tod."]
 			icon: { id: "minecraft:golden_apple" }
 			dependencies: ["5319CD220527AB74"]
 			id: "0A2E1AA5BEEE1E7C"
-			title: "Wächter: Rüstung und Essen"
+			title: "Wärter: Rüstung und Essen"
 			rewards: [{ id: "17EA35B8F96409AB", type: "xp_levels", xp_levels: 3 }, { id: "548EF5A2333991C2", type: "random", table_id: 9115878856182918284L }]
 			tasks: [{ id: "47375AF48391FA26", type: "checkmark" }]
 			x: 16.50d

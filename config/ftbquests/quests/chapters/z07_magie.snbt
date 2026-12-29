@@ -64,7 +64,7 @@
 		}
 		{
 			dependencies: ["658987F414C2C179"]
-			description: ["&6Was ist das?", "Arkane Essenz ist die wichtigste Zutat der Magie.", "", "&6So gehts", "Du findest sie in Truhen: Magier-Türme, Katakomben, Zitadelle, Eisspinnen-Bau, Bibliotheken, Alte Stadt, Trial Chambers.", "Auch Zauberer lassen sie fallen: Pyromant, Kryomant, Totenbeschwörer, Priester, Apotheker, Archevoker, Kultist.", "", "&6Wofür ist das wichtig?", "Für Bücher, Stäbe, Runen, Rüstung und Tinte."]
+			description: ["&6Was ist das?", "Arkane Essenz ist die wichtigste Zutat der Magie.", "", "&6So gehts", "Du findest sie in Truhen: Magier-Türme, Katakomben, Zitadelle, Eisspinnen-Bau, Bibliotheken, Alte Stadt, Prüfungskammern.", "Auch Zauberer lassen sie fallen: Pyromant, Kryomant, Totenbeschwörer, Priester, Apotheker, Erzbeschwörer, Kultist.", "", "&6Wofür ist das wichtig?", "Für Bücher, Stäbe, Runen, Rüstung und Tinte."]
 			id: "76F11D27CBE5A57F"
 			title: "Arkane Essenz"
 			rewards: [{ id: "6A9BD2231B54663C", type: "xp_levels", xp_levels: 4 }]
@@ -114,7 +114,7 @@
 		}
 		{
 			dependencies: ["6AFAB69009B5DDD5"]
-			description: ["&6Was ist das?", "Das Gold-Zauberbuch ist das Lehrlingsbuch.", "", "&6So gehts", "Rezept: Goldbarren, Arkane Essenz, Hogskin in Reihen (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R). Hogskin lassen Hoglins im Nether fallen.", "Arkane Essenz findest du in Truhen von Magier-Türmen, Katakomben, Zitadelle, Bibliotheken und beim Besiegen von Zauberern.", "", "&6Wofür ist das wichtig?", "Mehr Plätze und stärkere Zauber."]
+			description: ["&6Was ist das?", "Das Gold-Zauberbuch ist das Lehrlingsbuch.", "", "&6So gehts", "Rezept: Goldbarren, Arkane Essenz, Hoglinhaut in Reihen (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R). Hoglinhaut lassen Hoglins im Nether fallen.", "Arkane Essenz findest du in Truhen von Magier-Türmen, Katakomben, Zitadelle, Bibliotheken und beim Besiegen von Zauberern.", "", "&6Wofür ist das wichtig?", "Mehr Plätze und stärkere Zauber."]
 			id: "04EA69F3E607BC8C"
 			title: "Gold-Zauberbuch"
 			rewards: [{ id: "0290C0DBDE51020B", type: "xp_levels", xp_levels: 4 }]
@@ -124,7 +124,7 @@
 		}
 		{
 			dependencies: ["04EA69F3E607BC8C"]
-			description: ["&6Was ist das?", "Das Diamant-Zauberbuch ist das Verzauberte Zauberbuch.", "", "&6So gehts", "Rezept: Diamanten, Hogskin, 2 Magisches Tuch, verzaubertes Buch in der Mitte (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "Magisches Tuch: 8 Arkane Essenz um 1 Wolle (Werkbank).", "", "&6Wofür ist das wichtig?", "Viele Zauber und hohe Stufen."]
+			description: ["&6Was ist das?", "Das Diamant-Zauberbuch ist das Verzauberte Zauberbuch.", "", "&6So gehts", "Rezept: Diamanten, Hoglinhaut, 2 Magisches Tuch, verzaubertes Buch in der Mitte (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "Magisches Tuch: 8 Arkane Essenz um 1 Wolle (Werkbank).", "", "&6Wofür ist das wichtig?", "Viele Zauber und hohe Stufen."]
 			id: "05367B1F942FC3B3"
 			title: "Diamant-Zauberbuch"
 			rewards: [{ id: "77208135BDDE9A5D", type: "item", item: { id: "minecraft:diamond", count: 2 } }]
@@ -427,7 +427,7 @@
 		}
 		{
 			dependencies: ["7752AE4A249A5EB3"]
-			description: ["&6Was ist das?", "Der Necromancer, ein Magier, der Skelette und Zombies ruft.", "", "&6Wo findest du ihn?", "In den Katakomben von Iron's Spells unter der Oberwelt (in vielen Biomen: Wald, Taiga, Ebene, Wüste, Sumpf, Hügel).", "", "&6Was brauchst du?", "Gute Rüstung, Bogen oder Fernkampf-Zauber, Heilung.", "", "&6So gehts", "Erst seine Diener erledigen, dann ihn. Er hält Abstand: verfolge ihn oder schieße.", "", "&6Beute", "Arkane Essenz und Schriftrollen."]
+			description: ["&6Was ist das?", "Der Nekromant, ein Magier, der Skelette und Zombies ruft.", "", "&6Wo findest du ihn?", "In den Katakomben von Iron's Spells unter der Oberwelt (in vielen Biomen: Wald, Taiga, Ebene, Wüste, Sumpf, Hügel).", "", "&6Was brauchst du?", "Gute Rüstung, Bogen oder Fernkampf-Zauber, Heilung.", "", "&6So gehts", "Erst seine Diener erledigen, dann ihn. Er hält Abstand: verfolge ihn oder schieße.", "", "&6Beute", "Arkane Essenz und Schriftrollen."]
 			id: "1C765747185689E7"
 			title: "Der Totenbeschwörer"
 			rewards: [{ id: "01CA078F49250E93", type: "xp_levels", xp_levels: 6 }, { id: "3190EC736F464DE4", type: "random", table_id: 6461422250957518918L }]
@@ -460,7 +460,7 @@
 		}
 		{
 			dependencies: ["1C765747185689E7"]
-			description: ["&6Was ist das?", "Der Archevoker ist ein mächtiger Magier der Illager.", "", "&6So gehts", "Er wohnt im Evoker-Fort der Oberwelt. Nimm viele Heiltränke und Rüstung mit.", "Er beschwört Vexe und schießt Magie. Erledige zuerst die Vexe oder renne am Fort vorbei und schlage zu.", "", "&6Wofür ist das wichtig?", "Er lässt seltene Beute und Arkane Essenz fallen."]
+			description: ["&6Was ist das?", "Der Erzbeschwörer ist ein mächtiger Magier der Illager.", "", "&6So gehts", "Er wohnt im Magierfort der Oberwelt. Nimm viele Heiltränke und Rüstung mit.", "Er beschwört Vexe und schießt Magie. Erledige zuerst die Vexe oder renne am Fort vorbei und schlage zu.", "", "&6Wofür ist das wichtig?", "Er lässt seltene Beute und Arkane Essenz fallen."]
 			id: "6145C3A0D3F0E332"
 			title: "Der Erz-Beschwörer"
 			rewards: [{ id: "0A20A8304BCDF74E", type: "xp_levels", xp_levels: 8 }, { id: "257764C9AC8DE5AA", type: "random", table_id: 6461422250957518918L }]
@@ -528,7 +528,7 @@
 		}
 		{
 			dependencies: ["76DD817B2C61A19D"]
-			description: ["&6Was ist das?", "Hier beginnt das Zeitalter der Welten. Es schaltet frei:", "Der Aether und der Zwielichtwald: Die Portale lassen dich jetzt durch.", "", "&6So gehts", "Schließe den Hauptpfad dieses Kapitels ab.", "Hake diese Quest ab und hol dir die Belohnung. Erst die Belohnung schaltet das Zeitalter frei.", "Das gilt sofort für alle Spieler, auch für die, die gerade nicht online sind.", "", "&6Wofür ist das wichtig?", "Im nächsten Kapitel wartet der Hauptpfad des neuen Zeitalters.", "Nebenquests aus früheren Zeitaltern kannst du jederzeit nachholen."]
+			description: ["&6Was ist das?", "Hier beginnt das Zeitalter der Welten. Es schaltet frei:", "Der Aether und der Dämmerwald: Die Portale lassen dich jetzt durch.", "", "&6So gehts", "Schließe den Hauptpfad dieses Kapitels ab.", "Hake diese Quest ab und hol dir die Belohnung. Erst die Belohnung schaltet das Zeitalter frei.", "Das gilt sofort für alle Spieler, auch für die, die gerade nicht online sind.", "", "&6Wofür ist das wichtig?", "Im nächsten Kapitel wartet der Hauptpfad des neuen Zeitalters.", "Nebenquests aus früheren Zeitaltern kannst du jederzeit nachholen."]
 			icon: { id: "aether:golden_parachute" }
 			id: "388349920682B0BC"
 			title: "Zeitalter: Zeitalter der Welten"
@@ -541,7 +541,7 @@
 		}
 		{
 			dependencies: ["5C54807EC3EC2CDC"]
-			description: ["&6Was ist das?", "Die Void Blossom ist eine riesige Pflanze in der Tiefe.", "", "&6So gehts", "Verzauberte Diamantrüstung, Heiltränke, Spruchbuch. Zerstöre die Ranken zuerst.", "", "&6Wofür ist das wichtig?", "Erster Boss der Magiezeit."]
+			description: ["&6Was ist das?", "Die Leerenblüte ist eine riesige Pflanze in der Tiefe.", "", "&6So gehts", "Verzauberte Diamantrüstung, Heiltränke, Spruchbuch. Zerstöre die Ranken zuerst.", "", "&6Wofür ist das wichtig?", "Erster Boss der Magiezeit."]
 			id: "449BF7C358F0A86C"
 			title: "Blütenschreck"
 			rewards: [{ id: "33862D9390601465", type: "xp_levels", xp_levels: 10 }, { id: "462E44916F097851", type: "item", item: { id: "minecraft:diamond", count: 5 } }, { id: "1611A8813ED934B7", type: "random", table_id: 6461422250957518918L }]
@@ -552,9 +552,9 @@
 		}
 		{
 			dependencies: ["449BF7C358F0A86C"]
-			description: ["&6Was ist das?", "Der Lich aus Bosses of Mass Destruction (siehe auch Kapitel Bosse der Zerstörung).", "", "&6Wo findest du ihn?", "Im Lich-Turm in kalten Biomen (verschneite Taiga, Ebenen, Hänge, Eiszapfen, gefrorene Gipfel).", "", "&6Was brauchst du?", "4 Seelensterne: nach je 50 besiegten Untoten fällt einer. In die Luft geworfen fliegt er Richtung Turm.", "", "&6So gehts", "Im Turm die 4 Gemeißelten Steinaltäre mit je einem Seelenstern füllen. 300 Leben, verlangsamende Geschosse und Kometen: Fernkampf und ausweichen.", "", "&6Beute", "Antike Anima, Diamanten, Bücher."]
+			description: ["&6Was ist das?", "Der Nachtlich aus Bosses of Mass Destruction (siehe auch Kapitel Bosse der Zerstörung).", "", "&6Wo findest du ihn?", "Im Turm des Nachtlichs in kalten Biomen (verschneite Taiga, Ebenen, Hänge, Eiszapfen, gefrorene Gipfel).", "", "&6Was brauchst du?", "4 Seelensterne: nach je 50 besiegten Untoten fällt einer. In die Luft geworfen fliegt er Richtung Turm.", "", "&6So gehts", "Im Turm die 4 Gemeißelten Steinaltäre mit je einem Seelenstern füllen. 300 Leben, verlangsamende Geschosse und Kometen: Fernkampf und ausweichen.", "", "&6Beute", "Antike Anima, Diamanten, Bücher."]
 			id: "54937D4D0780D58C"
-			title: "Lich"
+			title: "Nachtlich"
 			rewards: [{ id: "21F8299FEEE3BD43", type: "xp_levels", xp_levels: 10 }, { id: "7316109A7525F144", type: "item", item: { id: "minecraft:diamond", count: 5 } }, { id: "6737394A283DBC4A", type: "random", table_id: 6461422250957518918L }]
 			shape: "gear"
 			tasks: [{ id: "01D3FC736ABBF0C5", type: "kill", entity: "bosses_of_mass_destruction:lich", value: 1L, icon: { id: "minecraft:soul_lantern" } }]
@@ -734,7 +734,7 @@
 		}
 		{
 			dependencies: ["5073184386A43B96"]
-			description: ["&6Was ist das?", "Höllenmetall (Scorched Metal) ist ein Erz aus Monster Spells.", "", "&6So gehts", "Baue Höllenmetall-Erz ab und erhalte Rohes Höllenmetall.", "9 Rohes Höllenmetall kannst du zu einem Block verdichten.", "", "&6Wofür ist das wichtig?", "Für Rüstung und Zauberwaffen."]
+			description: ["&6Was ist das?", "Höllenmetall ist ein Erz aus Monster Spells.", "", "&6So gehts", "Baue Höllenmetall-Erz ab und erhalte Rohes Höllenmetall.", "9 Rohes Höllenmetall kannst du zu einem Block verdichten.", "", "&6Wofür ist das wichtig?", "Für Rüstung und Zauberwaffen."]
 			id: "07C077091AC335DB"
 			title: "Höllenmetall"
 			rewards: [{ id: "73321C3098930341", type: "xp_levels", xp_levels: 2 }]
@@ -894,7 +894,7 @@
 		}
 		{
 			dependencies: ["3DA71B19ABC5C5AF"]
-			description: ["&6Was ist das?", "Der Beseelte Furnator ist die dritte Stufe des Furnators.", "", "&6So gehts", "Werkbank: 1 Furnator (Niotic) in der Mitte unten, 1 Beseelter Kondensator, 1 Dielektrisches Gehäuse und 5 Beseelte Kristalle (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "", "&6Wofür ist das wichtig?", "Mehr Energie."]
+			description: ["&6Was ist das?", "Der Beseelte Furnator ist die dritte Stufe des Furnators.", "", "&6So gehts", "Werkbank: 1 Furnator (Niotisch) in der Mitte unten, 1 Beseelter Kondensator, 1 Dielektrisches Gehäuse und 5 Beseelte Kristalle (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "", "&6Wofür ist das wichtig?", "Mehr Energie."]
 			id: "3ED3326E73485CAB"
 			title: "Beseelter Furnator"
 			rewards: [{ id: "09A6FEFD3F592333", type: "xp_levels", xp_levels: 2 }]
@@ -904,7 +904,7 @@
 		}
 		{
 			dependencies: ["3ED3326E73485CAB"]
-			description: ["&6Was ist das?", "Die Beseelte Energiezelle speichert mehr Energie.", "", "&6So gehts", "Werkbank: 1 Energiezelle (Niotic) und 1 Dielektrisches Gehäuse in der Mitte, 4 Beseelte Kristalle und 2 Beseelte Kondensatoren (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "", "&6Wofür ist das wichtig?", "Große Anlagen."]
+			description: ["&6Was ist das?", "Die Beseelte Energiezelle speichert mehr Energie.", "", "&6So gehts", "Werkbank: 1 Energiezelle (Niotisch) und 1 Dielektrisches Gehäuse in der Mitte, 4 Beseelte Kristalle und 2 Beseelte Kondensatoren (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "", "&6Wofür ist das wichtig?", "Große Anlagen."]
 			id: "5C5C445AD1910C4F"
 			title: "Beseelte Energiezelle"
 			rewards: [{ id: "274B45A8DF71FEB9", type: "xp_levels", xp_levels: 2 }, { id: "62A0A3BBAE9D742A", type: "random", table_id: 6461422250957518918L }]

@@ -8,11 +8,11 @@
 	order_index: 2
 	quest_links: [ ]
 	title: "&3Tiefes Dunkel"
-	subtitle: ["Resonarium, das Herz der Tiefe und die Otherside"]
+	subtitle: ["Resonarium, das Herz der Tiefen und die Otherside"]
 	quests: [
 		{
 			dependencies: ["3289CBE6B6A936DA"]
-			description: ["&6Was ist das?", "Deeper Darker erweitert das Tiefe Dunkel: Es gibt eine eigene Dimension (Otherside) mit Gloomslate, neuen Gegnern und starkem Resonarium-Werkzeug.", "Hier steht Schritt für Schritt, wie du dorthin kommst und was du mitnehmen kannst.", "", "&6Wofür ist das wichtig?", "Alles in diesem Kapitel ist freiwillig und jederzeit nachholbar. Jede Quest gibt eine Belohnung."]
+			description: ["&6Was ist das?", "Deeper Darker erweitert das Tiefe Dunkel: Es gibt eine eigene Dimension (Otherside) mit Finsterschiffer, neuen Gegnern und starkem Resonarium-Werkzeug.", "Hier steht Schritt für Schritt, wie du dorthin kommst und was du mitnehmen kannst.", "", "&6Wofür ist das wichtig?", "Alles in diesem Kapitel ist freiwillig und jederzeit nachholbar. Jede Quest gibt eine Belohnung."]
 			icon: { id: "deeperdarker:resonarium" }
 			id: "04D7ABAA8C88AD3A"
 			title: "&3Tiefes Dunkel"
@@ -25,7 +25,7 @@
 		}
 		{
 			dependencies: ["04D7ABAA8C88AD3A"]
-			description: ["&6Was ist das?", "Das Tiefe Dunkel ist sehr gefährlich (Wächter!). Nimm Heilung, gute Rüstung, Wolle und Blöcke mit. Schleichen vermeidet Geräusche.", "", "&6So gehts", "Lies zuerst die Anleitung zum Wächter im Diamant-Kapitel. Bereite Essen, Goldene Äpfel und Fernkampf vor."]
+			description: ["&6Was ist das?", "Das Tiefe Dunkel ist sehr gefährlich (Wärter!). Nimm Heilung, gute Rüstung, Wolle und Blöcke mit. Schleichen vermeidet Geräusche.", "", "&6So gehts", "Lies zuerst die Anleitung zum Wärter im Diamant-Kapitel. Bereite Essen, Goldene Äpfel und Fernkampf vor."]
 			icon: { id: "minecraft:golden_apple" }
 			id: "25FD9EA42E87DEB6"
 			title: "Tiefes Dunkel: Vorbereitung"
@@ -36,7 +36,7 @@
 		}
 		{
 			dependencies: ["25FD9EA42E87DEB6"]
-			description: ["&6Was ist das?", "In jeder Antiken Stadt steht in der Mitte ein großer Rahmen aus Verstärktem Tiefenschiefer. Das ist das Portal in die Otherside.", "", "&6So gehts", "Schritt 1: Besiege den Wächter. Er lässt immer ein Herz der Tiefe fallen.", "Schritt 2: Räume den Innenraum des Rahmens leer. Sculk-Adern an den Kanten blockieren das Zünden.", "Schritt 3: Halte das Herz und klicke auf die Innenseite des Rahmens (nicht außen).", "Das Herz wird verbraucht. Danach führt das Portal in die Otherside.", "Die Quest ist erledigt, sobald du in der Otherside stehst.", "", "&6Wofür ist das wichtig?", "Ohne dieses Portal kommst du nicht in die Otherside."]
+			description: ["&6Was ist das?", "In jeder Antiken Stadt steht in der Mitte ein großer Rahmen aus Verstärktem Tiefenschiefer. Das ist das Portal in die Otherside.", "", "&6So gehts", "Schritt 1: Besiege den Wärter. Er lässt immer ein Herz der Tiefen fallen.", "Schritt 2: Räume den Innenraum des Rahmens leer. Sculk-Adern an den Kanten blockieren das Zünden.", "Schritt 3: Halte das Herz und klicke auf die Innenseite des Rahmens (nicht außen).", "Das Herz wird verbraucht. Danach führt das Portal in die Otherside.", "Die Quest ist erledigt, sobald du in der Otherside stehst.", "", "&6Wofür ist das wichtig?", "Ohne dieses Portal kommst du nicht in die Otherside."]
 			id: "6BAD6BE28E7AA6E9"
 			title: "Tiefes Dunkel: Portal zur Otherside"
 			rewards: [{ id: "050ADA384413F268", type: "xp_levels", xp_levels: 3 }]
@@ -46,7 +46,7 @@
 		}
 		{
 			dependencies: ["6BAD6BE28E7AA6E9"]
-			description: ["&6Was ist das?", "Resonarium ist das Material für Wächter-Waffen und -Rüstung.", "", "&6So gehts", "Besiege Schlamm-Gegner (Sludge) in der Otherside. Sie lassen Resonarium fallen.", "Die Wächter-Aufwertungsvorlage dupliziert du an der Werkbank: 7 Diamanten, 1 Sculk und 1 Vorlage (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "Im Schmiedetisch wertest du Diamantausrüstung mit der Vorlage zu Wächter-Ausrüstung auf.", "", "&6Wofür ist das wichtig?", "Starke Wächter-Ausrüstung."]
+			description: ["&6Was ist das?", "Resonarium ist das Material für Wärter-Waffen und -Rüstung.", "", "&6So gehts", "Besiege Schlamm-Gegner in der Otherside. Sie lassen Resonarium fallen.", "Die Wärter-Aufwertungsvorlage dupliziert du an der Werkbank: 7 Diamanten, 1 Sculk und 1 Vorlage (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "Im Schmiedetisch wertest du Diamantausrüstung mit der Vorlage zu Wärter-Ausrüstung auf.", "", "&6Wofür ist das wichtig?", "Starke Wärter-Ausrüstung."]
 			icon: { id: "deeperdarker:resonarium" }
 			id: "18E334144443C0F9"
 			title: "Tiefes Dunkel: Resonarium"
@@ -57,7 +57,7 @@
 		}
 		{
 			dependencies: ["18E334144443C0F9"]
-			description: ["&6Was ist das?", "In der Otherside leben Gegner, die auf Geräusche reagieren.", "", "&6So gehts", "Schleiche (Shift), setze Wolle als Dämpfer und beleuchte den Weg.", "Der Stalker lässt Seelenkristalle fallen. Seelenkristalle liegen auch im Brunnen des Alten Tempels.", "Aus Seelenkristall, Seelenstaub, Sculk-Knochen und einer Elytra baust du die Seelen-Elytra (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "", "&6Wofür ist das wichtig?", "Beute für Waffen, Rüstung und die Seelen-Elytra."]
+			description: ["&6Was ist das?", "In der Otherside leben Gegner, die auf Geräusche reagieren.", "", "&6So gehts", "Schleiche (Shift), setze Wolle als Dämpfer und beleuchte den Weg.", "Der Beobachter lässt Seelenkristalle fallen. Seelenkristalle liegen auch im Brunnen des Alten Tempels.", "Aus Seelenkristall, Seelenstaub, Sculk-Knochen und einem Paar Elytren baust du die Seelenelytren (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "", "&6Wofür ist das wichtig?", "Beute für Waffen, Rüstung und die Seelenelytren."]
 			icon: { id: "minecraft:sculk_shrieker" }
 			id: "70EB9A0A96263AE6"
 			title: "Tiefes Dunkel: Gefahren"
@@ -68,9 +68,9 @@
 		}
 		{
 			dependencies: ["04D7ABAA8C88AD3A"]
-			description: ["&6Was ist das?", "Das Herz der Tiefe zündet das Portal in der Antiken Stadt.", "", "&6So gehts", "Besiege den Wächter. Er lässt das Herz immer fallen.", "Danach den Rahmen von Sculk-Adern befreien und das Herz an die Innenseite halten.", "", "&6Wofür ist das wichtig?", "Ohne Herz bleibt das Portal dunkel."]
+			description: ["&6Was ist das?", "Das Herz der Tiefen zündet das Portal in der Antiken Stadt.", "", "&6So gehts", "Besiege den Wärter. Er lässt das Herz immer fallen.", "Danach den Rahmen von Sculk-Adern befreien und das Herz an die Innenseite halten.", "", "&6Wofür ist das wichtig?", "Ohne Herz bleibt das Portal dunkel."]
 			id: "498893101C593AF5"
-			title: "Herz der Tiefe"
+			title: "Herz der Tiefen"
 			rewards: [{ id: "1919E93AD11745AD", type: "xp_levels", xp_levels: 3 }]
 			tasks: [{ id: "14AA4E719D3C7DEC", type: "item", item: { id: "deeperdarker:heart_of_the_deep", count: 1 }, count: 1L }]
 			x: -4.00d

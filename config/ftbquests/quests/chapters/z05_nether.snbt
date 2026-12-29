@@ -12,7 +12,7 @@
 	quests: [
 		{
 			dependencies: ["4FA1824F157108ED"]
-			description: ["&6Was ist das?", "Der Nether ist eine heiße Unterwelt voller Lava, Festungen und neuer Rohstoffe.", "", "&6So gehts", "Baue ein 4x5-Portal aus Obsidian und entzünde es mit Feuerzeug.", "Nimm Essen, Blöcke und Feuerresistenz mit. Betten explodieren im Nether.", "Setze sofort einen Wegstein neben das Portal.", "", "&6Wofür ist das wichtig?", "Nur im Nether gibt es Blazestäbe (für Blazebrenner und Enderaugen), Quarz, Netherit und Netherwarzen.", "", "&6Gut zu wissen", "Der Nether ist 8:1 skaliert: Ein Block im Nether entspricht acht Blöcken in der Oberwelt. So baust du kurze Reisewege zwischen weit entfernten Orten."]
+			description: ["&6Was ist das?", "Der Nether ist eine heiße Unterwelt voller Lava, Festungen und neuer Rohstoffe.", "", "&6So gehts", "Baue ein 4x5-Portal aus Obsidian und entzünde es mit Feuerzeug.", "Nimm Essen, Blöcke und Feuerresistenz mit. Betten explodieren im Nether.", "Setze sofort einen Wegstein neben das Portal.", "", "&6Wofür ist das wichtig?", "Nur im Nether gibt es Lohenruten (für Lohenbrenner und Enderaugen), Quarz, Netherit und Netherwarzen.", "", "&6Gut zu wissen", "Der Nether ist 8:1 skaliert: Ein Block im Nether entspricht acht Blöcken in der Oberwelt. So baust du kurze Reisewege zwischen weit entfernten Orten."]
 			id: "7D49D31EE0C23921"
 			title: "In den Nether"
 			rewards: [{ id: "2C455C73DD9F2415", type: "item", item: { id: "minecraft:golden_carrot", count: 8 } }]
@@ -96,10 +96,10 @@
 		}
 		{
 			dependencies: ["0FE0C8CB61875141"]
-			description: ["&6Was ist das?", "Strider laufen über Lava.", "", "&6So gehts", "Sattel auf den Strider, mit dem Pilz an der Angel lenken.", "", "&6Wofür ist das wichtig?", "Sicher über Lavaseen reisen."]
+			description: ["&6Was ist das?", "Schreiter laufen über Lava.", "", "&6So gehts", "Sattel auf den Schreiter, mit dem Pilz an der Angel lenken.", "", "&6Wofür ist das wichtig?", "Sicher über Lavaseen reisen."]
 			icon: { id: "minecraft:warped_fungus_on_a_stick" }
 			id: "1CDA2737B2884539"
-			title: "Strider reiten"
+			title: "Schreiter reiten"
 			rewards: [{ id: "6339264914E37313", type: "xp_levels", xp_levels: 2 }, { id: "7A9F43B2B6D0CCDF", type: "random", table_id: 4804718647030329492L }]
 			tasks: [{ id: "6023B1585C7A4D3E", type: "item", item: { id: "minecraft:warped_fungus_on_a_stick", count: 1 }, count: 1L }]
 			x: 7.50d
@@ -151,10 +151,10 @@
 		}
 		{
 			dependencies: ["6414FDF13EB4D1A5"]
-			description: ["&6Was ist das?", "Friends and Foes: Die Wildfire bewacht Bastionen.", "", "&6So gehts", "Besiege die Wildfire, sammle die Kronen-Stücke.", "", "&6Wofür ist das wichtig?", "Ein Helm mit Feuerschutz."]
+			description: ["&6Was ist das?", "Friends and Foes: Das Lauffeuer bewacht Bastionen.", "", "&6So gehts", "Besiege das Lauffeuer, sammle die Kronen-Stücke.", "", "&6Wofür ist das wichtig?", "Ein Helm mit Feuerschutz."]
 			icon: { id: "friendsandfoes:wildfire_crown" }
 			id: "30602D133E2F7E2C"
-			title: "Wildfire-Krone"
+			title: "Lauffeuer-Krone"
 			rewards: [{ id: "5461AE97132BD07C", type: "xp_levels", xp_levels: 2 }, { id: "70CC917F69F6F8BB", type: "random", table_id: 4804718647030329492L }]
 			tasks: [{ id: "11A38976B9658817", type: "item", item: { id: "friendsandfoes:wildfire_crown", count: 1 }, count: 1L }]
 			x: 7.50d
@@ -195,9 +195,9 @@
 		}
 		{
 			dependencies: ["4A473A1B156AA71A"]
-			description: ["&6Was ist das?", "Blazes leben in Netherfestungen. Ihr Stab ist die Hitzequelle.", "", "&6So gehts", "Festung finden (dunkle Netherziegel). Blazes am Spawner (Monsterkäfig) besiegen.", "Schneebälle machen ihnen viel Schaden.", "", "&6Wofür ist das wichtig?", "Blazepulver für Braustand und Enderaugen. Ein Blaze wird dein Blazebrenner für Create."]
+			description: ["&6Was ist das?", "Lohen leben in Netherfestungen. Ihr Stab ist die Hitzequelle.", "", "&6So gehts", "Festung finden (dunkle Netherziegel). Lohen am Spawner (Monsterkäfig) besiegen.", "Schneebälle machen ihnen viel Schaden.", "", "&6Wofür ist das wichtig?", "Lohenstaub für Braustand und Enderaugen. Eine Lohe wird dein Lohenbrenner für Create."]
 			id: "5A30A11F0748DB1B"
-			title: "Blazestab"
+			title: "Lohenrute"
 			rewards: [{ id: "3B8136CF4F6DC44A", type: "item", item: { id: "minecraft:blaze_powder", count: 8 } }]
 			tasks: [{ id: "32156660C375A37D", type: "item", item: { id: "minecraft:blaze_rod", count: 1 }, count: 8L }]
 			x: 7.50d
@@ -205,7 +205,7 @@
 		}
 		{
 			dependencies: ["5A30A11F0748DB1B"]
-			description: ["&6Was ist das?", "Wither-Skelette bewachen Festungen. Ihre Totenköpfe brauchst du für den Wither.", "", "&6So gehts", "Mit gutem Schwert und Plünderung (Looting) kämpfen.", "", "&6Wofür ist das wichtig?", "Du brauchst drei Schädel für den Wither."]
+			description: ["&6Was ist das?", "Wither-Skelette bewachen Festungen. Ihre Totenköpfe brauchst du für den Wither.", "", "&6So gehts", "Mit gutem Schwert und Plünderung kämpfen.", "", "&6Wofür ist das wichtig?", "Du brauchst drei Schädel für den Wither."]
 			id: "6C52749B77C05F3C"
 			title: "Wither-Skelett"
 			rewards: [{ id: "5FCB52B2C5B1ECAA", type: "xp_levels", xp_levels: 6 }, { id: "4DFBEBF8175A0385", type: "random", table_id: 4804718647030329492L }]
@@ -227,7 +227,7 @@
 		}
 		{
 			dependencies: ["20B95EE6B7921A98"]
-			description: ["&6Was ist das?", "Der Braustand macht Tränke. Nimm Netherwarzen und Blazepulver.", "", "&6So gehts", "Blazestab für den Braustand, Blazepulver als Brennstoff.", "Wasserflaschen, Netherwarze, dann Effekt-Zutat.", "", "&6Wofür ist das wichtig?", "Feuerresistenz, Stärke, Heilung und Nachtsicht retten dich in Bosskämpfen.", "", "&6Gut zu wissen", "Der Brauständer braucht Blazepulver als Brennstoff. Eine Wasserflasche mit Netherwarze ergibt den Seltsamen Trank, die Basis für fast alle Tränke."]
+			description: ["&6Was ist das?", "Der Braustand macht Tränke. Nimm Netherwarzen und Lohenstaub.", "", "&6So gehts", "Lohenrute für den Braustand, Lohenstaub als Brennstoff.", "Wasserflaschen, Netherwarze, dann Effekt-Zutat.", "", "&6Wofür ist das wichtig?", "Feuerresistenz, Stärke, Heilung und Nachtsicht retten dich in Bosskämpfen.", "", "&6Gut zu wissen", "Der Brauständer braucht Lohenstaub als Brennstoff. Eine Wasserflasche mit Netherwarze ergibt den Seltsamen Trank, die Basis für fast alle Tränke."]
 			id: "7EDCFECDB7D99606"
 			hide_dependent_lines: true
 			title: "Brauen"
@@ -269,7 +269,7 @@
 		}
 		{
 			dependencies: ["0A6FAD362FE8F26F"]
-			description: ["&6Was ist das?", "Der Piglin-Brute ist gefährlich. Bleib wachsam.", "", "&6So gehts", "Sie leben in Bastionen. Kämpfe mit Schild.", "", "&6Wofür ist das wichtig?", "Bastionen haben die Netheritvorlage."]
+			description: ["&6Was ist das?", "Der Piglin-Barbar ist gefährlich. Bleib wachsam.", "", "&6So gehts", "Sie leben in Bastionen. Kämpfe mit Schild.", "", "&6Wofür ist das wichtig?", "Bastionen haben die Netheritvorlage."]
 			id: "673DCFD701C282E0"
 			title: "Schutz vor Piglins"
 			rewards: [{ id: "705D2D1517D391FB", type: "xp_levels", xp_levels: 5 }, { id: "3203C7551DCE4D4C", type: "random", table_id: 4804718647030329492L }]
@@ -336,7 +336,7 @@
 		}
 		{
 			dependencies: ["3FA591B2D7A3B66A"]
-			description: ["&6Was ist das?", "Bartering Station: Tausch mit Piglins ohne Piglin.", "", "&6So gehts", "Gold hineinlegen, die Station tauscht automatisch.", "", "&6Wofür ist das wichtig?", "Sicherer Handel für Perlen, Faden und mehr."]
+			description: ["&6Was ist das?", "Tauschstation: Tausch mit Piglins ohne Piglin.", "", "&6So gehts", "Gold hineinlegen, die Station tauscht automatisch.", "", "&6Wofür ist das wichtig?", "Sicherer Handel für Perlen, Faden und mehr."]
 			icon: { id: "barteringstation:bartering_station" }
 			id: "6B72282A7F590E48"
 			title: "Tauschstation"
@@ -505,9 +505,9 @@
 		}
 		{
 			dependencies: ["4FA1824F157108ED"]
-			description: ["&6Was ist das?", "Der Stalker lebt in der Otherside von Deeper and Darker und jagt dich im Dunkeln.", "", "&6So gehts", "Diamantrüstung mit Verzauberungen, Nachtsicht, Heiltränke. Laufe nicht blind in die Dunkelheit.", "", "&6Wofür ist das wichtig?", "Gefährlicher Gegner im Tiefendunkel."]
+			description: ["&6Was ist das?", "Der Beobachter lebt in der Otherside von Deeper and Darker und jagt dich im Dunkeln.", "", "&6So gehts", "Diamantrüstung mit Verzauberungen, Nachtsicht, Heiltränke. Laufe nicht blind in die Dunkelheit.", "", "&6Wofür ist das wichtig?", "Gefährlicher Gegner im Tiefendunkel."]
 			id: "2DFCAF23C27F665D"
-			title: "Stalker"
+			title: "Beobachter"
 			rewards: [{ id: "07CF367BE8BCAD75", type: "xp_levels", xp_levels: 8 }, { id: "5873FFB67682D83D", type: "item", item: { id: "minecraft:diamond", count: 4 } }, { id: "24D52A243538B59C", type: "random", table_id: 4804718647030329492L }]
 			shape: "gear"
 			tasks: [{ id: "655157835130A925", type: "kill", entity: "deeperdarker:stalker", value: 1L, icon: { id: "minecraft:sculk_catalyst" } }]
@@ -526,7 +526,7 @@
 		}
 		{
 			dependencies: ["5A30A11F0748DB1B"]
-			description: ["&6Was ist das?", "Zermahlener Blazestab.", "", "&6So gehts", "Blazestäbe in der Werkbank zu Pulver machen. Das Rezept zeigt dir das Rezeptbuch: Maus aufs Item und R drücken.", "", "&6Wofür ist das wichtig?", "Brennstoff für Brauständer und Zutat für Enderaugen."]
+			description: ["&6Was ist das?", "Zermahlene Lohenrute.", "", "&6So gehts", "Lohenruten in der Werkbank zu Pulver machen. Das Rezept zeigt dir das Rezeptbuch: Maus aufs Item und R drücken.", "", "&6Wofür ist das wichtig?", "Brennstoff für Brauständer und Zutat für Enderaugen."]
 			id: "3B052BB24A4E70D0"
 			title: "Flammenpulver"
 			rewards: [{ id: "57B939FED9F0CD7B", type: "xp_levels", xp_levels: 2 }, { id: "5E697D6F58FDC481", type: "random", table_id: 4804718647030329492L }]

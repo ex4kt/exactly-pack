@@ -12,7 +12,7 @@
 	quests: [
 		{
 			dependencies: ["2600278FFBA40B51"]
-			description: ["&6Was ist das?", "Hier bekommst du Enderaugen und besiegst den Enderdrachen, den Boss des Endes.", "", "&6So gehts", "Enderperle und Blazepulver ergeben ein Enderauge (Werkbank).", "Wirf eines in die Luft, es fliegt Richtung Festung. Folge ihm, bis es nach unten zeigt, und grabe dort.", "Fülle alle 12 Rahmen im Portalraum mit Enderaugen und spring ins Portal.", "Im Ende: Zerstöre zuerst die Kristalle auf den Obsidian-Türmen. Einige sind mit Gittern geschützt, schieße sie mit dem Bogen ab oder klettere hoch.", "Danach greife den Drachen an, wenn er auf der Insel in der Mitte landet. Bringe Bogen, Pfeile, Wasser-Eimer und viele Blöcke mit.", "", "&6Wofür ist das wichtig?", "Ohne Drachen kein Ende-Zeitalter. Enderperlen bekommst du von Endermen oder Piglins.", "", "&6Gut zu wissen", "Der Drache atmet Drachenatem. Bleib nicht in den lila Wolken stehen."]
+			description: ["&6Was ist das?", "Hier bekommst du Enderaugen und besiegst den Enderdrachen, den Boss des Endes.", "", "&6So gehts", "Enderperle und Lohenstaub ergeben ein Enderauge (Werkbank).", "Wirf eines in die Luft, es fliegt Richtung Festung. Folge ihm, bis es nach unten zeigt, und grabe dort.", "Fülle alle 12 Rahmen im Portalraum mit Enderaugen und spring ins Portal.", "Im Ende: Zerstöre zuerst die Kristalle auf den Obsidian-Türmen. Einige sind mit Gittern geschützt, schieße sie mit dem Bogen ab oder klettere hoch.", "Danach greife den Drachen an, wenn er auf der Insel in der Mitte landet. Bringe Bogen, Pfeile, Wasser-Eimer und viele Blöcke mit.", "", "&6Wofür ist das wichtig?", "Ohne Drachen kein Ende-Zeitalter. Enderperlen bekommst du von Endermen oder Piglins.", "", "&6Gut zu wissen", "Der Drache atmet Drachenatem. Bleib nicht in den lila Wolken stehen."]
 			id: "5E7EC2AF62FB134D"
 			title: "Augen des Enders"
 			rewards: [{ id: "1F28EAB434A05769", type: "item", item: { id: "minecraft:ender_pearl", count: 4 } }]
@@ -108,7 +108,7 @@
 		}
 		{
 			dependencies: ["6B5EC4CFDAFB5173"]
-			description: ["&6Was ist das?", "Endstädte sind riesige Türme auf den äußeren Inseln. Dort leben Shulker.", "", "&6So gehts", "Wirf nach dem Drachen eine Enderperle in das Tor hinter der Hauptinsel. Es erscheint, wenn du den Drachen besiegt hast.", "Fliege oder baue Brücken zu den äußeren Inseln. Folge den Endstädten.", "Töte 3 Shulker. Sie schießen Geschosse, die dich schweben lassen. Schlage sie, wenn die Schale offen ist.", "", "&6Wofür ist das wichtig?", "Hier findest du Shulkerschalen und den Elytra-Flügel in den Schiffen.", "", "&6Gut zu wissen", "Nimm Wasser oder Blöcke zum Abfangen mit."]
+			description: ["&6Was ist das?", "Endstädte sind riesige Türme auf den äußeren Inseln. Dort leben Shulker.", "", "&6So gehts", "Wirf nach dem Drachen eine Enderperle in das Tor hinter der Hauptinsel. Es erscheint, wenn du den Drachen besiegt hast.", "Fliege oder baue Brücken zu den äußeren Inseln. Folge den Endstädten.", "Töte 3 Shulker. Sie schießen Geschosse, die dich schweben lassen. Schlage sie, wenn die Schale offen ist.", "", "&6Wofür ist das wichtig?", "Hier findest du Shulkerschalen und die Elytren in den Schiffen.", "", "&6Gut zu wissen", "Nimm Wasser oder Blöcke zum Abfangen mit."]
 			id: "295A76E48CBFA8D5"
 			title: "Endstadt"
 			rewards: [{ id: "1695CC2291054EB9", type: "xp_levels", xp_levels: 6 }, { id: "25662FA3CD1F8690", type: "random", table_id: 5761867543934463906L }]
@@ -140,9 +140,9 @@
 		}
 		{
 			dependencies: ["5E60A7D94A2326A3"]
-			description: ["&6Was ist das?", "Mit der Elytra gleitest du über die Welt. Du findest sie im Ende.", "", "&6So gehts", "In Endschiffen in Endstädten finden. Mit Feuerwerk beschleunigen.", "", "&6Wofür ist das wichtig?", "Das beste Reisemittel im Spiel.", "", "&6Gut zu wissen", "Mit Feuerwerksraketen beschleunigst du im Flug. Die Elytra ersetzt die Brustplatte, nimm also beim Fliegen deinen Brustschutz ab."]
+			description: ["&6Was ist das?", "Mit den Elytren gleitest du über die Welt. Du findest sie im Ende.", "", "&6So gehts", "In Endschiffen in Endstädten finden. Mit Feuerwerk beschleunigen.", "", "&6Wofür ist das wichtig?", "Das beste Reisemittel im Spiel.", "", "&6Gut zu wissen", "Mit Feuerwerksraketen beschleunigst du im Flug. Die Elytren ersetzen die Brustplatte, nimm also beim Fliegen deinen Brustschutz ab."]
 			id: "5BDDA6FEC33CD7FB"
-			title: "Elytra"
+			title: "Elytren"
 			rewards: [{ id: "3BE9DEE41EF1B973", type: "item", item: { id: "minecraft:firework_rocket", count: 16 } }]
 			tasks: [{ id: "6E6993634A3CF6DA", type: "item", item: { id: "minecraft:elytra", count: 1 }, count: 1L }]
 			x: 13.50d
@@ -161,7 +161,7 @@
 		}
 		{
 			dependencies: ["5BDDA6FEC33CD7FB"]
-			description: ["&6Was ist das?", "Raketen treiben die Elytra an.", "", "&6So gehts", "Papier und Schwarzpulver.", "", "&6Wofür ist das wichtig?", "Ohne Raketen ist die Elytra nur ein Gleiter."]
+			description: ["&6Was ist das?", "Raketen treiben die Elytren an.", "", "&6So gehts", "Papier und Schwarzpulver.", "", "&6Wofür ist das wichtig?", "Ohne Raketen sind die Elytren nur ein Gleiter."]
 			icon: { id: "minecraft:firework_rocket" }
 			id: "04EE3BD9BC1E1442"
 			title: "Feuerwerk"
@@ -215,7 +215,7 @@
 		}
 		{
 			dependencies: ["51758B90F50FF7C7"]
-			description: ["&6Was ist das?", "Endstäbe sind schöne Lampen.", "", "&6So gehts", "Werkbank: Blazestab unten, Gepoppte Chorusfrucht oben ergibt 4 Endstäbe.", "", "&6Wofür ist das wichtig?", "Deko-Licht."]
+			description: ["&6Was ist das?", "Endstäbe sind schöne Lampen.", "", "&6So gehts", "Werkbank: Lohenrute unten, Gepoppte Chorusfrucht oben ergibt 4 Endstäbe.", "", "&6Wofür ist das wichtig?", "Deko-Licht."]
 			id: "0F131582010B5385"
 			title: "Endstab"
 			rewards: [{ id: "111EE9F7CD77FCF9", type: "xp_levels", xp_levels: 2 }]
@@ -422,7 +422,7 @@
 		}
 		{
 			dependencies: ["028ADF99FBF6807C"]
-			description: ["&6Was ist das?", "Rettet dich vor dem Tod.", "", "&6So gehts", "Gewinne ihn vom Magier (Evoker) in Waldanwesen oder aus Raids.", "", "&6Wofür ist das wichtig?", "In der Haupthand oder Zweithand haltend rettet er dein Leben einmal."]
+			description: ["&6Was ist das?", "Rettet dich vor dem Tod.", "", "&6So gehts", "Gewinne ihn vom Magier in Waldanwesen oder aus Raids.", "", "&6Wofür ist das wichtig?", "In der Haupthand oder Zweithand haltend rettet er dein Leben einmal."]
 			id: "1C8FF45FB5B9E0C2"
 			title: "Totem der Unsterblichkeit"
 			rewards: [{ id: "584936C682AEFBD5", type: "xp_levels", xp_levels: 2 }, { id: "668966D3FB594329", type: "random", table_id: 5761867543934463906L }]
@@ -432,7 +432,7 @@
 		}
 		{
 			dependencies: ["028ADF99FBF6807C"]
-			description: ["&6Was ist das?", "Endstädte stehen auf den äußeren Inseln des Endes. Sie haben Türme, Schiffe mit Elytra und Shulker.", "", "&6So gehts", "Nach dem Drachen erscheinen kleine Portale (Endtore) rund um die Hauptinsel. Wirf eine Enderperle in ein Endtor, um zu den äußeren Inseln zu reisen.", "", "&6Wofür ist das wichtig?", "Dort gibt es Elytra, Shulkerschalen und starke Beute."]
+			description: ["&6Was ist das?", "Endstädte stehen auf den äußeren Inseln des Endes. Sie haben Türme, Schiffe mit Elytren und Shulker.", "", "&6So gehts", "Nach dem Drachen erscheinen kleine Portale (Endtore) rund um die Hauptinsel. Wirf eine Enderperle in ein Endtor, um zu den äußeren Inseln zu reisen.", "", "&6Wofür ist das wichtig?", "Dort gibt es Elytren, Shulkerschalen und starke Beute."]
 			icon: { id: "minecraft:purpur_block" }
 			id: "1631707162524544"
 			title: "Endstadt: Überblick"
@@ -454,7 +454,7 @@
 		}
 		{
 			dependencies: ["1F998E2F8FAF5D5A"]
-			description: ["&6Was ist das?", "Manche Endstädte haben ein Endschiff mit Elytra.", "", "&6So gehts", "Betrete das Schiff vorsichtig, Drachenkopf und Truhen sind dort. Öffne die Truhe und nimm die Elytra aus dem Rahmen.", "", "&6Wofür ist das wichtig?", "Die Elytra erlaubt dir zu gleiten und mit Raketen zu fliegen."]
+			description: ["&6Was ist das?", "Manche Endstädte haben ein Endschiff mit Elytren.", "", "&6So gehts", "Betrete das Schiff vorsichtig, Drachenkopf und Truhen sind dort. Öffne die Truhe und nimm die Elytren aus dem Rahmen.", "", "&6Wofür ist das wichtig?", "Die Elytren erlauben dir zu gleiten und mit Raketen zu fliegen."]
 			icon: { id: "minecraft:elytra" }
 			id: "1D7CA1A0A747FF18"
 			title: "Endstadt: Endschiff"

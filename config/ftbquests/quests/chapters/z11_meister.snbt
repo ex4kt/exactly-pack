@@ -78,9 +78,9 @@
 		}
 		{
 			dependencies: ["4BCD5B014E5A3A68"]
-			description: ["&6Was ist das?", "Der Incinerator ist das Schwert des Ignis.", "", "&6So gehts", "Werkbank: Lohenruten, Ignitium-Barren und Netherit-Schwert (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "Ignitium kommt von Ignis.", "", "&6Wofür ist das wichtig?", "Feuer-Waffe."]
+			description: ["&6Was ist das?", "Der Verbrenner ist das Schwert des Ignis.", "", "&6So gehts", "Werkbank: Lohenruten, Ignitium-Barren und Netherit-Schwert (Anordnung zeigt das Rezeptbuch: Maus aufs Item, Taste R).", "Ignitium kommt von Ignis.", "", "&6Wofür ist das wichtig?", "Feuer-Waffe."]
 			id: "3DEEC0BEF56E570F"
-			title: "Der Incinerator"
+			title: "Der Verbrenner"
 			rewards: [{ id: "48C6C3498B03A37A", type: "item", item: { id: "minecraft:diamond", count: 3 } }]
 			tasks: [{ id: "5BE26398B989813B", type: "item", item: { id: "cataclysm:the_incinerator", count: 1 }, count: 1L }]
 			x: 18.00d
@@ -88,7 +88,7 @@
 		}
 		{
 			dependencies: ["3DEEC0BEF56E570F"]
-			description: ["&6Was ist das?", "Der Netherite Monstrosity lauert in den Lavahöhlen. Er ist extrem stark.", "", "&6So gehts", "In der Seelenschmiede im Nether. Weiche den Lavakugeln aus.", "", "&6Wofür ist das wichtig?", "Er lässt die Höllen-Schmiede fallen."]
+			description: ["&6Was ist das?", "Die Netherit-Monstrosität lauert in den Lavahöhlen. Sie ist extrem stark.", "", "&6So gehts", "In der Seelenschmiede im Nether. Weiche den Lavakugeln aus.", "", "&6Wofür ist das wichtig?", "Sie lässt die Höllen-Schmiede fallen."]
 			id: "7963AF6C8EC7C7EE"
 			title: "Cataclysm: Netherit-Ungeheuer"
 			rewards: [{ id: "129A4F0B0F6081D6", type: "item", item: { id: "minecraft:netherite_scrap", count: 2 } }, { id: "4A8A3D11E2C209E2", type: "random", table_id: 6279185533977231229L }]
@@ -165,7 +165,7 @@
 		}
 		{
 			dependencies: ["1C588DAD6DB23882"]
-			description: ["&6Was ist das?", "In der Verfluchten Pyramide liegt der Ancient Remnant. Er ist ein harter Boss.", "", "&6So gehts", "Bringe gute Rüstung, Essen und Heilung mit. Er ruft Sandstürme und Käfer.", "", "&6Wofür ist das wichtig?", "Er lässt Antikes Metall fallen, Material für starke Cataclysm-Waffen."]
+			description: ["&6Was ist das?", "In der Verfluchten Pyramide liegt das Uralte Relikt. Es ist ein harter Boss.", "", "&6So gehts", "Bringe gute Rüstung, Essen und Heilung mit. Es ruft Sandstürme und Käfer.", "", "&6Wofür ist das wichtig?", "Es lässt Antikes Metall fallen, Material für starke Cataclysm-Waffen."]
 			id: "171ACBF09717672B"
 			title: "Cataclysm: Verfluchte Pyramide"
 			rewards: [{ id: "055F4DB54A381C6B", type: "item", item: { id: "minecraft:diamond", count: 3 } }, { id: "3F4FDC6D784AC68E", type: "random", table_id: 6279185533977231229L }]
@@ -276,9 +276,9 @@
 		}
 		{
 			dependencies: ["3DEEC0BEF56E570F"]
-			description: ["&6Was ist das?", "Der Ender Guardian aus Cataclysm.", "", "&6Wo findest du ihn?", "In der Zerstörten Zitadelle in den End-Hochländern. Den Weg zeigt das Auge der Leere (Enderauge, Endsteinziegel, Purpurblöcke, Shulkerschale).", "", "&6Was brauchst du?", "Netherit-Ausrüstung, Langsamer-Fall-Tränke, Blöcke. Leerenkerne lassen Endergolems in der Zitadelle fallen.", "", "&6So gehts", "Er wartet im Inneren der Zitadelle. Er beschwört Leerenrunen aus dem Boden: nicht stehen bleiben.", "", "&6Beute", "Panzerhandschuh der Wacht."]
+			description: ["&6Was ist das?", "Der Enderwächter aus Cataclysm.", "", "&6Wo findest du ihn?", "In der Zerstörten Zitadelle in den End-Hochländern. Den Weg zeigt das Auge der Leere (Enderauge, Endsteinziegel, Purpurblöcke, Shulkerschale).", "", "&6Was brauchst du?", "Netherit-Ausrüstung, Langsamer-Fall-Tränke, Blöcke. Leerenkerne lassen Endergolems in der Zitadelle fallen.", "", "&6So gehts", "Er wartet im Inneren der Zitadelle. Er beschwört Leerenrunen aus dem Boden: nicht stehen bleiben.", "", "&6Beute", "Panzerhandschuh der Wacht."]
 			id: "30D4B8A5EA0E5F23"
-			title: "Der Ender-Wächter"
+			title: "Der Enderwächter"
 			rewards: [{ id: "42BA7876D19EFA8F", type: "xp_levels", xp_levels: 12 }, { id: "13FD2C60E75192CC", type: "random", table_id: 6279185533977231229L }]
 			shape: "gear"
 			tasks: [{ id: "35C06F51BE7E7C02", type: "kill", entity: "cataclysm:ender_guardian", value: 1L, icon: { id: "minecraft:end_rod" } }]
@@ -287,7 +287,7 @@
 		}
 		{
 			dependencies: ["30D4B8A5EA0E5F23"]
-			description: ["&6Was ist das?", "Der Ender-Golem lebt im Ende.", "", "&6So gehts", "Gehe ins Ende und suche ihn.", "Nimm Rüstung, Heilung und Blöcke zum Bauen mit. Weiche seinen Schlägen aus.", "", "&6Wofür ist das wichtig?", "Seine Beute macht starke Ende-Waffen.", "", "&6Gut zu wissen", "Der Ender-Wächter lässt Wächter-Handschuh und eine Musikplatte fallen."]
+			description: ["&6Was ist das?", "Der Endergolem lebt im Ende.", "", "&6So gehts", "Gehe ins Ende und suche ihn.", "Nimm Rüstung, Heilung und Blöcke zum Bauen mit. Weiche seinen Schlägen aus.", "", "&6Wofür ist das wichtig?", "Seine Beute macht starke Ende-Waffen.", "", "&6Gut zu wissen", "Der Enderwächter lässt den Panzerhandschuh der Wacht und eine Musikplatte fallen."]
 			hide_until_deps_complete: true
 			id: "5E470834EC412470"
 			title: "Enderit"
@@ -298,7 +298,7 @@
 		}
 		{
 			dependencies: ["5E470834EC412470"]
-			description: ["&6Was ist das?", "Cataclysm: Der Void-Kern ist ein seltenes Bauteil für Endwaffen.", "", "&6So gehts", "Vom Ender-Wächter.", "", "&6Wofür ist das wichtig?", "Endwaffen."]
+			description: ["&6Was ist das?", "Cataclysm: Der Void-Kern ist ein seltenes Bauteil für Endwaffen.", "", "&6So gehts", "Vom Enderwächter.", "", "&6Wofür ist das wichtig?", "Endwaffen."]
 			id: "1F664F2ED1A63BEA"
 			title: "Void-Kern"
 			rewards: [{ id: "7C76A83CF1D203D3", type: "xp_levels", xp_levels: 6 }]
@@ -310,7 +310,7 @@
 			dependencies: ["1F664F2ED1A63BEA"]
 			description: ["&6Was ist das?", "Eine Sichelklinge aus der verfluchten Pyramide.", "", "&6So gehts", "Rezept im Rezeptbuch, Zutaten vom Koboleton.", "", "&6Wofür ist das wichtig?", "Schnelle Schläge mit hohem Schaden."]
 			id: "4D2F431D03C150D6"
-			title: "Khopesh"
+			title: "Chepesch"
 			rewards: [{ id: "51905057884F8859", type: "item", item: { id: "minecraft:diamond", count: 3 } }]
 			tasks: [{ id: "48EB1B5DA17F9521", type: "item", item: { id: "cataclysm:khopesh", count: 1 }, count: 1L }]
 			x: 24.00d
@@ -318,9 +318,9 @@
 		}
 		{
 			dependencies: ["4D2F431D03C150D6"]
-			description: ["&6Was ist das?", "Der Ender Golem ist ein Gegner von Cataclysm.", "", "&6So gehts", "In den Endinseln suchen.", "", "&6Wofür ist das wichtig?", "Material für Cataclysm."]
+			description: ["&6Was ist das?", "Der Endergolem ist ein Gegner von Cataclysm.", "", "&6So gehts", "In den Endinseln suchen.", "", "&6Wofür ist das wichtig?", "Material für Cataclysm."]
 			id: "4462D623E69BC5A5"
-			title: "Ender-Golem"
+			title: "Endergolem"
 			rewards: [{ id: "1900DB513F64797A", type: "xp_levels", xp_levels: 8 }, { id: "43E1CB8172348847", type: "random", table_id: 6279185533977231229L }]
 			shape: "gear"
 			tasks: [{ id: "1C5E7E70A1412F5C", type: "kill", entity: "cataclysm:ender_golem", value: 1L, icon: { id: "minecraft:end_stone" } }]
@@ -502,10 +502,10 @@
 		}
 		{
 			dependencies: ["07BE262D9D78209B"]
-			description: ["&6Was ist das?", "Der Gauntlet ist ein riesiger Boss aus Bosse der Zerstörung. Er wartet in einer Arena.", "", "&6So gehts", "Suche die Gauntlet-Arena in der Welt.", "Nimm Netheritrüstung, Schild, Heiltränke und einen Bogen mit.", "Weiche seinen Angriffen aus und greife zwischen den Angriffen an.", "", "&6Wofür ist das wichtig?", "In der Arena liegt eine Truhe mit dem Brennenden Auge.", "", "&6Gut zu wissen", "Beute: Brennendes Auge in der Truhe."]
+			description: ["&6Was ist das?", "Die Nether-Panzerhand ist ein riesiger Boss aus Bosse der Zerstörung. Sie wartet in einer Arena.", "", "&6So gehts", "Suche die Arena der Panzerhand in der Welt.", "Nimm Netheritrüstung, Schild, Heiltränke und einen Bogen mit.", "Weiche ihren Angriffen aus und greife zwischen den Angriffen an.", "", "&6Wofür ist das wichtig?", "In der Arena liegt eine Truhe mit dem Brennenden Auge.", "", "&6Gut zu wissen", "Beute: Brennendes Auge in der Truhe."]
 			id: "68D7DD5270AC0F36"
 			hide_dependency_lines: true
-			title: "Gauntlet"
+			title: "Nether-Panzerhand"
 			rewards: [{ id: "42C54CC2B608230D", type: "xp_levels", xp_levels: 15 }, { id: "36F02085563B49D5", type: "item", item: { id: "minecraft:netherite_scrap", count: 4 } }, { id: "449EC307491E37A0", type: "random", table_id: 6279185533977231229L }]
 			shape: "gear"
 			tasks: [{ id: "3AF8786E18213695", type: "kill", entity: "bosses_of_mass_destruction:gauntlet", value: 1L, icon: { id: "minecraft:blackstone" } }]
@@ -514,7 +514,7 @@
 		}
 		{
 			dependencies: ["68D7DD5270AC0F36"]
-			description: ["&6Was ist das?", "Der Obsidilith ist ein riesiger Obsidian-Boss. Er wartet in einer Arena.", "", "&6So gehts", "Suche die Obsidilith-Arena. Nimm Netheritrüstung, Diamantspitzhacke, Heiltränke und Fernkampf mit.", "Weiche seinen Angriffen aus und greife zwischen den Angriffen an.", "", "&6Wofür ist das wichtig?", "Die Truhe enthält das Obsidianherz, Obsidian und Purpurblöcke.", "", "&6Gut zu wissen", "Beute: Obsidianherz, Obsidian, Purpurblöcke."]
+			description: ["&6Was ist das?", "Der Obsidilith ist ein riesiger Obsidian-Boss. Er wartet in einer Arena.", "", "&6So gehts", "Suche die Obsidilith-Arena. Nimm Netheritrüstung, Diamantspitzhacke, Heiltränke und Fernkampf mit.", "Weiche ihren Angriffen aus und greife zwischen den Angriffen an.", "", "&6Wofür ist das wichtig?", "Die Truhe enthält das Obsidianherz, Obsidian und Purpurblöcke.", "", "&6Gut zu wissen", "Beute: Obsidianherz, Obsidian, Purpurblöcke."]
 			id: "1EF42B80CF8766E1"
 			title: "Obsidilith"
 			rewards: [{ id: "39FFEFF49D220694", type: "xp_levels", xp_levels: 15 }, { id: "0A5912A44CFDC8C0", type: "item", item: { id: "minecraft:netherite_scrap", count: 4 } }, { id: "5BCFC4F01B4C3B1F", type: "random", table_id: 6279185533977231229L }]
@@ -569,7 +569,7 @@
 		}
 		{
 			dependencies: ["0E820BF0F76E3142"]
-			description: ["&6Was ist das?", "Witherskelette leben nur in Netherfestungen.", "", "&6So gehts", "Geh in den Nether und suche eine Netherfestung (dunkle Backstein-Bauten).", "Dafür den Kompass des Entdeckers nutzen: Rechtsklick, Netherfestung wählen, Suchen. Der Naturkompass findet nur Biome, keine Bauwerke.", "Baue Brücken über Lavaseen und nimm genug Blöcke und Feuerresistenz-Tränke mit.", "Die Quest ist erledigt, wenn du in der Festung Netherziegel anschaust.", "", "&6Wofür ist das wichtig?", "Nur dort fallen die Witherskelett-Schädel. Eine Festung ist voll von Blazes und Skeletten: Sei vorsichtig."]
+			description: ["&6Was ist das?", "Witherskelette leben nur in Netherfestungen.", "", "&6So gehts", "Geh in den Nether und suche eine Netherfestung (dunkle Backstein-Bauten).", "Dafür den Kompass des Entdeckers nutzen: Rechtsklick, Netherfestung wählen, Suchen. Der Naturkompass findet nur Biome, keine Bauwerke.", "Baue Brücken über Lavaseen und nimm genug Blöcke und Feuerresistenz-Tränke mit.", "Die Quest ist erledigt, wenn du in der Festung Netherziegel anschaust.", "", "&6Wofür ist das wichtig?", "Nur dort fallen die Witherskelett-Schädel. Eine Festung ist voll von Lohen und Skeletten: Sei vorsichtig."]
 			icon: { id: "minecraft:nether_bricks" }
 			id: "2CC166EDC1678FF2"
 			title: "Wither: Netherfestung finden"

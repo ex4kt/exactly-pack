@@ -8,11 +8,11 @@
 	order_index: 3
 	quest_links: [ ]
 	title: "&cBosse der Zerstörung"
-	subtitle: ["Lich, Gauntlet, Void Blossom und Obsidilith"]
+	subtitle: ["Nachtlich, Nether-Panzerhand, Leerenblüte und Obsidilith"]
 	quests: [
 		{
 			dependencies: ["1F7C16EE6236AB7A"]
-			description: ["&6Was ist das?", "Bosses of Mass Destruction fügt vier Bosse mit eigener Arena hinzu: Lich (kalte Biome), Gauntlet (Nether), Void Blossom (tief unter der Oberwelt) und Obsidilith (End).", "", "&6Reihenfolge", "Empfohlen: Lich, dann Void Blossom, dann Gauntlet im Nether, zum Schluss Obsidilith im End.", "", "&6Wofür ist das wichtig?", "Die Beute wird zu starken Gegenständen verarbeitet (Erdtauch-Speer, Mob-Schutz). Alles ist freiwillig."]
+			description: ["&6Was ist das?", "Bosses of Mass Destruction fügt vier Bosse mit eigener Arena hinzu: Nachtlich (kalte Biome), Nether-Panzerhand (Nether), Leerenblüte (tief unter der Oberwelt) und Obsidilith (End).", "", "&6Reihenfolge", "Empfohlen: Nachtlich, dann Leerenblüte, dann Nether-Panzerhand im Nether, zum Schluss Obsidilith im End.", "", "&6Wofür ist das wichtig?", "Die Beute wird zu starken Gegenständen verarbeitet (Erdtauch-Speer, Mob-Schutz). Alles ist freiwillig."]
 			icon: { id: "bosses_of_mass_destruction:soul_star" }
 			id: "659E23D298A106AC"
 			title: "&cBosse der Zerstörung"
@@ -35,33 +35,33 @@
 			y: 0.00d
 		}
 		{
-			description: ["&6Wo findest du ihn?", "Im Lich-Turm in kalten Biomen: verschneite Taiga, verschneite Ebenen und Hänge, Eiszapfen, gefrorene Gipfel, verschneiter Strand, gefrorener Ozean.", "", "&6Was brauchst du?", "- 4 Seelensterne: nach je 50 besiegten Untoten (Zombies, Skelette, Phantome, Ertrunkene usw.) lässt ein Untoter einen Seelenstern fallen.", "- Rechtsklick in die Luft mit einem Seelenstern: er fliegt wie ein Enderauge in Richtung des nächsten Lich-Turms.", "", "&6So gehts", "Im Turm stehen auf einer Etage 4 Gemeißelte Steinaltäre. Setze in jeden einen Seelenstern (Rechtsklick), dann erscheint der Lich.", "Er hat 300 Leben, schießt verlangsamende Geschosse und lässt Kometen fallen. Fernkampf und ständiges Ausweichen helfen.", "", "&6Beute", "Antike Anima, dazu Knochen, Bücher und Diamanten. In den Turm-Truhen liegt weitere Beute."]
+			description: ["&6Wo findest du ihn?", "Im Turm des Nachtlichs in kalten Biomen: verschneite Taiga, verschneite Ebenen und Hänge, Eiszapfen, gefrorene Gipfel, verschneiter Strand, gefrorener Ozean.", "", "&6Was brauchst du?", "- 4 Seelensterne: nach je 50 besiegten Untoten (Zombies, Skelette, Phantome, Ertrunkene usw.) lässt ein Untoter einen Seelenstern fallen.", "- Rechtsklick in die Luft mit einem Seelenstern: er fliegt wie ein Enderauge in Richtung des nächsten Nachtlich-Turms.", "", "&6So gehts", "Im Turm stehen auf einer Etage 4 Gemeißelte Steinaltäre. Setze in jeden einen Seelenstern (Rechtsklick), dann erscheint der Nachtlich.", "Er hat 300 Leben, schießt verlangsamende Geschosse und lässt Kometen fallen. Fernkampf und ständiges Ausweichen helfen.", "", "&6Beute", "Antike Anima, dazu Knochen, Bücher und Diamanten. In den Turm-Truhen liegt weitere Beute."]
 			dependencies: ["4C3DE63606F736E7"]
 			icon: { id: "bosses_of_mass_destruction:soul_star" }
 			id: "33D918086EDD77D8"
-			title: "Boss: Lich"
+			title: "Boss: Nachtlich"
 			rewards: [{ id: "24188ECB26CEDA39", type: "xp_levels", xp_levels: 3 }]
 			tasks: [{ id: "66E61127E26B524A", type: "checkmark" }]
 			x: 3.00d
 			y: 0.00d
 		}
 		{
-			description: ["&6Wo findest du ihn?", "Im Nether, in einer unterirdischen Arena tief unten (um Höhe 15). Arenen sind recht häufig.", "", "&6Was brauchst du?", "Feuerresistenz, Netherit-Ausrüstung, Bogen. Kein Gegenstand zum Rufen nötig: er erwacht, wenn du die Arena betrittst.", "", "&6So gehts", "Er hat 250 Leben und gute Rüstung. Seine Faustschläge explodieren, der Laser lädt sich hörbar auf: dann hinter Deckung.", "Schlag zu, wenn er nach einem Angriff kurz stillsteht.", "", "&6Beute", "Das Brennende Auge liegt in der Truhe der Arena. Beim Tod erscheint Antiker Schrott."]
+			description: ["&6Wo findest du sie?", "Im Nether, in einer unterirdischen Arena tief unten (um Höhe 15). Arenen sind recht häufig.", "", "&6Was brauchst du?", "Feuerresistenz, Netherit-Ausrüstung, Bogen. Kein Gegenstand zum Rufen nötig: sie erwacht, wenn du die Arena betrittst.", "", "&6So gehts", "Sie hat 250 Leben und gute Rüstung. Ihre Faustschläge explodieren, der Laser lädt sich hörbar auf: dann hinter Deckung.", "Schlag zu, wenn sie nach einem Angriff kurz stillsteht.", "", "&6Beute", "Das Brennende Auge liegt in der Truhe der Arena. Beim Tod erscheint Antiker Schrott."]
 			dependencies: ["33D918086EDD77D8"]
 			icon: { id: "bosses_of_mass_destruction:blazing_eye" }
 			id: "265C28EA0879D955"
-			title: "Boss: Gauntlet"
+			title: "Boss: Nether-Panzerhand"
 			rewards: [{ id: "04D6962B25CD3671", type: "xp_levels", xp_levels: 3 }]
 			tasks: [{ id: "025FF87C44DF8A13", type: "checkmark" }]
 			x: 4.50d
 			y: 0.00d
 		}
 		{
-			description: ["&6Wo findest du sie?", "In einer Höhle ganz unten in der Oberwelt (Tiefenschiefer-Ebene), in fast allen normalen Biomen.", "", "&6Was brauchst du?", "Eine Leerenlilie zum Suchen: Maiglöckchen + Amethystscherbe (formlos). Stell sie auf: ihr Pollen fliegt in Richtung der nächsten Void Blossom.", "", "&6So gehts", "Sie erscheint, sobald du ihre Höhle betrittst. 350 Leben, wirft Dornen und lässt Ranken aus dem Boden schießen: in Bewegung bleiben.", "", "&6Beute", "Void-Dorn und Kristallfrucht."]
+			description: ["&6Wo findest du sie?", "In einer Höhle ganz unten in der Oberwelt (Tiefenschiefer-Ebene), in fast allen normalen Biomen.", "", "&6Was brauchst du?", "Eine Leerenlilie zum Suchen: Maiglöckchen + Amethystscherbe (formlos). Stell sie auf: ihr Pollen fliegt in Richtung der nächsten Leerenblüte.", "", "&6So gehts", "Sie erscheint, sobald du ihre Höhle betrittst. 350 Leben, wirft Dornen und lässt Ranken aus dem Boden schießen: in Bewegung bleiben.", "", "&6Beute", "Void-Dorn und Kristallfrucht."]
 			dependencies: ["265C28EA0879D955"]
 			icon: { id: "bosses_of_mass_destruction:void_thorn" }
 			id: "032FE80C0F717B8C"
-			title: "Boss: Void Blossom"
+			title: "Boss: Leerenblüte"
 			rewards: [{ id: "29FCBEFAE841099A", type: "xp_levels", xp_levels: 3 }]
 			tasks: [{ id: "0CBE6FF1EA9E1249", type: "checkmark" }]
 			x: 6.00d
@@ -79,7 +79,7 @@
 			y: 0.00d
 		}
 		{
-			description: ["&6Was ist das?", "Zeigt den Weg zum Lich-Turm und ruft dort den Lich.", "", "&6So gehts", "Nach je 50 besiegten Untoten lässt einer einen Seelenstern fallen. Rechtsklick in die Luft: er fliegt Richtung Lich-Turm. Für den Lich brauchst du 4 Stück.", "", "&6Wofür ist das wichtig?", "Freiwillig, unabhängig von allen anderen Quests."]
+			description: ["&6Was ist das?", "Zeigt den Weg zum Turm des Nachtlichs und ruft dort den Nachtlich.", "", "&6So gehts", "Nach je 50 besiegten Untoten lässt einer einen Seelenstern fallen. Rechtsklick in die Luft: er fliegt Richtung Nachtlich-Turm. Für den Nachtlich brauchst du 4 Stück.", "", "&6Wofür ist das wichtig?", "Freiwillig, unabhängig von allen anderen Quests."]
 			dependencies: ["659E23D298A106AC"]
 			id: "705CA63C182364D3"
 			title: "Seelenstern"
@@ -89,7 +89,7 @@
 			y: -1.50d
 		}
 		{
-			description: ["&6Was ist das?", "Beute des Gauntlets (Truhe in der Arena).", "", "&6Wofür ist das wichtig?", "Für den Explosionsverstärker und den Tisch der Erhebung (Rezepte im Rezeptbuch). Freiwillig."]
+			description: ["&6Was ist das?", "Beute der Panzerhand (Truhe in der Arena).", "", "&6Wofür ist das wichtig?", "Für den Explosionsverstärker und den Tisch der Erhebung (Rezepte im Rezeptbuch). Freiwillig."]
 			dependencies: ["659E23D298A106AC"]
 			id: "6FB00AB71D96509C"
 			title: "Brennendes Auge"
@@ -99,7 +99,7 @@
 			y: -3.00d
 		}
 		{
-			description: ["&6Was ist das?", "Beute der Void Blossom.", "", "&6Wofür ist das wichtig?", "Für den Erdtauch-Speer und die Aufgeladene Enderperle. Freiwillig."]
+			description: ["&6Was ist das?", "Beute der Leerenblüte.", "", "&6Wofür ist das wichtig?", "Für den Erdtauch-Speer und die Aufgeladene Enderperle. Freiwillig."]
 			dependencies: ["659E23D298A106AC"]
 			id: "7528EA79511070A7"
 			title: "Void-Dorn"
@@ -129,7 +129,7 @@
 			y: 3.00d
 		}
 		{
-			description: ["&6Was ist das?", "Gibt kurz Regeneration und Resistenz.", "", "&6So gehts", "Beute der Void Blossom.", "", "&6Wofür ist das wichtig?", "Freiwillig, unabhängig von allen anderen Quests."]
+			description: ["&6Was ist das?", "Gibt kurz Regeneration und Resistenz.", "", "&6So gehts", "Beute der Leerenblüte.", "", "&6Wofür ist das wichtig?", "Freiwillig, unabhängig von allen anderen Quests."]
 			dependencies: ["659E23D298A106AC"]
 			id: "5508BEF1A55F3058"
 			title: "Kristallfrucht"
